@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1795952161,
-  "generatedAt": "2026-11-29T11:36:01Z",
-  "chunkRevision": "sha256-1b623e71df52246e94226e08a463a57b185e9a97917ac0af16d6dfeb02689884",
+  "listVersion": 1796139940,
+  "generatedAt": "2026-12-01T15:45:40Z",
+  "chunkRevision": "sha256-a76d456826a143aeb87b3edd4501e2b70d9493cffe262de92a3183fdd174d3a4",
   "builtFrom": {
     "manifests": [
       {
@@ -10,18 +10,18 @@
         "branchID": "scp-de",
         "path": "DataPipeline/list/de/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1795952004,
-        "generatedAt": "2026-11-29T11:33:24Z",
-        "contentHash": "sha256-f07c4b9d757a89ab28734ef96c0b657d5a012cfb5d7c3afd4f5eb0918b1340cd"
+        "listVersion": 1796139687,
+        "generatedAt": "2026-12-01T15:41:27Z",
+        "contentHash": "sha256-a0c096ba6c5b9e699bb1d81e5dc9346dcf544c54a889626996cf58c8fefe9082"
       },
       {
         "kind": "manifest_collection_works",
         "branchID": "scp-de",
         "path": "DataPipeline/list/de/manifest_collection_works.json",
         "schemaVersion": 2,
-        "listVersion": 1794348323,
-        "generatedAt": "2026-11-10T22:05:23Z",
-        "contentHash": "sha256-1b90227fe2bd27d56200b74d2b5665c5d3447d5aa3961e286bb421e67f67b53e"
+        "listVersion": 1796139891,
+        "generatedAt": "2026-12-01T15:44:51Z",
+        "contentHash": "sha256-546bc3e227cf0d854840c449710e177e44a171c3c22440a3876efd7cb3769533"
       },
       {
         "kind": "manifest_gois",
@@ -37,36 +37,36 @@
         "branchID": "scp-de",
         "path": "DataPipeline/list/de/manifest_scp-de.json",
         "schemaVersion": 2,
-        "listVersion": 1794215885,
-        "generatedAt": "2026-11-09T09:18:05Z",
-        "contentHash": "sha256-7e9ca562c3e0b9c31a7dcd02eeb76cc2ba2f604059a33aa7069f78b7038a249f"
+        "listVersion": 1796139891,
+        "generatedAt": "2026-12-01T15:44:51Z",
+        "contentHash": "sha256-b6c9f10765ab116e59257467014a4c10d1550df8aa801e62c21405e17f68b1c5"
       },
       {
         "kind": "manifest_scp-int",
         "branchID": "scp-de",
         "path": "DataPipeline/list/de/manifest_scp-int.json",
         "schemaVersion": 2,
-        "listVersion": 1788652320,
-        "generatedAt": "2026-09-05T23:52:00Z",
-        "contentHash": "sha256-b6802e9da785a334f0067d8551f485eb9411f75eb1ca142444a98accb6ec66eb"
+        "listVersion": 1796139891,
+        "generatedAt": "2026-12-01T15:44:51Z",
+        "contentHash": "sha256-5f8d60e12fba483c73fccab53097b8ce88b91feb461fa14aab05a9c39a4ac6f1"
       },
       {
         "kind": "manifest_scp-main",
         "branchID": "scp-de",
         "path": "DataPipeline/list/de/manifest_scp-main.json",
         "schemaVersion": 2,
-        "listVersion": 1794215909,
-        "generatedAt": "2026-11-09T09:18:29Z",
-        "contentHash": "sha256-09aa47ebf3e92c9e4cf84fc4f200f6ff55933deb7e16814b671e18538b3dff10"
+        "listVersion": 1796139891,
+        "generatedAt": "2026-12-01T15:44:51Z",
+        "contentHash": "sha256-7d293400d27c23df375cc4842925a05bf7f81d1368a3ce06f4562b9168c22fb6"
       },
       {
         "kind": "manifest_tales",
         "branchID": "scp-de",
         "path": "DataPipeline/list/de/manifest_tales.json",
         "schemaVersion": 2,
-        "listVersion": 1794216121,
-        "generatedAt": "2026-11-09T09:22:01Z",
-        "contentHash": "sha256-6e2dadcccd38b6bca5a6f9d7e6cd39289426373722736d060cd2835cdbae285b"
+        "listVersion": 1796139891,
+        "generatedAt": "2026-12-01T15:44:51Z",
+        "contentHash": "sha256-85b923734630a96b377286609b3d2e73b374a154dba451acfba3e518b7c37ba8"
       }
     ],
     "seedReview": {
@@ -161,7 +161,7 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-4936476690886723ec68e1443ba7565ed7250e0b05d8cdd525d79a9d64265ef3"
+        "structureHash": "sha256-d3753743d3face057b2ee894efd42040ee23e6cf80706899fd8e8b5055c76980"
       },
       "primaryArticles": [
         {
@@ -288,8 +288,11 @@
           "id": "ritterlichkeit",
           "title": "Ritterlichkeit",
           "url": "http://scp-wiki-de.wikidot.com/ritterlichkeit",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "\"Hey, Großväterchen, wie war das damals eigentlich, mit den Damen?\" Der mehrere Jahrhunderte jüngere Mann ließ den Pfeil von dem Kabel schnellen und traf das Ziel mit einer für ihn gewohnten Präzision, trotzdem erntete er ein abschätziges Schnalzen von dem and…"
         },
         {
           "id": "der-anfang-vom-ende",
@@ -1316,148 +1319,208 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-370fdb0f0cd9dfd5e4382630ff8c7133877cd14f12d8f5ca8f93707bc3d0cdf8"
+        "structureHash": "sha256-ba745af10ab58c87b3216b6780f6cf82516044bf42e59c41f8d507d8eed936d8"
       },
       "primaryArticles": [
         {
           "id": "neun-1",
           "title": "Der Engel, der vom Himmel fiel",
           "url": "http://scp-wiki-de.wikidot.com/neun-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Jetzt war es also endlich passiert. Die Welt ging unter. Und das trotz aller Bemühungen des realitätenumspannenden Imperiums Ultima, seinen Universen mehr Zeit zu geben. Doch jemand hatte das Schicksal in die eigenen Hände genommen. Aus einer fernen Galaxie, w…"
         },
         {
           "id": "neun-2",
           "title": "Das Dreamteam",
           "url": "http://scp-wiki-de.wikidot.com/neun-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Neun: Der Engel, der vom Himmel fiel Richard hatte Gerüchte gehört. Angeblich beschäftigten andere Zweige der Foundation ziemlich merkwürdige Typen. Da gab es einen Professor, der immer noch angestellt war, obwohl er in einen Hund verwandelt…"
         },
         {
           "id": "neun-3",
           "title": "Der Mörderwürfel",
           "url": "http://scp-wiki-de.wikidot.com/neun-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Neun: Das Dreamteam \"Shit! Shit! Shit\" SHIT!\" Jochen raste mit seinem Motorrad durch die Straßen Weimars. Ihm dicht auf den Versen war ein Polizeiwagen mit eingeschaltetem Blaulicht. Sein braunes Haar war unter seinem blauen Helm verborgen u…"
         },
         {
           "id": "neun-4",
           "title": "Die Abteilung für Zukunftsarchäologie",
           "url": "http://scp-wiki-de.wikidot.com/neun-4",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Neun: Der Mörderwürfel O4-12 war gerade damit beschäftigt, sich die neuesten Berichte von Standort-DE7 durchzulesen, als er von seinem Rechner für eine Videokonferenz verlangt wurde."
         },
         {
           "id": "neun-5",
           "title": "Sankt Winter",
           "url": "http://scp-wiki-de.wikidot.com/neun-5",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Neun: Die Abteilung für Zukunftsarchäologie Die Nacht lag über dem Hamburger Hafen, aber Ruhe herrschte dort nie. Ein Teil des Hafens war gerade wegen einer Drogenrazzia evakuiert worden, aber das war nur ein Vorwand. Wenn MTF DE20-ℜ \"Seher\"…"
         },
         {
           "id": "neun-6",
           "title": "Der Infiltrator",
           "url": "http://scp-wiki-de.wikidot.com/neun-6",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Neun: Sankt Winter \"Denken Sie, es ist essbar?\", fragte Richard Winter und schaute erstaunt auf die durchscheinend grüne, gallertartige Masse, die vor der Nachwuchsforscherin auf dem Teller lag."
         },
         {
           "id": "neun-7",
           "title": "Neuns Leere",
           "url": "http://scp-wiki-de.wikidot.com/neun-7",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Neun: Der Infiltrator Für Richard war es völlig ungewohnt, sich frei bewegen zu können, ohne dass ihn jemand auf Schritt und Tritt verfolgte. Neun war seit dem Vorfall mit dem Magier nicht mehr aufgewacht. Gelegentlich zuckte irgendein Körpe…"
         },
         {
           "id": "neun-8",
           "title": "Der Kampf der Freien",
           "url": "http://scp-wiki-de.wikidot.com/neun-8",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Neun: Neuns Leere Die Global Occult Coalition unterhielt als weltweiter Zusammenschluss zahlreicher im anomalen angesiedelten Gruppierungen Horchposten in aller Herren Lande, um schnell auf Vorfälle reagieren zu können. Davon betroffen war a…"
         },
         {
           "id": "neun-9",
           "title": "Zeitbombe",
           "url": "http://scp-wiki-de.wikidot.com/neun-9",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Neun: Der Kampf der Freien Winter tanzte ihren Safety Dance und blieb damit weiterhin unangreifbar für Reier, der sie langsam umkreiste, auf der Suche nach einer Schwachstelle in ihrer Verteidigung."
         },
         {
           "id": "neun-10",
           "title": "Die Bitte",
           "url": "http://scp-wiki-de.wikidot.com/neun-10",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Neun: Zeitbombe Die Ringe des Saturns drehten sich majestätisch um ihren Planeten in der Stille des Alls. In diesem Vakuum übertrug sich kein Schall, darum war es absolut still, als ein gewaltiges Konstrukt aus Stahl, Glas und Plastik aus de…"
         },
         {
           "id": "neun-11",
           "title": "Das Geisterschiff",
           "url": "http://scp-wiki-de.wikidot.com/neun-11",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Neun: Die Bitte Sie mochte es nicht. Neun versuchte, sich und anderen einzureden, dass es einfach nur unnötiger Neid und Besitzsucht war. Liebe, eine völlig unnötige Emotion, aber sie mochte es nicht, wenn Richard mit Frauen anderen Frauen r…"
         },
         {
           "id": "neun-12",
           "title": "Alte Feinde",
           "url": "http://scp-wiki-de.wikidot.com/neun-12",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Das letzte Mal bei Neun: Das Geisterschiff \"Ist das eklig!\", stöhnte Richard. \"Iiih! Ist das überhaupt hygienisch?\", setzte Winter nach."
         },
         {
           "id": "neun-13",
           "title": "Ein Mann und seine Mordmaschine",
           "url": "http://scp-wiki-de.wikidot.com/neun-13",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Ein Mann und seine Mordmaschine Original-Autor: Dr Ore Das letzte Mal bei Neun: Alte Feinde \"Winter, wer ist das?!\", fragte Richard eindringlich, während sich der Mann mit dem schmutzigblonden Pferdeschwanz und sein Leibwächter aus dem Bild bewegten."
         },
         {
           "id": "neun-14",
           "title": "Die Frau aus dem Nichts",
           "url": "http://scp-wiki-de.wikidot.com/neun-14",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Die Frau aus dem Nichts Original-Autor: Dr Ore Das letzte Mal bei Neun: Ein Mann und seine Mordmaschine Dr. Laschet arbeitete sich gerade in seinem Büro durch die Forschungsberichte seines Teams, als Agent Oster eintrat."
         },
         {
           "id": "neun-15",
           "title": "Geständnisse",
           "url": "http://scp-wiki-de.wikidot.com/neun-15",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Artikel: Geständnisse Original-Autor: Dr Ore Das letzte Mal bei Neun: Die Frau aus dem Nichts Professor Butter las in seinem Büro stirnrunzelnd die Berichte, die Winter zusammengestellt hatte. Er unterstützte mittlerweile ihre Position, dass es sich bei der SC…"
         },
         {
           "id": "neun-16",
           "title": "Machtlosigkeit",
           "url": "http://scp-wiki-de.wikidot.com/neun-16",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Artikel: Machtlosigkeit Original-Autor: Dr Ore Das letzte Mal bei Neun: Geständnisse Standortleiter Dr. Theodor Joch beobachtete das Geschehen über die Feeds von Überwachungskameras und Bodycams. Eine merkwürdige Gestalt in einer Rüstung war aufgetaucht, just…"
         },
         {
           "id": "neun-17",
           "title": "Die Wahrheit",
           "url": "http://scp-wiki-de.wikidot.com/neun-17",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Artikel: Die Wahrheit Original-Autor: Dr Ore Das letzte Mal bei Neun: Machtlosigkeit Richard stand in dem Salon, ihm gegenüber am zum Kaffeetrinken gedeckten Tisch saß die blonde Frau, die sich ihm als \"Elli\" vorgestellt hatte."
         },
         {
           "id": "neun-18",
           "title": "Die letzten Völker",
           "url": "http://scp-wiki-de.wikidot.com/neun-18",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Die letzten Völker Original-Autor: Dr Ore Das letzte Mal bei Neun: Die Wahrheit Agentin Jürgen war heute mit Wachdienst dran. Sie vertrieb sich die Zeit damit, Gymnastik zu machen, denn in der Schwerelosigkeit der Orbitalstation verlor man schnell an…"
         },
         {
           "id": "neun-19",
           "title": "Enden und Anfänge",
           "url": "http://scp-wiki-de.wikidot.com/neun-19",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Artikel: Enden und Anfänge Original-Autor: Dr Ore Das letzte Mal bei Neun: Die letzten Völker Neun hing schlaff über der Schulter der Gerüsteten. Hinter dem schwarzen Portal hatte sich ein Strudel aus Sternen und Planeten verborgen, die sich in einem ewigen Ta…"
         },
         {
           "id": "nach-dem-ende",
           "title": "Nach dem Ende",
           "url": "http://scp-wiki-de.wikidot.com/nach-dem-ende",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Nach dem Ende Original-Autor: Dr Ore Der Himmel hatte ein tiefes Grau angenommen und es regnete in Strömen. Neun hielt das nicht davon ab, in ihrem schwarzen Kleid Wache zu halten. Ihr Flügel waren verborgen und mit leerem Blick betrachtete sie das Gr…"
         }
       ],
       "supplementLinks": [],
@@ -1553,457 +1616,648 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-3db968039a1e2d25e7695292d1978223635e6895d1079601575526edd4a3ab45"
+        "structureHash": "sha256-f4837e601aa42d359b60de417677031664cd074277eac4387ab16ea021c58a72"
       },
       "primaryArticles": [
         {
           "id": "nexus-1-1",
-          "title": "Teil 1",
+          "title": "Die Strafe eines Gottes, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-1-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 12,
+          "desc": "Es gibt Leute, denen fliegt das Glück einfach zu. Die werden mit überragendem Talent geboren, erhalten eine gute Schulbildung, finden gleichgesinnte Freunde, eine erfolgreiche erste Liebe und einen gut bezahlten Job."
         },
         {
           "id": "nexus-1-2",
-          "title": "Teil 2",
+          "title": "Die Strafe eines Gottes, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-1-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 12,
+          "desc": "Das letzte Mal bei Nexus: Die Strafe eines Gottes, Teil 1 Fallen. Chloe wusste nicht wie lang sie fiel, während sie voller Panik um sich schlug, aber es war auf jeden Fall zu lang, um beim Aufschlag nicht zu sterben. Umso überraschter war sie, als sie einfach…"
         },
         {
           "id": "nexus-1-3",
-          "title": "Teil 3",
+          "title": "Die Strafe eines Gottes, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-1-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "Das letzte Mal bei Nexus: Die Strafe eines Gottes, Teil 2 Tadao Akai saß in seinem Kabuff und tat das wofür er bezahlt wurde, nämlich Überwachungsbildschirme anstarren. Es gab wesentlich aufregendere Arbeiten innerhalb der Saiga-Fraktionen, aber einer musste d…"
         },
         {
           "id": "nexus-2-1",
-          "title": "Teil 1",
+          "title": "Der Bessere Mensch? Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-2-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 12,
+          "desc": "Das letzte Mal bei Nexus: Die Strafe eines Gottes, Teil 3 Pierre wusste nicht so recht, wo er zuerst hinschauen sollte. Der braunhaarige Junge im zarten Alter von 14 entschied sich schließlich, verlegen auf sein verschlissenes Hemd zu starren. Das war neben se…"
         },
         {
           "id": "nexus-2-2",
-          "title": "Teil 2",
+          "title": "Der Bessere Mensch? Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-2-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 11,
+          "desc": "Das letzte Mal bei Nexus: Der Bessere Mensch? Teil 1 Wenn jemand in Paris nach der Beschreibung von Fernand Petit fragte, war die Antwort meist sehr kurz und prägnant. Genaugenommen besteht sie nur aus den Worten \"Er ist ein Arschloch\". Damit war im Grunde all…"
         },
         {
           "id": "nexus-2-3",
-          "title": "Teil 3",
+          "title": "Der Bessere Mensch? Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-2-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "Das letzte Mal bei Nexus: Der Bessere Mensch? Teil 2 Efeuranken zeichnen sich durch die Fähigkeit aus, sich auch an glatten und harten Flächen verankern zu können. Das, zusammen mit ihrer bemerkenswerten Zähigkeit, machte sie zu passablen Kletterhilfen, mit de…"
         },
         {
           "id": "nexus-3-1",
-          "title": "Teil 1",
+          "title": "Der Mörder der Unsterblichen, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-3-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Der Bessere Mensch? Teil 3 Hawaii ist von jeher ein Ort, der für seine Schönheit gepriesen wird. Seine warmen Temperaturen und weißen Strände ziehen ganzjährig abertausende Touristen an, die sich auf den Inseln eine schöne Zeit machen…"
         },
         {
           "id": "nexus-3-2",
-          "title": "Teil 2",
+          "title": "Der Mörder der Unsterblichen, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-3-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Der Mörder der Unsterblichen, Teil 1 Chloes Kreischen versetzte Dean sofort in Alarmbereitschaft. Es dauerte nur Sekunden bis er ungeachtet aller Etikette die Tür zur Damentoilette aufriss, aber in dieser Zeit kamen ihm bereits fünfzi…"
         },
         {
           "id": "nexus-3-3",
-          "title": "Teil 3",
+          "title": "Der Mörder der Unsterblichen, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-3-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Der Mörder der Unsterblichen, Teil 2 Chloe stand zusammen mit Dean und Ms Pukui vor dem Überwachungsraum. Chloe war größtenteils nur mitgegangen, weil sie sich in der Gegenwart der anderen nicht sicher fühlte, zu einem Teil aber auch…"
         },
         {
           "id": "nexus-4-1",
-          "title": "Teil 1",
+          "title": "Gnadenloses Eis, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-4-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Der Mörder der Unsterblichen, Teil 3 In letzter Zeit hatte Chloe Spaß. Mehr Spaß als sie je zuvor in ihrem Leben gehabt hatte. In mehr Welten als sie sich je hätte erträumen können."
         },
         {
           "id": "nexus-4-2",
-          "title": "Teil 2",
+          "title": "Gnadenloses Eis, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-4-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 8,
+          "desc": "Das letzte Mal bei Nexus: Gnadenloses Eis, Teil 1 Chloe hatte sich nie wirklich darüber Gedanken gemacht, wie sich Krieg eigentlich anfühlte. Jetzt bekam sie Eindrücke aus erster Hand. Soldaten feuerten mit ihren MPs auf den herannahenden Feind, der da durch d…"
         },
         {
           "id": "nexus-4-3",
-          "title": "Teil 3",
+          "title": "Gnadenloses Eis, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-4-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Gnadenloses Eis, Teil 2 In seinem Büro klatschte Steuer vor Elli und Dean einen Aktenordner auf den Tisch. Sowjetisches Kauderwelsch stand darauf geschrieben."
         },
         {
           "id": "nexus-5-1",
-          "title": "Teil 1",
+          "title": "Ein Gutes Mädchen, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-5-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Gnadenloses Eis, Teil 3 Chloe wusste, dass sie träumte. Ihre Rippen hatten immer noch weh getan, als sie nach dem Abenteuer im Jahre 1943 aus ihrem Schrank gestolpert war, sich im Halbschlaf umgezogen hatte und dann zu drei Vierteln a…"
         },
         {
           "id": "nexus-5-2",
-          "title": "Teil 2",
+          "title": "Ein Gutes Mädchen, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-5-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Ein Gutes Mädchen, Teil 1 Chloe schaute ziemlich griesgrämig. Ku hingegen grinste wie ein Honigkuchenpferd."
         },
         {
           "id": "nexus-5-3",
-          "title": "Teil 3",
+          "title": "Ein Gutes Mädchen, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-5-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 8,
+          "desc": "Das letzte Mal bei Nexus: Ein Gutes Mädchen, Teil 2 \"Wow, schicke Haare. Jetzt sieht jeder, was für ein Freak du bist.\" \"Das war eine Färbung vom Feinsten. Wie hast du das gemacht? Bleiche geschluckt, um dir endlich das Licht auszublasen?\""
         },
         {
           "id": "nexus-6-1",
-          "title": "Teil 1",
+          "title": "Schnittlauch und Beifuß, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-6-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Ein gutes Mädchen, Teil 3 Es lebten einmal in einer Höhle eine Bärin und eine Tigerin. Tagein, tagaus betrachteten sie die Menschen und beneideten sie. Sehnlich wünschten sie sich, ebenfalls Menschen zu sein. Mit diesem Begehren sucht…"
         },
         {
           "id": "nexus-6-2",
-          "title": "Teil 2",
+          "title": "Schnittlauch und Beifuß, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-6-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Schnittlauch und Beifuß, Teil 1 Elli hatte Spaß an diesem bizarren Fall. Der Grund für diesen plötzlichen Wahnsinn war offensichtlich, es war der aufgetauchte Baum. Aber das Wie war es, das sie nicht losließ. Sie mochte solche Rätsel.…"
         },
         {
           "id": "nexus-6-3",
-          "title": "Teil 3",
+          "title": "Schnittlauch und Beifuß, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-6-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Schnittlauch und Beifuß, Teil 2 Ihr Weg führte sie an mehreren Passanten vorbei. Einige schauten ihnen stirnrunzelnd nach, andere … verhielten sich merkwürdig …"
         },
         {
           "id": "nexus-7-1",
-          "title": "Teil 1",
+          "title": "Die Anderen, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-7-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Schnittlauch und Beifuß, Teil 3 Die Anonym-Augen GmbH ist ein multinationales Unternehmen, das ein sehr spezielles Klientel mit sehr spezieller Ware bedient. Es nutzt nämlich seine zahlreichen Geheimagenten in der ganzen Welt, um Info…"
         },
         {
           "id": "nexus-7-2",
-          "title": "Teil 2",
+          "title": "Die Anderen, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-7-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Die Anderen, Teil 1 Guerra stieg genervt aus seinem roten Fiat Punto, ebenso wie sein Mitfahrer. Sie befanden sich in Madrid, der Hauptstadt Spaniens. Und wie in Hauptstädten üblich, war erstens der Verkehr eine absolute Katastrophe u…"
         },
         {
           "id": "nexus-7-3",
-          "title": "Teil 3",
+          "title": "Die Anderen, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-7-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Die Anderen, Teil 2 Guerra schüttelte sich innerlich immer noch, als er in sein Hauptquartier zurückkehrte. Sowas hatte er noch nie erlebt. Allerdings waren die Einblicke, die ihm der Künstler und die Zeichnung gewährt hatten, lehrrei…"
         },
         {
           "id": "nexus-8-1",
-          "title": "Teil 1",
+          "title": "Doppelt Gemoppelt, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-8-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Die Anderen, Teil 3 Irgendwo in den blauen Weiten des Pazifiks liegt eine kleine Insel. Sie ragte wie die Spitze eines Berges aus dem Meer. Viele Riffe umgaben die Insel, sodass sie kaum angesteuert werden konnte. Die Menschen die auf…"
         },
         {
           "id": "nexus-8-2",
-          "title": "Teil 2",
+          "title": "Doppelt Gemoppelt, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-8-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Doppelt Gemoppelt, Teil 1 \"Und dann hat ihm der General den Kopf abgeschlagen\", beendete Mang ihre kleine Anekdote."
         },
         {
           "id": "nexus-8-3",
-          "title": "Teil 3",
+          "title": "Doppelt Gemoppelt, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-8-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Doppelt Gemoppelt, Teil 2 Chloe hasste es, wenn Dean sie unter dem Arm trug. Sicher, sie waren wesentlich schneller, aber erstens war es total entwürdigend und zweitens taten ihr von dem Geruckel hinterher ständig alle Knochen weh."
         },
         {
           "id": "nexus-9-1",
-          "title": "Teil 1",
+          "title": "Der Herold des Zerbrochenen, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-9-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Doppelt Gemoppelt, Teil 3 Olaf wischte sich den Schweiß von der Stirn. Der blondbärtige Wikinger saß jetzt seit dreißig Minuten hier drin und er merkte langsam, wie die Spannung von ihm abfiel. Der Jarl des Dorfes, Sven, ein riesiger…"
         },
         {
           "id": "nexus-9-2",
-          "title": "Teil 2",
+          "title": "Der Herold des Zerbrochenen, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-9-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Der Herold des Zerbrochenen, Teil 1 Allmählich füllte sich der Platz vor Mekhanes Tempel. Chloe hatte sich nie eine Vorstellung darüber gemacht, was das Wort Religion überhaupt bedeutete. Sie war durch ihre Umwelt zur Atheistin geword…"
         },
         {
           "id": "nexus-9-3",
-          "title": "Teil 3",
+          "title": "Der Herold des Zerbrochenen, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-9-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Der Herold des Zerbrochenen, Teil 2 Chloe dachte nicht, Chloe handelte nur. Das Pflaster war heiß vom Feuer. Hitze war gefährlich. Sie musste weg von der Hitze. Er durfte ihren Rücken mit der Hitze nicht zu fassen kriegen."
         },
         {
           "id": "nexus-10-1",
-          "title": "Teil 1",
+          "title": "Dean, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-10-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Der Herold des Zerbrochenen, Teil 3 Es gibt viele Szenarien, in denen die Menschheit zugrunde geht. Klimawandel, Atomkriege, Killerviren, selbstpropagierende Memes, das Verschwinden der Erde, die Möglichkeiten sind endlos. In zahlreic…"
         },
         {
           "id": "nexus-10-2",
-          "title": "Teil 2",
+          "title": "Dean, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-10-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Dean, Teil 1 \"Was machst du denn hier?\", fragte Dean Elli. Er mochte den Namen. \"Ich habe mich nach einem Ort zum Alleinsein umgesehen, dann haben mich aber ein paar böse Roboter entdeckt und ich musste fliehen. Dann bin ich deinen Le…"
         },
         {
           "id": "nexus-10-3",
-          "title": "Teil 3",
+          "title": "Dean, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-10-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Dean, Teil 2 Dean hatte Angst. Mehr Angst als jemals zuvor. Er wollte zurück in seinen Raum und mit LEGO spielen. Er wollte mit Elsa Fernsehen gucken. Er wollte Elli nach den Menschen fragen."
         },
         {
           "id": "nexus-11-1",
-          "title": "Teil 1",
+          "title": "Trickster Heist, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-11-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Dean, Teil 3 Viktor war glücklich. Endlich saß er mal ganz in Ruhe auf seiner Terrasse, schlürfte einen Kakao, die Vögel zwitscherten und mit einer gewissen Belustigung hörte er, wie sich Mathilda unten lautstark mit dem Rasenmäher ab…"
         },
         {
           "id": "nexus-11-2",
-          "title": "Teil 2",
+          "title": "Trickster Heist, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-11-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Trickster Heist, Teil 1 \"GpExpress?\", fragte Viktor. Von einer solchen Firma hatte er noch nie etwas gehört."
         },
         {
           "id": "nexus-11-3",
-          "title": "Teil 3",
+          "title": "Trickster Heist, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-11-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Folge 12"
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Trickster Heist, Teil 2 Das Einfangen des blauen Lastenkrokodils war noch in vollem Gange, als Viktor und die anderen den Waggon wieder erreichten. Mathilda erschien plötzlich am anderen Ende des Raums aus dem Nichts."
         },
         {
           "id": "nexus-12-1",
-          "title": "Teil 1",
+          "title": "Sankt Chloe, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-12-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Trickster Heist, Teil 3 Die amerikanische Hauptstadt war ein Ort, an dem man auf so ziemlich alle Arten von Leuten in allen Arten von Etablissements treffen konnte."
         },
         {
           "id": "nexus-12-2",
-          "title": "Teil 2",
+          "title": "Sankt Chloe, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-12-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Sankt Chloe, Teil 1 Es war früher morgen im Vatikan. Der Heilige Vater schlummerte noch in seinem Bett. Er befand sich in jener wohligen Art des Halbschlafs, in der man weiß, dass man wach ist, aber keinen klaren Gedanken fasst."
         },
         {
           "id": "nexus-12-3",
-          "title": "Teil 3",
+          "title": "Sankt Chloe, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-12-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Sankt Chloe, Teil 2 Die Schemen in der Wüste waren jetzt fast greifbar und kamen immer näher. Der Himmel über Las Vegas war einem leuchtenden Rot gewichen, dass eher wie das Innere eines gewaltigen Lochs aussah."
         },
         {
           "id": "nexus-13-1",
-          "title": "Teil 1",
+          "title": "Der Zornregulator, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-13-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Sankt Chloe, Teil 3 Monde, anders als Planeten, sind in ihrer Bevölkerung und der Regierung relativ homogen, was vermutlich mit ihrer Größe zusammenhängt. Menschen schienen sich immer in mehrere Staaten aufzuteilen, wenn sich genug vo…"
         },
         {
           "id": "nexus-13-2",
-          "title": "Teil 2",
+          "title": "Der Zornregulator, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-13-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Der Zornregulator, Teil 1 Die Raumstation Brym liegt ganz am Rand des Sternenclusters Terzan 2. Einstmals eine Bastion der Orthotanischen Koalition, war dieser Raumhafen von den Zwölf Sternen, einer Zivilisation, die mit der Koalition…"
         },
         {
           "id": "nexus-13-3",
-          "title": "Teil 3",
+          "title": "Der Zornregulator, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-13-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Der Zornregulator, Teil 2 Beim Sushiblade wird das Sushi traditionell vor dem Kampf von den Kontrahenten angefertigt. Aura und Herr Maehara kneteten in einer Ecke auf einem Tisch ihren Reis zurecht, während Elli in der anderen Ecke zu…"
         },
         {
           "id": "nexus-14-1",
-          "title": "Teil 1",
+          "title": "Träumen mit Elli, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-14-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Der Zornregulator, Teil 3 Elli war zum Zerreißen gespannt, während sie die gewaltigen Hallen durchschritt, die sich in Weiß und Grau über ihr auftürmten. Durch Fenster konnte man die gnadenlose Leere des Weltalls sehen."
         },
         {
           "id": "nexus-14-2",
-          "title": "Teil 2",
+          "title": "Träumen mit Elli, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-14-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Träumen mit Elli, Teil 1 Irgendwas stimmte nicht. Während Chloe in Ellis Träume sank, spürte sie, wie etwas an ihren Geist zu zerren begann."
         },
         {
           "id": "nexus-14-3",
-          "title": "Teil 3",
+          "title": "Träumen mit Elli, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-14-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Träumen mit Elli, Teil 2 Dieses Mal dauerte es länger, bis sich die Welt um Elli herum wieder konsolidierte."
         },
         {
           "id": "nexus-15-1",
-          "title": "Teil 1",
+          "title": "Die Hexe, die Zauberin und die Dimensionsreisende, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-15-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 8,
+          "desc": "Das letzte Mal bei Nexus: Träumen mit Elli, Teil 3 Nahe der polnisch-tschechischen Grenze liegt auf polnischer Seite der Nationalpark Riesengebirge. Er erstreckt sich über mehrere Kilometer und ist als Ausflugsziel für Mountainbiker und Wanderer bekannt."
         },
         {
           "id": "nexus-15-2",
-          "title": "Teil 2",
+          "title": "Die Hexe, die Zauberin und die Dimensionsreisende, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-15-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 8,
+          "desc": "Das letzte Mal bei Nexus: Die Hexe, die Zauberin und die Dimensionsreisende, Teil 1 Zenon Zwiefka, Sicherheitschef bei diesem Event der Polnischen Vereinigung für das Sammeln anomaler Pilze, war gerade auf dem Weg zu seinem Transporter, den er am Rand des Nati…"
         },
         {
           "id": "nexus-15-3",
-          "title": "Teil 3",
+          "title": "Die Hexe, die Zauberin und die Dimensionsreisende, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-15-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Die Hexe, die Zauberin und die Dimensionsreisende, Teil 2 Während Annemarie flog, zogen sich ihre Räder in das Innere des Fahrzeugs zurück und machten Steuerrudern und Turbinen Platz."
         },
         {
           "id": "nexus-16-1",
-          "title": "Teil 1",
+          "title": "Der Gefallen, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-16-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Das letzte Mal bei Nexus: Die Hexe, die Zauberin und die Dimensionsreisende, Teil 3 Jede Streitmacht mit geopolitischem Einfluss hat so etwas wie Eliteeinheiten. Leute, die so ausgiebig ausgebildet waren, dass man sie ruhigen Gewissens zu zehnt losschicken kon…"
         },
         {
           "id": "nexus-16-2",
-          "title": "Teil 2",
+          "title": "Der Gefallen, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-16-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Der Gefallen, Teil 1 Die griechischen Götter vor ihnen trugen keine Kampfrüstung wie Deimos, sondern Togen, auch wenn Ares seine mit ein paar Rüstungsteilen verziert hatte. Außerdem trug er einen Speer bei sich. Phobos neben ihm schau…"
         },
         {
           "id": "nexus-16-3",
-          "title": "Teil 3",
+          "title": "Der Gefallen, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-16-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Der Gefallen, Teil 2 Die Raben kreischten über ihnen und flogen mittlerweile so tief in der engen Kammer, dass Dean sie vermutlich aus der Luft pflücken konnte. MTF Tau-5 hielt sich weiterhin mit seinen Waffen gegenseitig im Schach, w…"
         },
         {
           "id": "nexus-17-1",
-          "title": "Teil 1",
+          "title": "Ruinen des Wahnsinns, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-17-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Der Gefallen, Teil 3 Donner grollte am Nachhimmel, doch es regnete noch nicht. Für Matheus war das ein schlechtes Omen. Der braunbärtige Mann hatte sein Schwert an sich genommen, um sich den Widrigkeiten zu stellen, die sich ihm entge…"
         },
         {
           "id": "nexus-17-2",
-          "title": "Teil 2",
+          "title": "Ruinen des Wahnsinns, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-17-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Ruinen des Wahnsinns, Teil 1 Elli war wie erstarrt. \"Ähm, Elli, was ist Standort-13?\", fragte Dean. \"Klingt nach Foundation, aber die existiert in dieser Welt nicht.\""
         },
         {
           "id": "nexus-17-3",
-          "title": "Teil 3",
+          "title": "Ruinen des Wahnsinns, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-17-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Das letzte Mal bei Nexus: Ruinen des Wahnsinns, Teil 2 Ein Malidramagiuan ist eine ziemlich merkwürdige Kreatur. Groß wie ein Baum, besitzt er einen humanoiden Aufbau. Da hörte seine Ähnlichkeit mit Menschen aber auch schon auf. Es besaß graubraune Haut, sechs…"
         },
         {
           "id": "nexus-18-1",
-          "title": "Teil 1",
+          "title": "Das Schlimmste Geschenk, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-18-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Ruinen des Wahnsinns, Teil 3 Chloe wusste nicht, wie lange sie unterwegs gewesen waren. Erst waren sie in einem Auto gewesen, das durch eine Art Lichttunnel gefahren war, dann in einem Zug, dann wieder in einem Auto und jetzt saß sie,…"
         },
         {
           "id": "nexus-18-2",
-          "title": "Teil 2",
+          "title": "Das Schlimmste Geschenk, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-18-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Das letzte Mal bei Nexus: Das Schlimmste Geschenk, Teil 1 Es kam selten vor, aber Fernand war außer sich vor Wut, während er auf den immer noch qualmenden Lumiére-Induktor starrte. Seine Techniker waren bereits damit beschäftigt, das Gerät wieder instand zu se…"
         },
         {
           "id": "nexus-18-3",
-          "title": "Teil 3",
+          "title": "Das Schlimmste Geschenk, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-18-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Das Schlimmste Geschenk, Teil 2 \"Herr Maron, wir haben sie vor vielleicht zwanzig Minuten eingesammelt-\""
         },
         {
           "id": "nexus-19-1",
-          "title": "Teil 1",
+          "title": "Weltenzerstörer, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-19-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Das Schlimmste Geschenk, Teil 3 \"Und das soll ich Ihnen glauben?\" SS-Brigadeführer Riesling funkelte den ihn unterstehenden Bunkerkommandanten Steuer an. Beide befanden sich in Rieslings Büro, ein mit Gemälden, Flaggen und allerlei we…"
         },
         {
           "id": "nexus-19-2",
-          "title": "Teil 2",
+          "title": "Weltenzerstörer, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-19-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Weltenzerstörer, Teil 1 Elli entstammte dem Staat Logos, der eigentlich keinen Namen mehr brauchte. Denn er war überall. Und er war ein Utopia."
         },
         {
           "id": "nexus-19-3",
-          "title": "Teil 3",
+          "title": "Weltenzerstörer, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-19-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Weltenzerstörer, Teil 2 Elli konnte keinen klaren Gedanken fassen. Vor ihrem geistigen Auge durchlebte sie alle ihre Gräueltaten, wie sie auf die Planeten unter sich hinabsah, oder wie sie vor einem angsterfüllten Flüchtling stand und…"
         },
         {
           "id": "nexus-20-1",
-          "title": "Teil 1",
+          "title": "Letzter Wille, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-20-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Weltenzerstörer, Teil 3 Dean war langweilig. Irgendwo schallte ein Alarm, soweit er das über das Mikrofon des Rechners beurteilen konnte und die Ingenieure hatten den Raum verlassen."
         },
         {
           "id": "nexus-20-2",
-          "title": "Teil 2",
+          "title": "Letzter Wille, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-20-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Letzter Wille, Teil 1 Das Heimdall-System ist ein Array von Satelliten, das es dem SKP ermöglicht, starke Veränderungen der Realität auf der Welt auszumachen. Wenn sie im Weltraum oder in den oberen Atmosphärenschichten stattfanden, k…"
         },
         {
           "id": "nexus-20-3",
-          "title": "Teil 3",
+          "title": "Letzter Wille, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-20-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das letzte Mal bei Nexus: Letzter Wille, Teil 2 \"Und du bist sicher, dass das funktioniert?\", fragte Dean skeptisch. Elli hatte den Göttlichkeitssauger aufgebrochen und einige Kabelanschlüsse geändert. Jetzt füllte sie gerade zwei Gläser Link ab."
         },
         {
           "id": "nexus-21-1",
-          "title": "Teil 1",
+          "title": "Abschied, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-21-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Letzter Wille, Teil 3 Elli schlug die Augen auf. Vor ihr war nichts. Nichts außer Sand. Meilenweit nichts als Sand, unter einem grünen Himmel, an dem drei Monde Licht spendeten. Einer von ihnen befand sich im Zustand des Zerbröselns.…"
         },
         {
           "id": "nexus-21-2",
-          "title": "Teil 2",
+          "title": "Abschied, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-21-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Das letzte Mal bei Nexus: Abschied Teil 1 Der Bogalberg ragt über Corbenic auf wie eine Mauer. Mit über dreißig Kilometern Höhe schlägt er sogar den größten Berg des Sonnensystems, Olympus Mons. Menschen gab es hier nur wenige, denn dies war das Herz des Terri…"
         },
         {
           "id": "nexus-21-3",
-          "title": "Teil 3",
+          "title": "Abschied, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-21-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Das letzte Mal bei Nexus: Abschied, Teil 2 Elli hackte auf die Tasten ein wie im Fieber, während im ganzen technologisierten Corbenic nach und nach das Chaos ausbrach. Natürlich hatten die anderen Rechenzentren, auf die HUB 1 zugegriffen hatte, versucht, die V…"
         },
         {
           "id": "nach-dem-ende",
           "title": "Nach dem Ende",
           "url": "http://scp-wiki-de.wikidot.com/nach-dem-ende",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Nach dem Ende Original-Autor: Dr Ore Der Himmel hatte ein tiefes Grau angenommen und es regnete in Strömen. Neun hielt das nicht davon ab, in ihrem schwarzen Kleid Wache zu halten. Ihr Flügel waren verborgen und mit leerem Blick betrachtete sie das Gr…"
         },
         {
           "id": "das-gespenst-im-fenster",
@@ -2049,8 +2303,11 @@
           "id": "pitch-meeting-nexus",
           "title": "Pitch Meeting: Nexus",
           "url": "http://scp-wiki-de.wikidot.com/pitch-meeting-nexus",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Dieser Witzartikel enthält übelste Spoiler für die Nexus-Serie! Ihr wurdet gewarnt! Admin: Also, Sie haben eine Idee für eine Serie für mich?"
         },
         {
           "id": "scp-258-de",
@@ -2240,281 +2497,398 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-b778613a4bfc953f7ff9fb6383c0763533e5895339bfac9c070ac1a74c70fb44"
+        "structureHash": "sha256-cf90ae40990c7a17130ae37bd72571f5fd0d9e9a660cd9c16e3a163c1ca693cf"
       },
       "primaryArticles": [
         {
           "id": "nuri-1-1",
-          "title": "Teil 1",
+          "title": "Verloren und Gefunden, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-1-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Nuri kannte die Buchstaben nur als Symbole, denn sie konnte nicht lesen. Irgendjemand hatte mal versucht, ihr zu erklären, was sie bedeuteten, aber sie hatte diese komplizierten Worte nie begriffen."
         },
         {
           "id": "nuri-1-2",
-          "title": "Teil 2",
+          "title": "Verloren und Gefunden, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-1-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Letztes Mal bei Nuri: Verloren und Gefunden, Teil 1 Nuri hatte schon bei ihrer ersten Begegnung mit dem Geistermann Angst gehabt. Nicht wegen der Gespenster, Nuri hielt sich für mutig genug, um ihnen zu trotzen. Es war der Mann selbst, der ihr die Knie weich w…"
         },
         {
           "id": "nuri-2-1",
-          "title": "Teil 1",
+          "title": "Das Wunderland, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-2-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Letztes Mal bei Nuri: Verloren und Gefunden, Teil 2 Elli versuchte verzweifelt, mit Dean zu reden, der wie ein Puma im Käfig im Kosmoskopraum auf und ab ging."
         },
         {
           "id": "nuri-2-2",
-          "title": "Teil 2",
+          "title": "Das Wunderland, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-2-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Letztes Mal bei Nuri: Das Wunderland, Teil 1 Die Geschichte der Beziehungen zwischen Menschen und Feen ist eine Geschichte zweier Völker, die nie auch nur daran gedacht hatten, sich gegenseitig zu verstehen. Die Menschen waren zu ignorant, um den Standpunkt de…"
         },
         {
           "id": "nuri-3-1",
-          "title": "Teil 1",
+          "title": "Die Fuchsjagd, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-3-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Das Wunderland, Teil 2 Der Jagdverein von Fauna und Flora ist ein Club für besser betuchte Personen, die die Jagd über alles liebten und in den extremsten Formen zu erfüllen versuchten. Um das zu erreichen, sondierte der Club die Welt auf…"
         },
         {
           "id": "nuri-3-2",
-          "title": "Teil 2",
+          "title": "Die Fuchsjagd, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-3-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Letztes Mal bei Nuri: Die Fuchsjagd, Teil 1 \"Hoya?\", fragte Dean. \"Das ist ein Stein.\" Hoya hatte sie in den nächtlichen Wald geführt, wobei sich Dean Nuri unter den Arm geklemmt hatte, da sie in dem unwegsamen Gelände Schwierigkeiten hatte. Nun standen sie vo…"
         },
         {
           "id": "nuri-4-1",
-          "title": "Teil 1",
+          "title": "Weihnachten bei Winters, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-4-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Die Fuchsjagd, Teil 2 Dafür, das Nuri ihre Eltern verloren hatte, lebte sie sich beängstigend schnell ein, fand zu zumindest Dean."
         },
         {
           "id": "nuri-4-2",
-          "title": "Teil 2",
+          "title": "Weihnachten bei Winters, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-4-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Letztes Mal bei Nuri: Weihnachten bei Winters, Teil 1 Es war die zweite Nacht des neuen Jahres. Marie und Mira lagen im Bett, Vincent schlief ebenfalls und auch Chloe war kurz vor dem Einschlafen."
         },
         {
           "id": "nuri-5-1",
-          "title": "Teil 1",
+          "title": "Findet Nuri, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-5-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Weihnachten bei Winters, Teil 2 Vincent und Chloe Winter saßen auf der Couch in ihrem Haus. Er guckte Fußball im Fernsehen, sie laß einen Internetartikel über koreanische Sagengestalten auf dem Tablet."
         },
         {
           "id": "nuri-5-2",
-          "title": "Teil 2",
+          "title": "Findet Nuri, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-5-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Letztes Mal bei Nuri: Findet Nuri, Teil 1 Elli hatte sich mit einem Laptop, den sie noch irgendwo rumliegen hatte, in das Sicherheitssystem von Eurtec gehackt. Die Stadt und ihre Informationsstruktur mochte der restlichen Welt um Jahrzehnte voraus sein, doch E…"
         },
         {
           "id": "nuri-6-1",
-          "title": "Teil 1",
+          "title": "Der Gott im Code, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-6-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Findet Nuri, Teil 2 Nuri ging es nicht gut. Seitdem sie Elli angefallen hatte, war sie extrem lethargisch geworden und lachte nicht mehr. Lediglich der Gang ins Badezimmer konnte sie animieren, andernfalls bewegte sie sich überhaupt nicht…"
         },
         {
           "id": "nuri-6-2",
-          "title": "Teil 2",
+          "title": "Der Gott im Code, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-6-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Der Gott im Code, Teil 1 Nuri starrte stumpf aus dem Fenster des Zugs, in dem sie gerade saß. Der Fakt, dass er an einer Bergkette vorbeiflog, beeindruckte sie aufgrund ihrer Gemütsverfassung nicht sonderlich."
         },
         {
           "id": "nuri-7-1",
-          "title": "Teil 1",
+          "title": "Byakko, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-7-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Letztes Mal bei Nuri: Der Gott im Code, Teil 2 \"Byakko! Nein! Aus! Böser Fuchs! Lass- Lass sie los, komm!\" \"Böser Fuchs! Aus! Gib!\""
         },
         {
           "id": "nuri-7-2",
-          "title": "Teil 2",
+          "title": "Byakko, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-7-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Byakko, Teil 1 Nuri ging allmählich die Puste aus. Die Wanderung den Berg hinauf war ziemlich anstrengend. Sogar Byakko war bereits ins Schwitzen gekommen. Einzig Frau Fukuda schien noch topfit zu sein. Und dabei trug sie diesen riesigen…"
         },
         {
           "id": "nuri-8-1",
-          "title": "Teil 1",
+          "title": "Die unglaubliche Elli & Magic Dean, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-8-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Letztes Mal bei Nuri: Byakko, Teil 2 Elli hatte manchmal schon merkwürdige Ideen, fand Nuri. Ihnen dreien war bewusst, dass Nuri unvermittelt Leute anfallen konnte, aber trotzdem bestand Elli darauf, dass Nuri zusammen mit anderen Kindern auf einem großen Spie…"
         },
         {
           "id": "nuri-8-2",
-          "title": "Teil 2",
+          "title": "Die unglaubliche Elli & Magic Dean, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-8-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Die unglaubliche Elli & Magic Dean, Teil 1 Es kam selten vor, dass Dean und Elli gleichzeitig dasselbe dachten. Allerdings war es fast immer der Fall, dass beide rechthaben wollten. Daher war es sehr erstaunlich, dass nun der Fall eintrat…"
         },
         {
           "id": "nuri-9-1",
-          "title": "Teil 1",
+          "title": "Zuschlagen und Wegrennen, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-9-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Letztes Mal bei Nuri: Die unglaubliche Elli & Magic Dean, Teil 2 Es gibt wohl kaum eine größere, semi-permanente Ansammlung von Kindern auf der Welt, auf der sich nicht irgendwer als Rüpel hervortut. Auf Nuris Stammspielplatz, den sie nun mit ihren fünf neuen…"
         },
         {
           "id": "nuri-9-2",
-          "title": "Teil 2",
+          "title": "Zuschlagen und Wegrennen, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-9-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Letztes Mal bei Nuri: Zuschlagen und Wegrennen, Teil 1 Sensei, so hatte sich der alte Meister vorgestellt, hatte sich bereiterklärt, den Unterricht mit Nuri zu beginnen, schon während Elli ihre Besorgung erledigte. Dean war dageblieben, um auf Nuri aufzupassen…"
         },
         {
           "id": "nuri-10-1",
-          "title": "Teil 1",
+          "title": "Die Fleischmafia, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-10-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Letztes Mal bei Nuri: Zuschlagen und Wegrennen, Teil 2 Es ist eine Sache, wenn sich ein Kind als das stärkste auf dem Spielplatz erweist. Es ist eine völlig andere Sache, wenn es das unter Beweis stellt, indem es drei andere Kinder stemmt."
         },
         {
           "id": "nuri-10-2",
-          "title": "Teil 2",
+          "title": "Die Fleischmafia, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-10-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Letztes Mal bei Nuri: Die Fleischmafia, Teil 1 Vor langer, langer Zeit, da wurde das friedliche Dorf Sak von einem Monster heimgesucht. Makkun wurde es genannt. Es war ein gigantischer Wurm, der nicht aus Fleisch und Blut, sondern aus abscheulichem Metall best…"
         },
         {
           "id": "nuri-11-1",
-          "title": "Teil 1",
+          "title": "Restaurant der Killer, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-11-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Restaurant der Killer, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Die Fleischmafia, Teil 2 Elli machte Fortschritte dabei, Nuris Tier zu entschlüsseln. Sie war sich mittlerweile sicher, dass es eine Art Trance-Zustand war, hervorgerufen durch…"
         },
         {
           "id": "nuri-11-2",
-          "title": "Teil 2",
+          "title": "Restaurant der Killer, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-11-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Restaurant der Killer, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Restaurant der Killer, Teil 1 Nuri hatte mittlerweile ernsthaft Hunger. Leider würde es noch eine Weile dauern, bis ihre Würstchen kamen."
         },
         {
           "id": "nuri-12-1",
-          "title": "Teil 1",
+          "title": "Der Verlorene Dämonenfuchs, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-12-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Der Verlorene Dämonenfuchs, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das Restaurant der Killer, Teil 2"
         },
         {
           "id": "nuri-12-2",
-          "title": "Teil 2",
+          "title": "Der Verlorene Dämonenfuchs, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-12-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Der Verlorene Dämonenfuchs, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Der Verlorene Dämonenfuchs, Teil 1"
         },
         {
           "id": "nuri-13-1",
-          "title": "Teil 1",
+          "title": "Das Ergebnis Guter Absichten, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-13-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Das Ergebnis Guter Absichten, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Der verlorene Dämonenfuchs, Teil 2"
         },
         {
           "id": "nuri-13-2",
-          "title": "Teil 2",
+          "title": "Das Ergebnis guter Absichten, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-13-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Das Ergebnis guter Absichten, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das Ergebnis guter Absichten, Teil 1"
         },
         {
           "id": "nuri-14-1",
-          "title": "Teil 1",
+          "title": "Sechs Freunde, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-14-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Sechs Freunde, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das Ergebnis guter Absichten, Teil 2 Martin, Saul, Nick, Anna und Julia hatten eine Mission. Ihre Freundin Nuri war nämlich merkwürdig."
         },
         {
           "id": "nuri-14-2",
-          "title": "Teil 2",
+          "title": "Sechs Freunde, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-14-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Sechs Freunde, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Sechs Freunde, Teil 1 Elli hätte heute im Bett bleiben sollen. Sie hatte die Lösung des Rätsels eigentlich gewusst, aber jetzt waren Komplikationen aufgetreten, sie hatte Nuri ungewoll…"
         },
         {
           "id": "nuri-15-1",
-          "title": "Teil 1",
+          "title": "Kleine Nuri, ganz groß, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-15-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Kleine Nuri, ganz groß, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Sechs Freunde, Teil 2 Kleine Kinder machen Fehler. Es ist völlig natürlich, dass sie Fehler machen, woher sollen sie es denn besser wissen? Es ist aber immer nützlich, wenn Ki…"
         },
         {
           "id": "nuri-15-2",
-          "title": "Teil 2",
+          "title": "Kleine Nuri, Ganz Groß, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-15-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Kleine Nuri, Ganz Groß, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Kleine Nuri, Ganz Groß, Teil 1 Nuri war ihr Körper immer noch unangenehm. Sie gingen im Moment zur Fabrik und obwohl Dean protestiert hatte, war Elli der Überzeugung, dass es…"
         },
         {
           "id": "nuri-16-1",
-          "title": "Teil 1",
+          "title": "Das Uria-Survival-Training, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-16-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Das Uria-Survival-Training, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Kleine Nuri ganz groß, Teil 2 Irgendwo jenseits des heute observierbaren Universums jagte die Second Chance durch die Leere. Dieses Raumschiff war menschlicher Bauart und…"
         },
         {
           "id": "nuri-16-2",
-          "title": "Teil 2",
+          "title": "Das Uria-Survivaltraining, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-16-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Artikel: Das Uria-Survivaltraining, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das Uria-Survivaltraining, Teil 1"
         },
         {
           "id": "nuri-17-1",
-          "title": "Teil 1",
+          "title": "Das unschuldige Monster, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-17-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Das unschuldige Monster, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das Uria-Survivaltraining, Teil 2 In den tiefen Kerkern des königlichen Palastes von Alagadda kam es dieser Tage zu noch absonderlicheren Aktivitäten, als es sonst für die fi…"
         },
         {
           "id": "nuri-17-2",
-          "title": "Teil 2",
+          "title": "Das unschuldige Monster, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-17-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Das unschuldige Monster, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das unschuldige Monster, Teil 1 Nuri schlummerte schon halb und stand wieder vor der Tür, als ihre Lebensgeister von Kälte und frischer Luft wieder geweckt wurden. Dean trug…"
         },
         {
           "id": "nuri-18-1",
-          "title": "Teil 1",
+          "title": "Machbarkeitsnachweis, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-18-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Machbarkeitsnachweis, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Das unschuldige Monster, Teil 2 Nuri war völlig teilnahmslos, als man sie aus dem Helikopter zerrte und auf ein Flugzeug verlud. Sie reagierte wie auf Autopilot. Frau Fukuda hat…"
         },
         {
           "id": "nuri-18-2",
-          "title": "Teil 2",
+          "title": "Machbarkeitsbeweis, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-18-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Artikel: Machbarkeitsbeweis, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Machbarkeitsnachweis, Teil 1 Der Botschafter von Alagadda war zufrieden. Er hatte seinem Ego genüge getan und endlich ein Problem bereinigt, dass ihn über Jahrhunderte hinweg gepl…"
         },
         {
           "id": "nuri-19-1",
-          "title": "Teil 1",
+          "title": "Womit niemand rechnete, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-19-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Womit niemand rechnete, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Machbarkeitsbeweis, Teil 2 Das Mädchen namens Nuri sprang gegen das Glas und hinterließ mit ihrer Faust merkliche Sprünge darin."
         },
         {
           "id": "nuri-19-2",
-          "title": "Teil 2",
+          "title": "Womit niemand rechnete, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-19-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Womit niemand rechnete, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Womit niemand rechnete, Teil 1 Die Trauerfeier vom Oma Nikitin war schlicht und einfach, wie fast alles im Dorf. Trotzdem war am Sarg Bestürzung zu hören, als man die sterblic…"
         },
         {
           "id": "nach-dem-ende",
           "title": "Nach dem Ende",
           "url": "http://scp-wiki-de.wikidot.com/nach-dem-ende",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Artikel: Nach dem Ende Original-Autor: Dr Ore Der Himmel hatte ein tiefes Grau angenommen und es regnete in Strömen. Neun hielt das nicht davon ab, in ihrem schwarzen Kleid Wache zu halten. Ihr Flügel waren verborgen und mit leerem Blick betrachtete sie das Gr…"
         },
         {
           "id": "die-frau-und-die-ratten",
@@ -2767,7 +3141,7 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-2bb0bd33ba4aa7d5d843158be3f0aa523791f680809ff01a82bc42e78ac30465"
+        "structureHash": "sha256-d103d912dfed5182fdb9e87b527cdf7d13a9765f48e7c7102939d92a0a6603f7"
       },
       "primaryArticles": [
         {
@@ -2787,7 +3161,7 @@
           "sourceManifest": "manifest_tales",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "os": 3,
+          "os": 4,
           "desc": "Alleine. Im Wald. Im Dreck liegend. Fast eine ganze Stunde liege ich bereits auf ein und demselben Fleck. Ein stinknormaler Einsatz also. Es ist bereits April und trotzdem ist es immer noch verdammt kalt. Trotz der Kälte des nächtlichen Süden von Deutschland i…"
         },
         {
@@ -2869,11 +3243,13 @@
         },
         {
           "id": "personaldatenblatt-henrik-jensen",
-          "title": "Lt. Henrik Jensen",
+          "title": "Personaldatenblatt: Henrik Jensen",
           "url": "http://scp-wiki-de.wikidot.com/personaldatenblatt-henrik-jensen",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Elitesoldat, Scharfschütze und Spezialist für verdeckte Operationen in der MTF seit 2010."
+          "os": 2,
+          "desc": "Vollständiger Name: Henrik Jensen Geboren am: 28. August 1981 in Kopenhagen, Dänemark Dänisch (da-N), südjütischer Dialekt"
         },
         {
           "id": "personaldatenblatt-johan-frey",
@@ -3165,29 +3541,38 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-10cc226c1c3c6914a8a9be7fc9bc8596f06598e4232a92bb538beb709850a60b"
+        "structureHash": "sha256-d2df9ba2cdd5ee29a1686c053bcfd142823e799c35eddabb4c11d84e2bed658a"
       },
       "primaryArticles": [
         {
           "id": "prologue-you-can-check-out-any-time-you-want",
-          "title": "Du kannst auschecken, wann auch immer du willst ...",
+          "title": "Du kannst auschecken, wann auch immer du willst",
           "url": "http://scp-wiki-de.wikidot.com/prologue-you-can-check-out-any-time-you-want",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Sloth's Pit, Wisconsins Aufzeichnungen anomaler Vorfälle Notruf vom 18.10.2017 aus dem Pyramid Inn, Sloth's Pit, Wisconsin, der von der Douglas County Notrufzentrale angenommen wurde Beginne Transkript"
         },
         {
           "id": "chapter-1-corvophobia",
-          "title": "Corvophobie",
+          "title": "Kapitel 1 Corvophobie",
           "url": "http://scp-wiki-de.wikidot.com/chapter-1-corvophobia",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Der 19. Oktober Halloween stand im mittleren Westen bereits vor der Tür. Damit kam auch die Verfärbung der Blätter, das Aufstellen von Schaumstoffskeletten, das Servieren von Kuchen in verschiedenen Geschmacksrichtungen und in der kleinen Stadt Sloth's Pit, Wi…"
         },
         {
           "id": "chapter-2-here-comes-the-bogeyman",
           "title": "Hier kommt der Schwarze Mann",
           "url": "http://scp-wiki-de.wikidot.com/chapter-2-here-comes-the-bogeyman",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Der 20. Oktober Sloth's Pit, Wisconsin, war ruhig. Das fühlte sich falsch an: Halloween war nur noch knapp eine Woche entfernt und es sollte nur so von Kindern wimmeln, die gerade auf dem Nachhauseweg vor den Schaufenstern des Kostümladens The Witch's Hut anha…"
         }
       ],
       "supplementLinks": [],
@@ -3368,78 +3753,108 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-d44c16cbf2f91ffc14145bb41a13c37e20854df250ee94bdf40c5de411303edb"
+        "structureHash": "sha256-725ee9c329907d9965549fc7c27b1397be70c522d70785536449528591fc86f0"
       },
       "primaryArticles": [
         {
           "id": "urban-legends",
           "title": "Urbane Legenden",
           "url": "http://scp-wiki-de.wikidot.com/urban-legends",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Bleib mir weg mit diesen scheiß urbanen Legenden. Gott, man könnte meinen, in unserer Branche müsste man es besser wissen."
         },
         {
           "id": "grasp-on-reality",
           "title": "Verständnis der Realität",
           "url": "http://scp-wiki-de.wikidot.com/grasp-on-reality",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Lass mich dir was über Realitätsbändiger erzählen. Zuallererst bevorzugen wir es, sie als Bixbies zu bezeichnen. Wieso? Erstens, im Falle, dass jemand versehentlich etwas vor einem Zivilisten sagt, kapieren die nicht, worum es geht. Zweitens, wenn du mit einem…"
         },
         {
           "id": "property-values",
           "title": "Immobilienwerte",
           "url": "http://scp-wiki-de.wikidot.com/property-values",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Das alles tut mir wirklich leid. Ich wusste gleich, dass wir in Schwierigkeiten waren, als Barnes auf deine Tochter geschossen hat."
         },
         {
           "id": "nobody-knows",
           "title": "Niemand weiß Bescheid",
           "url": "http://scp-wiki-de.wikidot.com/nobody-knows",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Tja, Scheiße gelaufen. Ja, ich würde sagen, du hast den Bastard erwischt. Viel toter als das wird er nicht. Okay, beruhige dich. Du wirst nicht zur D-Klasse. Atme, Junge."
         },
         {
           "id": "going-my-way",
           "title": "Meinen eigenen Weg gehen",
           "url": "http://scp-wiki-de.wikidot.com/going-my-way",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Okay, so ist das passiert. Nein, Sir, ich würde Sie nicht anlügen. Ich werde mich auf die reinen Fakten begrenzen. Ja, Sir. Nein, Sir. Die Tintenfische waren echt. Ich habe sogar Bilder. Nein, Sir, es waren keine Tintenfische im Dorf."
         },
         {
           "id": "relationskips",
           "title": "Beziehungen",
           "url": "http://scp-wiki-de.wikidot.com/relationskips",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "In unserem Berufsfeld lohnt es sich nicht, eine Beziehung einzugehen. Das erzählen sie euch immer wieder. Aber ihr werdet es tun. Dafür sind wir dumm genug."
         },
         {
           "id": "orientation",
           "title": "Einweisung",
           "url": "http://scp-wiki-de.wikidot.com/orientation",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Willkommen bei eurer Einweisung. Ich bin Agent Max Lombardi und heute euer Ausbilder, weil mein Bein gebrochen ist und mich jemand aus der Personalabteilung hasst."
         },
         {
           "id": "trick-or-treat",
           "title": "Süßes oder Saures",
           "url": "http://scp-wiki-de.wikidot.com/trick-or-treat",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Hey Kumpel, nettes Kostüm. Ja, mir gefällt es, dass es nur dein Gesicht mit ein paar Fäden dran ist. Okay, das ist weit genug. Ja, das ist eine echte Knarre. Wieso kommst du also nicht leise mit? So ist's recht. Komm hier rüber und wir können uns etwas unterha…"
         },
         {
           "id": "command-performance",
           "title": "Befehle befolgen",
           "url": "http://scp-wiki-de.wikidot.com/command-performance",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Scheiße! Verdammte Scheiße … Eröffnet das Feuer! Schießt! Scheiße, es läuft immer noch. Schießt ihm nicht auf den Kopf. … Ich … Kimura! Scheiße!"
         },
         {
           "id": "hiccup-jacet",
           "title": "Am Ende",
           "url": "http://scp-wiki-de.wikidot.com/hiccup-jacet",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Hehe. Es ist lustig. Ich erzähle meinen Jungs immer, dass sie ihr Leben nicht für die Foundation opfern sollten. Lass es einen anderen Bastard für dich machen. Aber hier bin ich. Ein scheiß Heuchler, das bin ich. Aber niemand hat mir je den Ruhestand versproch…"
         }
       ],
       "supplementLinks": [],
@@ -3613,15 +4028,18 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-9b805988bbc36e3c1b5125530c6ef0c60edf73c95ba7e32e7c18da4124f62b07"
+        "structureHash": "sha256-2aa7f84ff41e75a7bb77f3c8151b21536dc5d409d5ceaec0bb9740d0f115e81c"
       },
       "primaryArticles": [
         {
           "id": "days-gone-by",
-          "title": "Auftakt: Erste Glocke",
+          "title": "Auftakt: Erste Glocken",
           "url": "http://scp-wiki-de.wikidot.com/days-gone-by",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "« | HUB | Teil Eins »"
         },
         {
           "id": "scp-1833",
@@ -3731,29 +4149,38 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-e3c5537d10cb16687f4331de00b1a99edd29cacb9c60ae29ef0e0e3614180bee"
+        "structureHash": "sha256-de45ff814a827d5ab2fb903aeb7a55db18fa9b7128be8641310df9a3149bffa4"
       },
       "primaryArticles": [
         {
           "id": "1-mr-headless",
           "title": "1. Mr. Headless",
           "url": "http://scp-wiki-de.wikidot.com/1-mr-headless",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Ohscheißeohscheißeohscheißeohscheiße. Mein Name ist Jeremy Adams und ich bin 22 Jahre alt und werde von einem Monster gejagt. Ich weiß nicht, was hier los ist. Ich weiß nicht, wie das möglich sein kann, oder was ich jetzt tun soll. Das Ding hört nicht auf. Ich…"
         },
         {
           "id": "mr-clank",
           "title": "2. Mr. Clank",
           "url": "http://scp-wiki-de.wikidot.com/mr-clank",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Mr. Clank erwachte plötzlich, so wie jedes Mal, und schaute sich blinzelnd um. Die Sonne strahlte immer noch ziemlich hell durch die Sturmwolkenfetzen. Die große Stadt glänzte in der Ferne, so hell und frisch wie neues Silber. Mr. Clank streckte sich und spürt…"
         },
         {
           "id": "3-mr-money",
           "title": "3. Mr. Money",
           "url": "http://scp-wiki-de.wikidot.com/3-mr-money",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Hey. Mein Name ist Mr. Money. Keine Sorge, ich brauche nur jemanden zum Reden. Da nur wir beide in diesem Bus sitzen, kannst es genauso gut du sein."
         },
         {
           "id": "4-mr-lie",
@@ -3769,8 +4196,11 @@
           "id": "5-mr-mad",
           "title": "5. Mr. Mad",
           "url": "http://scp-wiki-de.wikidot.com/5-mr-mad",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Stripes, dieser gottverdammte Bastard. Ich habe gerade die Nachrichten gehört – er hat zwei der Anderen gekillt. Immerhin gibt es keinen Abbruch. Aber trotzdem."
         },
         {
           "id": "interval-1",
@@ -3786,15 +4216,21 @@
           "id": "6-mr-stripes",
           "title": "6. Mr. Stripes",
           "url": "http://scp-wiki-de.wikidot.com/6-mr-stripes",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Ich habe sehr lange Beine. Sehr lang. Lang genug, um eine Schlucht zu überspannen, wenn ich will, dass sie das tun. Wenn ich verlange, dass sie das tun. Und auch lange Finger. Die Finger eines Pianisten, oder eines Erwürgers. Lang und dünn. Zum Erdrosseln gesc…"
         },
         {
           "id": "ohhello",
           "title": "7. Mr. ███████████",
           "url": "http://scp-wiki-de.wikidot.com/ohhello",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Ah, ja. Ja, ich denke ich bin derjenige, den du sehen willst. Ich habe dich erwartet, um ehrlich zu sein. Oh, bitte. Sitz nicht dort. Ich komme leise rüber, aber du solltest… ach egal, wie dem auch sei, bitte mach keinen Rummel, wenn du da sitzt. Ich komme nic…"
         },
         {
           "id": "8-mr-moon",
@@ -3810,29 +4246,41 @@
           "id": "9-mr-clumsy",
           "title": "9. Mr. Clumsy",
           "url": "http://scp-wiki-de.wikidot.com/9-mr-clumsy",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Liebes Tagebuch Mein Name ist Mr. Clumsy und ich bin heute 47 Mal gestorben. Ich denke das erste Mal war, als ich den Weg entlang ging. Ich ging gerade rüber zu einem Kaktus, dachte ich kann dort etwas Wasser bekommen. Also hab ich mein Taschenmesser rausgehol…"
         },
         {
           "id": "10-mr-mission",
-          "title": "10. Mr. Mission",
+          "title": "10. Mr Mission",
           "url": "http://scp-wiki-de.wikidot.com/10-mr-mission",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Die Zeit: Mitternacht. Der Ort: Eines der düsteren Etablissements, welche die Stadt zu bieten hat. Die Person: Ich selbst, natürlich. Für den besseren Teil einer Stunde saß ich hier, nahm gelegentlich einen Schluck von dem Sea Fizz, den ich gekauft habe, was e…"
         },
         {
           "id": "interval-2",
           "title": "Interval 2",
           "url": "http://scp-wiki-de.wikidot.com/interval-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Mr. Appleseed. Ernsthaft, das ist mein Name. Und wenn du es nicht wissen würdest, wannimmer ich nieße, huste oder furze kommen Apfelsamen heraus. Das ist, natürlich, nur noch schlimmer gemacht durch die Tatsache, dass ich von der Foundation aufgesammelt wurde…"
         },
         {
           "id": "11-mr-feather",
           "title": "11. Mr. Feather",
           "url": "http://scp-wiki-de.wikidot.com/11-mr-feather",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Mr. Feather schwebt von einer Klippe herab und flattert vierhundert Fuß hinunter, an Klumpen von haarigen gräsernen und steinernen Schwalbennestern vorbei und schlägt am Grund auf dem Boden mit einem dumpfen Knall auf. Er stöhnt und zieht sich an seinem Ellenb…"
         },
         {
           "id": "mr-laugh",
@@ -3848,23 +4296,31 @@
           "id": "13-mr-purple",
           "title": "13. Mr. Purple",
           "url": "http://scp-wiki-de.wikidot.com/13-mr-purple",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Faminepulse"
+          "os": 2,
+          "desc": "☦Ernsthaft, lies dies nicht!☦ Die Spitze meines Gehstocks war sehr blutdurstig und der Punk, an dem sie ihren Durst stillte, konnte sich nicht dagegen wehren. Dann zog sich Stahlzunge, rubinroten Geifer sabbernd, aus der Schädelwunde des Anwohners mit einer za…"
         },
         {
           "id": "14-mr-brass",
           "title": "14. Mr. Brass",
           "url": "http://scp-wiki-de.wikidot.com/14-mr-brass",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Du folgst in einer Linie deinem Wanderkollegen, deine Füße ein paar Schritte hinter ihm. Du vermutest, dass er freundlich ist, als du ihn das erste Mal getroffen hast. „Unterhaltsame Truppe“, erinnerst du dich. Er war ein Redner, ein Hintergrund deiner pragmat…"
         },
         {
           "id": "15-ms-sweetie",
           "title": "15. Ms. Sweetie",
           "url": "http://scp-wiki-de.wikidot.com/15-ms-sweetie",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Also das war´s, nicht wahr? Ja, richtig, ich bin Ms. Sweetie. Die einzige Frau unter dem ersten Schwung von Mistern. Wie der einzige, weibliche Schlumpf. Du weist, Frauen machen mehr als die Hälfte der Weltbefölkerung aus. Du musst schon zugeben, dass eine Ali…"
         },
         {
           "id": "mr-fish",
@@ -3880,15 +4336,21 @@
           "id": "end",
           "title": "Ende",
           "url": "http://scp-wiki-de.wikidot.com/end",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Es war nicht so, dass ich mich nicht schuldig fühlte. Natürlich fühlte ich mich schuldig. Aber manchmal hat ein Mann zu tun, was ein Mann tun muss, um zu überleben und als ich auf den Tank mit Mr. Fish starrte, der der letzte Fang meiner Mission war, war alles…"
         },
         {
           "id": "epilogue",
           "title": "Epilogue",
           "url": "http://scp-wiki-de.wikidot.com/epilogue",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Du erwachst langsam in einem leeren weißen Raum. Du kannst dich an nichts erinnern. Warte, das stimmt nicht. Du weißt, wie man spricht und geht, was Dinge sind, doch manche Dinge, z. B. wie du dorthin gelangt bist, was dies für ein Ort ist und wer du bist, sch…"
         }
       ],
       "supplementLinks": [],
@@ -3984,7 +4446,7 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-7c0e127b92022bd3fdf0276d579821a7ef6b1d1948a59f4b2d42d96b3a3058a9"
+        "structureHash": "sha256-de5d741aceeb6b6cbb42b840b6403a5036505cd0d1d84decfb9a4b79afb5dd9f"
       },
       "primaryArticles": [
         {
@@ -4048,15 +4510,21 @@
           "id": "goc-supplemental-thaumworkings",
           "title": "Abschrift eines Vortrags referiert von Professor ████████████ über Thaumatische Wirkweisen.",
           "url": "http://scp-wiki-de.wikidot.com/goc-supplemental-thaumworkings",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Ich sehe, dass meine kleine Aussage beim letzten Mal die Aufmerksamkeit aller auf sich gezogen hat. Lassen Sie uns darauf eingehen."
         },
         {
           "id": "goc-supplemental-qandq",
-          "title": "Abschrift eines Vortrags referiert von Professor ████████████: Ergebnis, F und A.",
+          "title": "Abschrift eines Vortrags referiert von Professor ████████████: Ergebnis, F. und A.",
           "url": "http://scp-wiki-de.wikidot.com/goc-supplemental-qandq",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Und wir sind zurück für den letzten Teil dieses Seminars. Wir sind fast fertig. Ich habe nur noch ein paar Dinge zu sagen und dann können wir für die Nacht Pause machen."
         },
         {
           "id": "kte-2013-kapala-mendes",
@@ -4082,8 +4550,11 @@
           "id": "memory",
           "title": "Gedächtnis",
           "url": "http://scp-wiki-de.wikidot.com/memory",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "…und mit Wasser runterspülen. Erledigt. Bald werde ich glauben, dass der 21. Dezember 2012 ein ganz normaler, langweiliger Tag war. Ich bin froh, dass ich diese Erfahrung vergessen kann. Diejenigen, die einen höheren Rang haben, werden die Erinnerung immer bew…"
         },
         {
           "id": "iteration-0",
@@ -4099,15 +4570,21 @@
           "id": "static-in-my-attic",
           "title": "Statische Ladung in meinem Oberstübchen",
           "url": "http://scp-wiki-de.wikidot.com/static-in-my-attic",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Da ist ein Loch in meinem Kopf. Es weckt mich auf und schreit wie immer in meinen Träumen. Es ist drei Uhr morgens in der Antarktis, aber in der hellen Januarsonne würde man das nicht merken. Ein Eiweiß-Riegel und eine Flasche Schneeschmelze werden mühsam heru…"
         },
         {
           "id": "goc-tale-sequence-assessment",
           "title": "\"Lagebeurteilung\"",
           "url": "http://scp-wiki-de.wikidot.com/goc-tale-sequence-assessment",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "\"Es ist viel zu früh, um Team Sparkplug zurück ins Feld zu schicken.\" D.C. al Fine, die Untergeneralsekretärin der Global Occult Coalition, stand in einer Weite aus leerer Schwärze, umgeben von einhundertundacht Lichtpunkten. Heute hatte sie sich entschieden w…"
         },
         {
           "id": "feindhandlung",
@@ -4143,29 +4620,41 @@
           "id": "nuri-11-1",
           "title": "Restaurant der Killer, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nuri-11-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Restaurant der Killer, Teil 1 Original-Autor: Dr Ore Letztes Mal bei Nuri: Die Fleischmafia, Teil 2 Elli machte Fortschritte dabei, Nuris Tier zu entschlüsseln. Sie war sich mittlerweile sicher, dass es eine Art Trance-Zustand war, hervorgerufen durch…"
         },
         {
           "id": "nuri-11-2",
           "title": "Restaurant der Killer, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nuri-11-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "Artikel: Restaurant der Killer, Teil 2 Original-Autor: Dr Ore Letztes Mal bei Nuri: Restaurant der Killer, Teil 1 Nuri hatte mittlerweile ernsthaft Hunger. Leider würde es noch eine Weile dauern, bis ihre Würstchen kamen."
         },
         {
           "id": "o5-goc",
           "title": "O5-GOC",
           "url": "http://scp-wiki-de.wikidot.com/o5-goc",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Ausschnitte gelöschter Videodateien. Agent ██ ██: Hey! Neuer! Agent Luthor Chameleon: Hä? I-Ich weiß nichts über die GOC!"
         },
         {
           "id": "going-my-way",
           "title": "Meinen eigenen Weg gehen",
           "url": "http://scp-wiki-de.wikidot.com/going-my-way",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Okay, so ist das passiert. Nein, Sir, ich würde Sie nicht anlügen. Ich werde mich auf die reinen Fakten begrenzen. Ja, Sir. Nein, Sir. Die Tintenfische waren echt. Ich habe sogar Bilder. Nein, Sir, es waren keine Tintenfische im Dorf."
         },
         {
           "id": "keine-eingaben-erhalten",
@@ -4181,22 +4670,30 @@
           "id": "2521-escaped",
           "title": "⚠︎ ⬤⬤|⬤⬤⬤⬤⬤|⬤⬤|⬤? ⚠︎",
           "url": "http://scp-wiki-de.wikidot.com/2521-escaped",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6
         },
         {
           "id": "neun-8",
           "title": "Der Kampf der Freien",
           "url": "http://scp-wiki-de.wikidot.com/neun-8",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Neun: Neuns Leere Die Global Occult Coalition unterhielt als weltweiter Zusammenschluss zahlreicher im anomalen angesiedelten Gruppierungen Horchposten in aller Herren Lande, um schnell auf Vorfälle reagieren zu können. Davon betroffen war a…"
         },
         {
           "id": "neun-9",
           "title": "Zeitbombe",
           "url": "http://scp-wiki-de.wikidot.com/neun-9",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Neun: Der Kampf der Freien Winter tanzte ihren Safety Dance und blieb damit weiterhin unangreifbar für Reier, der sie langsam umkreiste, auf der Suche nach einer Schwachstelle in ihrer Verteidigung."
         },
         {
           "id": "quiet-days",
@@ -4917,7 +5414,7 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-28445034f94092a2bff71b90bf02b343dd1a7c85dbf348cfe5d4af689226e257"
+        "structureHash": "sha256-4dfe35cc5542f7595e60f860d6132a0a258ebb352a5173099f56c3b777794beb"
       },
       "primaryArticles": [
         {
@@ -5009,10 +5506,13 @@
         },
         {
           "id": "experiment-log-158-ag",
-          "title": "Experimentprotokoll 158-AG",
+          "title": "Experiment-Log 158-AG",
           "url": "http://scp-wiki-de.wikidot.com/experiment-log-158-ag",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Experiment-Log von: Professor K. P. Crow, betreffend der Benutzung von SCP-158 für das „Olympia Project“. Datum: 29-11-2008"
         }
       ],
       "supplementLinks": [],
@@ -5174,24 +5674,28 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-ce65fd1e67af40ab81e7f34a49c406bf3cd3c4cf98f867fe81f3d03db7cc62d3"
+        "structureHash": "sha256-b44f1f8b299d928eb784b2cfd94f02a88fb15fec339743e983e456bc9b3940c0"
       },
       "primaryArticles": [
         {
           "id": "static-in-my-attic",
-          "title": "Statik auf meinem Dachboden",
+          "title": "Statische Ladung in meinem Oberstübchen",
           "url": "http://scp-wiki-de.wikidot.com/static-in-my-attic",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Ein prophetischer Ausbruch. Ein ukrainischer Urlaub. Ein päpstliches Konklave."
+          "os": 0,
+          "desc": "Da ist ein Loch in meinem Kopf. Es weckt mich auf und schreit wie immer in meinen Träumen. Es ist drei Uhr morgens in der Antarktis, aber in der hellen Januarsonne würde man das nicht merken. Ein Eiweiß-Riegel und eine Flasche Schneeschmelze werden mühsam heru…"
         },
         {
           "id": "hot-latitudes-cool-attitudes",
-          "title": "Heiße Gefilde, Kühle Attitüden",
+          "title": "Heiße Gefilde, kühle Attitüden",
           "url": "http://scp-wiki-de.wikidot.com/hot-latitudes-cool-attitudes",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Ein Tomorrowland-Überfall. Ein Ausflug in den Olive Garden. Eine Entführung."
+          "os": 1,
+          "desc": "Ich stehe in der Schlange für Space Mountain, als das Loch zu schreien beginnt. 23 skidoo! Oh, Mama, Mama, Mama! ich rutsche unter dem Geländer durch und beginne zu laufen. Dann Henry, Henry, Frankie du hast mich nicht mal getroffen. Der Handschuh wird dazu pa…"
         },
         {
           "id": "scp-3005",
@@ -5534,16 +6038,18 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-e43d0168f32f5a6097d12267ad5406232a3204c87a98a93b5c24367ac3505c17"
+        "structureHash": "sha256-f0de37caf1041e15c521c1c76bc83c2417063cf61c43e4c09dad55e49cfd4e9f"
       },
       "primaryArticles": [
         {
           "id": "lhsein-s-proposal",
-          "title": "Und...",
+          "title": "L.H.Seins Vorschlag",
           "url": "http://scp-wiki-de.wikidot.com/lhsein-s-proposal",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "1.1.2014 - Heute habe ich ein Notizbuch genommen. 2.1.2014 - AUs Beziehungen ergeben sich neue Informationen. 3.1.2014 - Ich bin erleichtert, dass es einen Unfall gab. 4.1.2014 - Die Vergangenheit schuf jetzige Zweifel. 5.1.2014 - Das Jetzt beugt sich, die Vergangenheit zu berühren. 6.1.2014 - Die Vergangenheit weicht dem Jetzt. 7.1.2014 - Die Geschichte beginnt. Und... - Die Geschichte begann."
+          "os": 6,
+          "desc": "Login : qkfkadms_djswpsk_dnflfmf_dPtkdcl_ahtgoTejs_rhtdmfh_epfurksek_ DBMS classic ver.19_._._. on _._._. Ihre Sitzung wird protokolliert. Geben Sie hier ihre Suchanfrage ein. [_S_C_P_-_0_0_1_._._._] SUCHE……. SALAMANDER IST KEINE ECHSE Suche…"
         }
       ],
       "supplementLinks": [],
@@ -5620,15 +6126,18 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-d6a86bace6fc3f43fd64395ad688ea04250020200aa773d31698fd7be4a393d6"
+        "structureHash": "sha256-afa9ca3d6126ef7bcf9b877dda8abbaca59e58d734e9f1ad50d0bb79ba435604"
       },
       "primaryArticles": [
         {
           "id": "apres-aleph-team-10",
-          "title": "Team 10",
+          "title": "Team 10: Faust, Peterson und Sturm",
           "url": "http://scp-wiki-de.wikidot.com/apres-aleph-team-10",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Erster Handlungsbogen: Das Ende, aber auch ein Neuanfang Kapitel 1: Willkommen im Berg von Einer von Rabe Kapitel 2: Huckepack von Einer von Rabe"
         },
         {
           "id": "apres-aleph-partie-1-le-commencement",
@@ -5833,7 +6342,7 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-77213ec282b936d7194d1d9142700086d712e8f7c5ef5af021faba75e3647cc8"
+        "structureHash": "sha256-70ef2144491ce2bcffe33c528fd72a2a99d1fccdb3ab365044d598b127e38502"
       },
       "primaryArticles": [
         {
@@ -5886,11 +6395,13 @@
         },
         {
           "id": "initiative-zur-wiederherstellung-der-menschheit",
-          "title": "Die Initiative zur Wiederherstellung der Menschheit",
+          "title": "Initiative zur Wiederherstellung der Menschheit",
           "url": "http://scp-wiki-de.wikidot.com/initiative-zur-wiederherstellung-der-menschheit",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Die Initiative zur Wiederherstellung der Menschheit setzt sich aus ehemaligen Foundation-Androiden zusammen, die versuchen die Menschheit auf einem alternativen Weg wiederzubeleben. Zu diesem Zweck versuchen sie verschiedenen Lebewesen einen menschlichen Geist zu geben oder menschenähnliche Organismen zu kreieren, deren Genom von den Nanomaschinen nicht als Ziel angesehen wird. Ein weiterer Versuch stellt das Unterfangen dar, die Androiden selbst mit variierendem Erfolge zu \"vermenschlichen\". In der Initiative gibt es verschiedene Lager, zwischen denen eine unterschiedliche Dynamik herrscht."
+          "os": 6,
+          "desc": "Initiative zur Wiederherstellung der Menschheit Lager der Initiative Beziehungen zu anderen Interessengruppen Objekte/Geschichten"
         },
         {
           "id": "antihuman-fraktion",
@@ -6008,15 +6519,21 @@
           "id": "loved-sushi",
           "title": "Ein geliebtes Lebensmittelerbe und eine Reflexion darüber",
           "url": "http://scp-wiki-de.wikidot.com/loved-sushi",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Aktiviere… … … … Überprüfe Energieversorgung… … … … Überprüfung abgeschlossen. Kalibriere sensorische Ausrüstung… … … … Kalibrierung abgeschlossen… MFU-65098776, bereit zum Einsatz"
         },
         {
           "id": "gray-condolences",
           "title": "Graues Beileid",
           "url": "http://scp-wiki-de.wikidot.com/gray-condolences",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Soweit das Auge reichte, ist der Raum nanomaschinen-grau. Dort lag ein Androide … nun, er war mal ein Androide gewesen. Sein metallischer Körper ist von Löchern durchbohrt und trieft von geschmolzenem Metall."
         },
         {
           "id": "heute-habe-ich-etwas-neues-gelernt",
@@ -6062,15 +6579,21 @@
           "id": "no-sushi-no-life",
           "title": "Sushiblade-Kardinal",
           "url": "http://scp-wiki-de.wikidot.com/no-sushi-no-life",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Kulturelles Erbe aus der Vorzeit ist für Androiden und Menschen, die sich dafür interessieren, dasselbe. Modellnummer EU-56657876, welche sich selbst \"Kunihiko\" nannte, beschäftigte sich mit androider Unterhaltung oder Kultur. Die Maschine hatte vor einer Weil…"
         },
         {
           "id": "cant-recognize",
           "title": "Von der Unfähigkeit, nichts außer Glück zu empfinden und einem Neuanfang",
           "url": "http://scp-wiki-de.wikidot.com/cant-recognize",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Eines Tages haben alle um mich herum nur noch gelacht. Jeder einzelne Alte in der Nachbarschaft, jeder einzelne Gymnasiast in der Gegend, sogar mein Bruder. Ich habe meinen Partner, einen Wissenschaftler, kontaktiert, um mich zu vergewissern, dass es ihm gut g…"
         },
         {
           "id": "ambrose-vineta",
@@ -6214,7 +6737,7 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-227280b6517f49643ed287e693a56ec325bd4cc1e8cf268b2c0a4652c61d223c"
+        "structureHash": "sha256-e59369c91b98c1daffec0ee421adc6c1893fab9478071320707743fd57fdede2"
       },
       "primaryArticles": [
         {
@@ -6597,25 +7120,33 @@
         },
         {
           "id": "nexus-11-1",
-          "title": "Teil 1",
+          "title": "Trickster Heist, Teil 1",
           "url": "http://scp-wiki-de.wikidot.com/nexus-11-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Trickster Heist Teil 1 / Teil 2 / Teil 3"
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Dean, Teil 3 Viktor war glücklich. Endlich saß er mal ganz in Ruhe auf seiner Terrasse, schlürfte einen Kakao, die Vögel zwitscherten und mit einer gewissen Belustigung hörte er, wie sich Mathilda unten lautstark mit dem Rasenmäher ab…"
         },
         {
           "id": "nexus-11-3",
           "title": "Trickster Heist, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-11-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Trickster Heist, Teil 2 Das Einfangen des blauen Lastenkrokodils war noch in vollem Gange, als Viktor und die anderen den Waggon wieder erreichten. Mathilda erschien plötzlich am anderen Ende des Raums aus dem Nichts."
         },
         {
           "id": "nexus-11-2",
           "title": "Trickster Heist, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-11-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Trickster Heist, Teil 1 \"GpExpress?\", fragte Viktor. Von einer solchen Firma hatte er noch nie etwas gehört."
         },
         {
           "id": "budgetkuerzungen",
@@ -6790,7 +7321,7 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-7f6de9f1d57fa50c4a314daafafe2ea5e59e80989e0afcc76a6621c46c2c9bc0"
+        "structureHash": "sha256-3fcc4fc6b5deb29cf996db9b1dedb442d56be3e3439cdb356e11c87bc14cf9ef"
       },
       "primaryArticles": [
         {
@@ -6817,8 +7348,11 @@
           "id": "brv-dokument-blaue-aufruestung",
           "title": "BRV-Dokument - Operation \"blaue Aufrüstung\"",
           "url": "http://scp-wiki-de.wikidot.com/brv-dokument-blaue-aufruestung",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Das folgende Dokument beschreibt die bevorstehende Operation \"blaue Aufrüstung\". Um dieses Dokument vor Fremdzugriff zu schützen, ist das Protokoll BRAVA-SP10 stetig zu beachten. Weiterhin darf dieses Dokument auf keinen Fall an die Öffentlichkeit gelangen, be…"
         },
         {
           "id": "leben-im-untergrund",
@@ -6834,8 +7368,11 @@
           "id": "fcs-krk-b3",
           "title": "Informationsdatenblatt: FCS KRK B3",
           "url": "http://scp-wiki-de.wikidot.com/fcs-krk-b3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Informationen Technische Informationen Unter dem dritten Flotten-Zusammenschluss der FCS versteht man einen Himmelskriegsschiff-Verband, der ein Teil der Streitkraft der FCS ist und dem direktem Befehl des Ministeriums für militärische Angelegenheiten unterste…"
         }
       ],
       "supplementLinks": [],
@@ -6896,7 +7433,7 @@
         "emptySectionTitle": "Artikel",
         "allowUntaggedMembers": true,
         "membershipPolicy": "officialHubWorks",
-        "structureHash": "sha256-f02d8dfba3f28bb261e2984060ebedda78d5818fe141fec7dd755a6a7fb2c690"
+        "structureHash": "sha256-12e4beaab31475263b843864c4544ec186fb7e891d41fd66675361dc792c3f95"
       },
       "primaryArticles": [
         {
@@ -7135,15 +7672,21 @@
           "id": "skp-hintergrund",
           "title": "Bericht über Realität R-3378-DE \"SKP-Universum\"",
           "url": "http://scp-wiki-de.wikidot.com/skp-hintergrund",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "Diese Dokumente enthalten eine Zusammenfassung an Informationen, die während einer teilweisen Realitätenkonjunktion (Zwischenfall #028-DE/I2) aus dem lokalen Netzwerk aus der Parallel-Realität-3378-DE (inoffiziell auch \"SKP-Universum'' genannt) geborgen wurden…"
         },
         {
           "id": "ueber-das-skp",
           "title": "Über das Sonderkommando für Paranormales",
           "url": "http://scp-wiki-de.wikidot.com/ueber-das-skp",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 14,
+          "desc": "Dieser Artikel ist archiviert und nicht mehr als kanonisch zu betrachten! Die Menschheit existiert in ihrer heutigen Form seit etwa einer viertel Millionen Jahren, doch nur die letzten 4.000 waren von Bedeutung."
         },
         {
           "id": "canon-hub",
@@ -7245,7 +7788,7 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-ea46f3f14f3962f156284c0612a1a6988319aa9fc5e9b90029fa109ea9a790da"
+        "structureHash": "sha256-cea31c6209c6e6b71c41608b43acf77bcd2dd1f07604177839507d94597298aa"
       },
       "primaryArticles": [
         {
@@ -7262,9 +7805,11 @@
           "id": "sayonara-heaven",
           "title": "Sayonara Heaven",
           "url": "http://scp-wiki-de.wikidot.com/sayonara-heaven",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
           "contentKind": "tale",
-          "desc": "Tod der Foundation übersetzt von Sayonara Heaven übersetzt von"
+          "os": 2,
+          "desc": "Guten Morgen, liebe Studierende, Lehrkräfte und Angestellte für allgemeine und externe Angelegenheiten. Zuallererst möchte ich allen an dieser Schule, den Schülern und den Lehrkräften, meinen Dank aussprechen. Dass unsere Hochschule all die Jahre durch dick un…"
         }
       ],
       "supplementLinks": [],
@@ -7548,15 +8093,18 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-f8c329e61f539cf5143583929420eb5a5bb92046be12feaa892c580cc9404a4b"
+        "structureHash": "sha256-74fbfc649c4ae3aa9e81485daa388b8f5d83e8e857fff8f5fcdc24f95b13587f"
       },
       "primaryArticles": [
         {
           "id": "czym-sa-obiekty-konspiracyjne",
           "title": "Was sind Verschwörungsobjekte?",
           "url": "http://scp-wiki-de.wikidot.com/czym-sa-obiekty-konspiracyjne",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "– Hallo, Doktor. – Guten Morgen, Administrator. – Herr Doktor, ich weiß, dass ich heute eigentlich unpässlich sein sollte, aber wie Sie sehen, habe ich die kleinen Probleme, die ich hatte, überwunden und ich kann mit Ihnen sprechen."
         }
       ],
       "supplementLinks": [],
@@ -7606,7 +8154,7 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-a70d6e8283b9e513018ed0a3723ff18d672937e885c09c6c93cab43526ba072b"
+        "structureHash": "sha256-3358ca5abb00aeae57f013cba0e235463c774b6a2f5cb4cc0cab4f2433d5cad7"
       },
       "primaryArticles": [
         {
@@ -7623,15 +8171,21 @@
           "id": "nexus-13-2",
           "title": "Der Zornregulator, Teil 2",
           "url": "http://scp-wiki-de.wikidot.com/nexus-13-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Das letzte Mal bei Nexus: Der Zornregulator, Teil 1 Die Raumstation Brym liegt ganz am Rand des Sternenclusters Terzan 2. Einstmals eine Bastion der Orthotanischen Koalition, war dieser Raumhafen von den Zwölf Sternen, einer Zivilisation, die mit der Koalition…"
         },
         {
           "id": "nexus-13-3",
           "title": "Der Zornregulator, Teil 3",
           "url": "http://scp-wiki-de.wikidot.com/nexus-13-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Das letzte Mal bei Nexus: Der Zornregulator, Teil 2 Beim Sushiblade wird das Sushi traditionell vor dem Kampf von den Kontrahenten angefertigt. Aura und Herr Maehara kneteten in einer Ecke auf einem Tisch ihren Reis zurecht, während Elli in der anderen Ecke zu…"
         },
         {
           "id": "scp-073",
@@ -7708,15 +8262,18 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-4d018d13270958416f8ec3b66bcceee5d463231f0f74612c2bf8fa74bb3f70e2"
+        "structureHash": "sha256-f6b24105771ca575ffcade899206d22377655dd71be4aaad0d0ee7d0c740ad30"
       },
       "primaryArticles": [
         {
           "id": "alert-lockdown-initiated",
           "title": "ALARM! SPERRUNG INITIIERT!",
           "url": "http://scp-wiki-de.wikidot.com/alert-lockdown-initiated",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Glacon, bist du da? Bin ich, Alexandra. Meine Überlebenden sind gerade gestorben… oder eher gefressen worden. Ich konnte sie einfach nicht zum E-Block bringen. Sie haben ungefähr 3 Tage post-breach überlebt, was nicht unbedingt länger als erwartet war. Und bei…"
         },
         {
           "id": "command-query-separation",
@@ -8159,15 +8716,18 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-1d78a5372497b5c3e3e0050471d8c11b1e6224a2736dab5d2d52c882be0a0ada"
+        "structureHash": "sha256-3328e6653dfe59a97a9ce03c989d97945afca6c1d37bbcd8e8be75132f3be56f"
       },
       "primaryArticles": [
         {
           "id": "in-the-clutches-of-life",
           "title": "In den Fängen des Lebens",
           "url": "http://scp-wiki-de.wikidot.com/in-the-clutches-of-life",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Eine Frau sah vom Stuhl neben seinem Krankenhausbett aus zu, wie die Brust ihres Vaters sich hob und senkte. Der Herzschlagmonitor piepte im Takt mit dem Lied, das sie über ihre Kopfhörer hörte. Sie wünschte sich, sie könnte ihren letzten Besuch mit einem Gesp…"
         },
         {
           "id": "scp-3448",
@@ -8448,7 +9008,7 @@
         "emptySectionTitle": "Artikel",
         "membershipPolicy": "officialHubWorks",
         "allowUntaggedMembers": true,
-        "structureHash": "sha256-179e12f49b05e9f6afc3f9061a4ef3f2e8f9a5577fdb955d4722a21bc2c4f3be"
+        "structureHash": "sha256-f2f53e9a6e5599d44f3930fa6df72ac7cf48936c867ed20b1a337dec391295ba"
       },
       "primaryArticles": [
         {
@@ -8545,8 +9105,11 @@
           "id": "on-the-failure-of-the-open-sky-accords",
           "title": "Über das Scheitern der \"Open Sky\"-Abkommen",
           "url": "http://scp-wiki-de.wikidot.com/on-the-failure-of-the-open-sky-accords",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Das erste Mal trafen wir Ihren Agenten Salisbury letztes Jahr um diese Zeit. Ein großer, breitschultriger Mann, Anzug und Hemd, mit einer großen, klobigen Uhr an seinem Handgelenk. Daran erinnere ich mich am besten, um ehrlich zu sein: die Art, wie er ständig…"
         },
         {
           "id": "scp-682",
@@ -8654,50 +9217,68 @@
         "allowedHosts": [
           "scp-wiki-de.wikidot.com"
         ],
-        "structureHash": "sha256-22e3f8723b9288c88fee5fd98d1096ccb14b25a8395e9eba435e50094206df67"
+        "structureHash": "sha256-a007a4e8c7df1c97ba5c2c162c95a93d118079de2ef5ebab71321cecc472af61"
       },
       "primaryArticles": [
         {
           "id": "noctua-arkana-1",
           "title": "Blutige Anfänge",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-1",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Eigentlich sollte damit schon alles gesagt sein … Na ja, Mira war eine von denen, die auf den Reiz der Stadt reingefallen waren, darum hier der kurze Abriss eines Einzelschicksals in dieser Metropole, die ihr mittlerweile vorkam wie der Vorhof zur Hölle."
         },
         {
           "id": "noctua-arkana-2",
           "title": "Die Wanderer's Library",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-2",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Das letzte Mal bei Noctua Arkana: Blutige Anfänge Auf dem Friedhof gab es einen steinernen Bogen. Jakob zeichnete auf einem der Pfeiler eine Art Symbol nach und plötzlich öffnete sich in dem Bogen der Weg zu etwas, das wie eine Bibliothek aussah."
         },
         {
           "id": "noctua-arkana-3",
           "title": "Die Leiden der jungen Mira",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-3",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Das letzte Mal bei Notgeboren: Die Wanderer's Library Mira war zurück in Berlin. Wie sich herausstellte, war ihr keine Polizei auf die Pelle gerückt. Anscheinend wirkte sich Jakobs Warnung, niemand würde Miras Geschichte glauben auch auf die Staatsgewalt aus,…"
         },
         {
           "id": "noctua-arkana-4",
-          "title": "Erster Tag auf Arbeit",
+          "title": "Der erste Tag auf Arbeit",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-4",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 1,
+          "desc": "Das letzte Mal bei Noctua Arcana: Die Leiden der jungen Mira Wer an Schizophrenie denkt, stellt sich zumeist Menschen vor, für die ein normales Leben nicht mehr möglich ist, weil sie eine Gefahr für sich oder andere darstellen. Meistens schreien sie oder tuen…"
         },
         {
           "id": "noctua-arkana-5",
           "title": "Das erste Spukhaus von Beelitz-Heilstätten",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-5",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Das letzte Mal bei Noctua Arcana: Der erste Tag auf Arbeit Es gab einen Haufen Geschrei in der Wohnung von Klaus. Frau Amsel schrie ihre Frustration über Miras Naivität heraus, Klaus brüllte der Erscheinung zu, sie solle verschwinden, Lukas beweinte Miras plöt…"
         },
         {
           "id": "noctua-arkana-6",
           "title": "Aus der Tiefe",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-6",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Das letzte Mal bei Noctua Arcana: Das erste Spukhaus von Beelitz-Heilstätten Im Skagerrak tobte der heftigste Sturm, den Sörensen je erlebt hatte. Er war eigentlich mit seinen beiden Kollegen bei strahlendem Sonnenschein mit seinem kleinen Fischkutter Dagny au…"
         },
         {
           "id": "noctua-arkana-7",
@@ -8710,13 +9291,40 @@
           "id": "noctua-arkana-8",
           "title": "Ashmore Ranch",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-8",
+          "sourceManifest": "manifest_collection_works",
           "role": "primaryArticle",
-          "contentKind": "tale"
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Das letzte Mal bei Noctua Arcana: Margret, eine Frau mit einem braunen Pferdeschwanz, die mittlerweile wesentlich älter wirkte als sie mit sechsunddreißig war, saß den Tränen nahe in der Küche ihres Bauernhauses. Sie wollte anfangen zu heulen, aber sie musste…"
         },
         {
           "id": "noctua-arkana-9",
           "title": "Alienaktivitäten",
           "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-9",
+          "sourceManifest": "manifest_collection_works",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 0,
+          "desc": "Das letzte Mal bei Noctua Arcana: Ashmore Ranch Das Haus wackelte so stark, dass Möbel anfingen, über den Boden zu rutschen. Der Esstisch schien davon nicht betroffen zu sein, weil er auf Filzlappen stand, wie Mira nun bemerkte. Nelly rannte zu ihrer Mutter, w…"
+        },
+        {
+          "id": "noctua-arkana-10",
+          "title": "Der Beobachter",
+          "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-10",
+          "role": "primaryArticle",
+          "contentKind": "tale"
+        },
+        {
+          "id": "noctua-arkana-11",
+          "title": "Haus",
+          "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-11",
+          "role": "primaryArticle",
+          "contentKind": "tale"
+        },
+        {
+          "id": "noctua-arkana-12",
+          "title": "Grinning Man",
+          "url": "http://scp-wiki-de.wikidot.com/noctua-arkana-12",
           "role": "primaryArticle",
           "contentKind": "tale"
         }
@@ -8736,7 +9344,10 @@
             "noctua-arkana-6",
             "noctua-arkana-7",
             "noctua-arkana-8",
-            "noctua-arkana-9"
+            "noctua-arkana-9",
+            "noctua-arkana-10",
+            "noctua-arkana-11",
+            "noctua-arkana-12"
           ]
         }
       ]
