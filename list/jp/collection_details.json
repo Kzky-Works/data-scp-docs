@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1796393266,
-  "generatedAt": "2026-12-04T14:07:46Z",
-  "chunkRevision": "sha256-c5c38be2b22f7983fcda8bbaac01357a0cba3e317b479763b59c30f7f0210d1b",
+  "listVersion": 1796474163,
+  "generatedAt": "2026-12-05T12:36:03Z",
+  "chunkRevision": "sha256-324629eb1e00347ac1155fead8fb2946a3d3f79bcb3a5025df477ff3616fd6f2",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-jp",
         "path": "DataPipeline/list/jp/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1796107901,
-        "generatedAt": "2026-12-01T06:51:41Z",
-        "contentHash": "sha256-1688bbea78f340554c4c0e68da4ac74ecc622cf859c4f02f70c0b8da0853ef4f"
+        "listVersion": 1796473405,
+        "generatedAt": "2026-12-05T12:23:25Z",
+        "contentHash": "sha256-6f94a57af9b6b1531bff57cf34d93b368ccca87e79dcf52d18d4e49f6acd3cc7"
       },
       {
         "kind": "manifest_collection_works",
@@ -47707,223 +47707,6 @@
       ]
     },
     {
-      "id": "scp-jp:collection:series:classicalrevivalindex",
-      "branchID": "scp-jp",
-      "kind": "series",
-      "hubID": "classicalrevivalindex",
-      "title": "クラシカル・リバイバルシリーズ インデックス",
-      "sourceListURL": "https://scp-jp.wikidot.com/classicalrevivalindex",
-      "officialHubURL": "https://scp-jp.wikidot.com/classicalrevivalindex",
-      "hubPresentation": "standard",
-      "canonicalTag": "classicalrevivalindex",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "classicalrevivalindex",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-jp",
-        "manifest_tales",
-        "manifest_collection_works"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "jp_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-jp.wikidot.com"
-        ],
-        "structureHash": "sha256-fb1db75126a2ca5cfddc3443d05c0d2a426aff4bd79418ee354384c17f282f48"
-      },
-      "primaryArticles": [
-        {
-          "id": "origination",
-          "title": "始まり",
-          "url": "https://scp-jp.wikidot.com/origination",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 10,
-          "desc": "1993年8月7日"
-        },
-        {
-          "id": "founding",
-          "title": "創設",
-          "url": "https://scp-jp.wikidot.com/founding",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 7,
-          "desc": "1993年、8月12日"
-        },
-        {
-          "id": "and-so-on-and-so-forth",
-          "title": "さまざまな出来事",
-          "url": "https://scp-jp.wikidot.com/and-so-on-and-so-forth",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 5,
-          "desc": "1994年3月15日"
-        },
-        {
-          "id": "green",
-          "title": "Green",
-          "url": "https://scp-jp.wikidot.com/green",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 11,
-          "desc": "1996年11月17日"
-        },
-        {
-          "id": "able-baker-charlie",
-          "title": "Able Baker Charlie",
-          "url": "https://scp-jp.wikidot.com/able-baker-charlie",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 10,
-          "desc": "1997年5月2日"
-        },
-        {
-          "id": "a-long-time-past",
-          "title": "遠く過ぎ去りし時",
-          "url": "https://scp-jp.wikidot.com/a-long-time-past",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "1997年5月10日"
-        },
-        {
-          "id": "it-wasn-t-a-vacation",
-          "title": "それは休暇ではなかった",
-          "url": "https://scp-jp.wikidot.com/it-wasn-t-a-vacation",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 19,
-          "desc": "1997年9月21日"
-        },
-        {
-          "id": "classicalinterlude",
-          "title": "幕間1：断片",
-          "url": "https://scp-jp.wikidot.com/classicalinterlude",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "コナー・ゲリー博士は歯車を数えていた。 午後3時34分、正午11分前に始めてから、彼は1719個を数え上げていた。最良の推測によれば、9時間から12時間で、総数8000個から10000個の歯車を数え終わるはずだった。"
-        },
-        {
-          "id": "new-year-s-part-1",
-          "title": "New Year's (Part 1)",
-          "url": "https://scp-jp.wikidot.com/new-year-s-part-1",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "アルト・H・クレフはチェックリストの次の項目に印をつけた。その隣にははっきりとこう書かれていた。 『ヴィレンドルフのヴィーナスとコーヒーを飲む』"
-        },
-        {
-          "id": "new-year-s-part-2",
-          "title": "New Year's (Part 2)",
-          "url": "https://scp-jp.wikidot.com/new-year-s-part-2",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "1998年1月1日"
-        },
-        {
-          "id": "and-so-it-is-now",
-          "title": "そして、それは今",
-          "url": "https://scp-jp.wikidot.com/and-so-it-is-now",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 10,
-          "desc": "1998年4月30日"
-        },
-        {
-          "id": "upswing-of-disorder",
-          "title": "騒乱の狂騰",
-          "url": "https://scp-jp.wikidot.com/upswing-of-disorder",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 10,
-          "desc": "1998年5月4日 どんな類の長旅も必ず、元来の目的地よりずっと奇妙なところに辿り着く。家だ。家に着いてから最初の数日間は奇妙なことが起きるものだ。何千回も見ていたはずの景色の精細が、今やはっきりとして新しく、簡潔に言えば見慣れないものに見える。何年も見過ごしていた部分に初めて気が付く。"
-        },
-        {
-          "id": "classicalinterlude2",
-          "title": "偉大なる雌馬の記録",
-          "url": "https://scp-jp.wikidot.com/classicalinterlude2",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 11,
-          "desc": "2003年6月21日 今日は夏至。つまり、私の計算が正しければ、今日は私の五千三百と二十七回目の誕生日だ。 誕生日おめでとう、私。 この記録を録り始めてからもう2ヶ月になろうとしているだなんて信じられない。彼らは私たちを酷使している。私たちが19に戻ってこられたのは2時間前くらい。また壊れた神の教会だった。私たちは彼らを潰すけれど、結局彼らはさらに反撃してくる。今日は4人のエージェントが死んだ。"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "ここはクラシカル・リバイバル・ミニカノンに属する全ての物語のためのハブページです。リバイバルはこれに馴染みのない人のために、サイトが大量に編集される前の古いものに、より現代的な味付けをして掘り起こそうとする試みです。財団はより小規模であり、緊密で、いくつかの点で従来の財団より非道でも合理的でもあります。利用できるか、そう考えられるSCPは最大限活用されます。危険のないSCPははるかに緩いセキュリティ基準をもち、非常に危険なSCPは可及的速やかに破壊されるべきもののリストに載るでしょう。",
-      "articleSections": [
-        {
-          "id": "01-articles",
-          "title": "Articles",
-          "articleIDs": [
-            "origination",
-            "founding",
-            "and-so-on-and-so-forth",
-            "green",
-            "able-baker-charlie",
-            "a-long-time-past",
-            "it-wasn-t-a-vacation",
-            "classicalinterlude",
-            "new-year-s-part-1",
-            "new-year-s-part-2",
-            "and-so-it-is-now",
-            "upswing-of-disorder",
-            "classicalinterlude2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "scp-jp:collection:series:cleanliness-guaranteed-hub",
       "branchID": "scp-jp",
       "kind": "series",
@@ -90361,6 +90144,223 @@
             404
           ],
           "reason": "Confirmed deleted official member link"
+        }
+      ]
+    },
+    {
+      "id": "scp-jp:collection:series:classicalrevivalindex",
+      "branchID": "scp-jp",
+      "kind": "series",
+      "hubID": "classicalrevivalindex",
+      "title": "クラシカル・リバイバルシリーズ インデックス",
+      "sourceListURL": "https://scp-jp.wikidot.com/classicalrevivalindex",
+      "officialHubURL": "https://scp-jp.wikidot.com/classicalrevivalindex",
+      "hubPresentation": "standard",
+      "canonicalTag": "classicalrevivalindex",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "classicalrevivalindex",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-jp",
+        "manifest_tales",
+        "manifest_collection_works"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "jp_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-jp.wikidot.com"
+        ],
+        "structureHash": "sha256-fb1db75126a2ca5cfddc3443d05c0d2a426aff4bd79418ee354384c17f282f48"
+      },
+      "primaryArticles": [
+        {
+          "id": "origination",
+          "title": "始まり",
+          "url": "https://scp-jp.wikidot.com/origination",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "1993年8月7日"
+        },
+        {
+          "id": "founding",
+          "title": "創設",
+          "url": "https://scp-jp.wikidot.com/founding",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "1993年、8月12日"
+        },
+        {
+          "id": "and-so-on-and-so-forth",
+          "title": "さまざまな出来事",
+          "url": "https://scp-jp.wikidot.com/and-so-on-and-so-forth",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "1994年3月15日"
+        },
+        {
+          "id": "green",
+          "title": "Green",
+          "url": "https://scp-jp.wikidot.com/green",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 11,
+          "desc": "1996年11月17日"
+        },
+        {
+          "id": "able-baker-charlie",
+          "title": "Able Baker Charlie",
+          "url": "https://scp-jp.wikidot.com/able-baker-charlie",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "1997年5月2日"
+        },
+        {
+          "id": "a-long-time-past",
+          "title": "遠く過ぎ去りし時",
+          "url": "https://scp-jp.wikidot.com/a-long-time-past",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "1997年5月10日"
+        },
+        {
+          "id": "it-wasn-t-a-vacation",
+          "title": "それは休暇ではなかった",
+          "url": "https://scp-jp.wikidot.com/it-wasn-t-a-vacation",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 19,
+          "desc": "1997年9月21日"
+        },
+        {
+          "id": "classicalinterlude",
+          "title": "幕間1：断片",
+          "url": "https://scp-jp.wikidot.com/classicalinterlude",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "コナー・ゲリー博士は歯車を数えていた。 午後3時34分、正午11分前に始めてから、彼は1719個を数え上げていた。最良の推測によれば、9時間から12時間で、総数8000個から10000個の歯車を数え終わるはずだった。"
+        },
+        {
+          "id": "new-year-s-part-1",
+          "title": "New Year's (Part 1)",
+          "url": "https://scp-jp.wikidot.com/new-year-s-part-1",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "アルト・H・クレフはチェックリストの次の項目に印をつけた。その隣にははっきりとこう書かれていた。 『ヴィレンドルフのヴィーナスとコーヒーを飲む』"
+        },
+        {
+          "id": "new-year-s-part-2",
+          "title": "New Year's (Part 2)",
+          "url": "https://scp-jp.wikidot.com/new-year-s-part-2",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "1998年1月1日"
+        },
+        {
+          "id": "and-so-it-is-now",
+          "title": "そして、それは今",
+          "url": "https://scp-jp.wikidot.com/and-so-it-is-now",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "1998年4月30日"
+        },
+        {
+          "id": "upswing-of-disorder",
+          "title": "騒乱の狂騰",
+          "url": "https://scp-jp.wikidot.com/upswing-of-disorder",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 10,
+          "desc": "1998年5月4日 どんな類の長旅も必ず、元来の目的地よりずっと奇妙なところに辿り着く。家だ。家に着いてから最初の数日間は奇妙なことが起きるものだ。何千回も見ていたはずの景色の精細が、今やはっきりとして新しく、簡潔に言えば見慣れないものに見える。何年も見過ごしていた部分に初めて気が付く。"
+        },
+        {
+          "id": "classicalinterlude2",
+          "title": "偉大なる雌馬の記録",
+          "url": "https://scp-jp.wikidot.com/classicalinterlude2",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 11,
+          "desc": "2003年6月21日 今日は夏至。つまり、私の計算が正しければ、今日は私の五千三百と二十七回目の誕生日だ。 誕生日おめでとう、私。 この記録を録り始めてからもう2ヶ月になろうとしているだなんて信じられない。彼らは私たちを酷使している。私たちが19に戻ってこられたのは2時間前くらい。また壊れた神の教会だった。私たちは彼らを潰すけれど、結局彼らはさらに反撃してくる。今日は4人のエージェントが死んだ。"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "ここはクラシカル・リバイバル・ミニカノンに属する全ての物語のためのハブページです。リバイバルはこれに馴染みのない人のために、サイトが大量に編集される前の古いものに、より現代的な味付けをして掘り起こそうとする試みです。財団はより小規模であり、緊密で、いくつかの点で従来の財団より非道でも合理的でもあります。利用できるか、そう考えられるSCPは最大限活用されます。危険のないSCPははるかに緩いセキュリティ基準をもち、非常に危険なSCPは可及的速やかに破壊されるべきもののリストに載るでしょう。",
+      "articleSections": [
+        {
+          "id": "01-articles",
+          "title": "Articles",
+          "articleIDs": [
+            "origination",
+            "founding",
+            "and-so-on-and-so-forth",
+            "green",
+            "able-baker-charlie",
+            "a-long-time-past",
+            "it-wasn-t-a-vacation",
+            "classicalinterlude",
+            "new-year-s-part-1",
+            "new-year-s-part-2",
+            "and-so-it-is-now",
+            "upswing-of-disorder",
+            "classicalinterlude2"
+          ]
         }
       ]
     },
