@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1796648805,
-  "generatedAt": "2026-12-07T13:06:45Z",
-  "chunkRevision": "sha256-e61898d843c35c7f13367ea2d584a8e0670827471820b212ebd2e24835eae5c1",
+  "listVersion": 1796741337,
+  "generatedAt": "2026-12-08T14:48:57Z",
+  "chunkRevision": "sha256-c3c7c7aa34ad5d2420a1f75a05f4c26eab2d1f9c7635a2ebfede830523eae268",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-vn",
         "path": "DataPipeline/list/vn/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1796648718,
-        "generatedAt": "2026-12-07T13:05:17Z",
-        "contentHash": "sha256-9cb70ecb5e0650dd14546bd5a6bc11771896784693e36bbe4bf33f5352563ec7"
+        "listVersion": 1796741190,
+        "generatedAt": "2026-12-08T14:46:30Z",
+        "contentHash": "sha256-951bd2de487c37711337582e9a4009eeb7244bc6d15ebf1da5d61a3c2c360a4c"
       },
       {
         "kind": "manifest_collection_works",
@@ -84,9 +84,9 @@
       "branchID": "scp-vn",
       "path": "DataPipeline/list/vn/vn_tag.json",
       "schemaVersion": 2,
-      "listVersion": 1792986921,
-      "generatedAt": "2026-10-26T03:55:21Z",
-      "contentHash": "sha256-566bb7b14a454db714eb96a31c560c27c9f9f5cc3ccbdfee18dbd7e55642eb1c"
+      "listVersion": 1796741190,
+      "generatedAt": "2026-12-08T14:46:30Z",
+      "contentHash": "sha256-d91505518db3381818e944309500e1b02782e92378e84eda9dfc38cdc6352510"
     },
     "deadURLSuppressions": {
       "path": "DataPipeline/collection_seeds/collection_dead_url_suppressions.json",
@@ -2627,6 +2627,126 @@
       "primaryArticles": [],
       "supplementLinks": [],
       "description": "TỔ CHỨC SCP | PHÒNG BAN IT. AIAD <Phân Khu Ứng dụng Trí tuệ Nhân tạo>"
+    },
+    {
+      "id": "scp-vn:collection:canon:apotheosis-hub",
+      "branchID": "scp-vn",
+      "kind": "canon",
+      "hubID": "apotheosis-hub",
+      "title": "Phong Thần",
+      "sourceListURL": "https://scp-vn.wikidot.com/apotheosis-hub",
+      "officialHubURL": "https://scp-vn.wikidot.com/apotheosis-hub",
+      "hubPresentation": "standard",
+      "canonicalTag": "phong-thần",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "phong-thần",
+        "rejected": [],
+        "notes": [
+          "Official branch hub DOM owns Canon membership, grouping, and source order; the branch tag map is a safety filter."
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official Canon structure refreshed by the weekly full crawl."
+      },
+      "memberManifests": [
+        "manifest_scp-vn",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "vn_tag.json",
+        "emptySectionTitle": "Bài viết",
+        "membershipPolicy": "officialHubWorks",
+        "allowUntaggedMembers": true,
+        "structureHash": "sha256-55027d65fced866ad3d8eee0abf59561554a08fa3529da83fa303e75c11fbc48"
+      },
+      "primaryArticles": [
+        {
+          "id": "the-shape-of-a-gun",
+          "title": "Dáng Hình Của Khẩu Súng",
+          "url": "https://scp-vn.wikidot.com/the-shape-of-a-gun",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "CadaverCommander \" .\" Bình luận của Độc giả: \"Monica rất có thể là nhân vật yêu thích mới của mình trên trang web này.\" \"Đây là một tác phẩm ngang tầm The Worm luôn chứ. Đỉnh quá trời.\" \"Tôi rất muốn vào đây và trích một câu mà mình yêu thích vì viết quá hay, nhưng có quá nhiều câu hay nên không biết chọn cái nào luôn! Tôi thậm chí còn chưa đọc hết một phần ba truyện nữa…\" \"Chắc đây là một trong những ngoại truyện hay nhất trên web này.\""
+        },
+        {
+          "id": "a-farewell-to-arms",
+          "title": "Giã Từ Vũ Khí",
+          "url": "https://scp-vn.wikidot.com/a-farewell-to-arms",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "Weryllium \" Bình luận của Độc giả: \"ai cần tay làm gì cơ chứ +1\" \"X-Men đập nhau với siêu khoa học, và tui mừng là có Armando trong truyện. :D Đọc đã ghê.\""
+        },
+        {
+          "id": "a-new-age-of-magic",
+          "title": "Thời Đại Mới Của Ma Thuật",
+          "url": "https://scp-vn.wikidot.com/a-new-age-of-magic",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "Modern_Erasmus \" Bình luận của Độc giả: \"Tuyệt vời ông mặt trời, bài này có đủ ý mình muốn. Sự mơ hồ được che đậy bằng sự thật, một lớp màn suy đoán bọc quanh cốt lõi là sự thật.\" \"Tui có thể tưởng tượng ra một kiểu tiệc chào mừng/địt mẹ sự bình thường ở Thư viện hay gì đó. Tui thật sự hình dung được trong đầu luôn đó. Nói ngắn gọn là +1 nhiệt tình.\" \"Bài này xây dựng thế giới thú vị dữ. Thấy mấy phản ứng của những người thuộc các thế lực khác nhau vui phết, và tui thích mấy gợi ý điềm báo về cái gì có thể đã gây ra dị thể này. Nhóm Tận thế này không hề làm mình thất vọng.\""
+        },
+        {
+          "id": "scp-3731",
+          "title": "SCP-3731",
+          "url": "https://scp-vn.wikidot.com/scp-3731",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "\" Sự Bình Thường Sẽ Được Bảo Vệ \" của fieldstone Bình luận của Độc giả: \"Đúng là một bài viết tuyệt vời. Công nghệ siêu nhiên này rất thú vị để hình dung và dễ đọc mà không hề khô khan, trong khi tình trạng của nhân loại ngày càng leo thang và phản ứng của Tổ Chức cả trong lẫn ngoài đều được xây dựng nhịp nhàng và thu hút sự chú ý của tôi suốt lúc đọc. Kết thúc cũng vô cùng thông minh.\" \"Đây là bộ anime yêu thích mới nhất của tui.\" \"Đây chính là kiểu bài điên rồ kịch trần mà tôi mong đợi từ nhóm này, và nó ngày càng hay hơn nữa chứ.\""
+        },
+        {
+          "id": "thrive",
+          "title": "Phát Triển",
+          "url": "https://scp-vn.wikidot.com/thrive",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "CadaverCommander, Modern_Erasmus, fieldstone, và Weryllium Bình luận của Độc giả: \"Khi theo dõi series này, tôi đã chuyển từ hoài nghi lạnh lùng sang ngưỡng mộ trong miễn cưỡng, và cuối cùng là hoàn toàn yêu thích. Đội các bạn đã chiến thắng trong cuộc chiến về lượng đánh giá, và cả trái tim lạnh lùng, miễn cưỡng của tôi. Đây là một bức tranh hoàn hảo về những yếu tố tạo nên một câu chuyện hay, những nhân vật dễ đồng cảm, sự kỳ lạ và trí tưởng tượng vô song. Cảm ơn các bạn đã ban tặng trang web này những tác phẩm nghệ thuật tuyệt vời.\" \"Thật không thể diễn tả nổi luôn. Mình tưởng rằng chỉ có thể kể những câu chuyện phức tạp và đan xen như thế này được trong khuôn khổ của một quyển tiểu thuyế"
+        },
+        {
+          "id": "scp-4420",
+          "title": "Khát Vọng Của Củ Khoai Tây",
+          "url": "https://scp-vn.wikidot.com/scp-4420",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 11,
+          "desc": "SCP-4420 được quản thúc cách Khu-82 một khoảng cách 150 m bên trong một chiều không gian vi lượng nhân tạo, chứa trong Buồng Quản thúc Tạm thời #819. Các nhà nghiên cứu đã cài đặt một Máy Ổn Định Địa Hình Scranton-Marlowe (STMS) để bảo toàn sự ổn định về không…"
+        },
+        {
+          "id": "scp-3396",
+          "title": "SCP-3396",
+          "url": "https://scp-vn.wikidot.com/scp-3396",
+          "role": "primaryArticle",
+          "contentKind": "scp"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "“ Sự phong thần không phải khởi nguyên của con người vĩ đại. Người xuất hiện, kết tụ trong những lớp vỏ bất khả xâm phạm và từ lý trí, được ánh mắt chuyên chú soi sáng giữa đêm khuya, được ủ ấp trong cõi mộng tưởng, trở thành đối tượng của tiếng ngân nga từ những ý nghĩ lẩn khuất trong tâm trí, …” ―Wallace Stevens",
+      "articleSections": [
+        {
+          "id": "01-bai-viet",
+          "title": "Bài viết",
+          "articleIDs": [
+            "the-shape-of-a-gun",
+            "a-farewell-to-arms",
+            "a-new-age-of-magic",
+            "scp-3731",
+            "thrive",
+            "scp-4420"
+          ]
+        },
+        {
+          "id": "02-huong-dan-sang-tac-cho-canon-nay",
+          "title": "Hướng Dẫn Sáng Tác Cho Canon Này",
+          "articleIDs": [
+            "scp-3396"
+          ]
+        }
+      ]
     },
     {
       "id": "scp-vn:collection:canon:broken-masquerade-hub",
@@ -6504,126 +6624,6 @@
             "big-weird-dog",
             "expiration-date",
             "heres-a-beer"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scp-vn:collection:canon:apotheosis-hub",
-      "branchID": "scp-vn",
-      "kind": "canon",
-      "hubID": "apotheosis-hub",
-      "title": "Phong Thần",
-      "sourceListURL": "https://scp-vn.wikidot.com/apotheosis-hub",
-      "officialHubURL": "https://scp-vn.wikidot.com/apotheosis-hub",
-      "hubPresentation": "standard",
-      "canonicalTag": "apotheosis-hub",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "apotheosis-hub",
-        "rejected": [],
-        "notes": [
-          "Official branch hub DOM owns Canon membership, grouping, and source order; the branch tag map is a safety filter."
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official Canon structure refreshed by the weekly full crawl."
-      },
-      "memberManifests": [
-        "manifest_scp-vn",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "vn_tag.json",
-        "emptySectionTitle": "Bài viết",
-        "allowUntaggedMembers": true,
-        "membershipPolicy": "officialHubWorks",
-        "structureHash": "sha256-55027d65fced866ad3d8eee0abf59561554a08fa3529da83fa303e75c11fbc48"
-      },
-      "primaryArticles": [
-        {
-          "id": "the-shape-of-a-gun",
-          "title": "Dáng Hình Của Khẩu Súng",
-          "url": "https://scp-vn.wikidot.com/the-shape-of-a-gun",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "CadaverCommander \" .\" Bình luận của Độc giả: \"Monica rất có thể là nhân vật yêu thích mới của mình trên trang web này.\" \"Đây là một tác phẩm ngang tầm The Worm luôn chứ. Đỉnh quá trời.\" \"Tôi rất muốn vào đây và trích một câu mà mình yêu thích vì viết quá hay, nhưng có quá nhiều câu hay nên không biết chọn cái nào luôn! Tôi thậm chí còn chưa đọc hết một phần ba truyện nữa…\" \"Chắc đây là một trong những ngoại truyện hay nhất trên web này.\""
-        },
-        {
-          "id": "a-farewell-to-arms",
-          "title": "Giã Từ Vũ Khí",
-          "url": "https://scp-vn.wikidot.com/a-farewell-to-arms",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "Weryllium \" Bình luận của Độc giả: \"ai cần tay làm gì cơ chứ +1\" \"X-Men đập nhau với siêu khoa học, và tui mừng là có Armando trong truyện. :D Đọc đã ghê.\""
-        },
-        {
-          "id": "a-new-age-of-magic",
-          "title": "Thời Đại Mới Của Ma Thuật",
-          "url": "https://scp-vn.wikidot.com/a-new-age-of-magic",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "Modern_Erasmus \" Bình luận của Độc giả: \"Tuyệt vời ông mặt trời, bài này có đủ ý mình muốn. Sự mơ hồ được che đậy bằng sự thật, một lớp màn suy đoán bọc quanh cốt lõi là sự thật.\" \"Tui có thể tưởng tượng ra một kiểu tiệc chào mừng/địt mẹ sự bình thường ở Thư viện hay gì đó. Tui thật sự hình dung được trong đầu luôn đó. Nói ngắn gọn là +1 nhiệt tình.\" \"Bài này xây dựng thế giới thú vị dữ. Thấy mấy phản ứng của những người thuộc các thế lực khác nhau vui phết, và tui thích mấy gợi ý điềm báo về cái gì có thể đã gây ra dị thể này. Nhóm Tận thế này không hề làm mình thất vọng.\""
-        },
-        {
-          "id": "scp-3731",
-          "title": "SCP-3731",
-          "url": "https://scp-vn.wikidot.com/scp-3731",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "\" Sự Bình Thường Sẽ Được Bảo Vệ \" của fieldstone Bình luận của Độc giả: \"Đúng là một bài viết tuyệt vời. Công nghệ siêu nhiên này rất thú vị để hình dung và dễ đọc mà không hề khô khan, trong khi tình trạng của nhân loại ngày càng leo thang và phản ứng của Tổ Chức cả trong lẫn ngoài đều được xây dựng nhịp nhàng và thu hút sự chú ý của tôi suốt lúc đọc. Kết thúc cũng vô cùng thông minh.\" \"Đây là bộ anime yêu thích mới nhất của tui.\" \"Đây chính là kiểu bài điên rồ kịch trần mà tôi mong đợi từ nhóm này, và nó ngày càng hay hơn nữa chứ.\""
-        },
-        {
-          "id": "thrive",
-          "title": "Phát Triển",
-          "url": "https://scp-vn.wikidot.com/thrive",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "CadaverCommander, Modern_Erasmus, fieldstone, và Weryllium Bình luận của Độc giả: \"Khi theo dõi series này, tôi đã chuyển từ hoài nghi lạnh lùng sang ngưỡng mộ trong miễn cưỡng, và cuối cùng là hoàn toàn yêu thích. Đội các bạn đã chiến thắng trong cuộc chiến về lượng đánh giá, và cả trái tim lạnh lùng, miễn cưỡng của tôi. Đây là một bức tranh hoàn hảo về những yếu tố tạo nên một câu chuyện hay, những nhân vật dễ đồng cảm, sự kỳ lạ và trí tưởng tượng vô song. Cảm ơn các bạn đã ban tặng trang web này những tác phẩm nghệ thuật tuyệt vời.\" \"Thật không thể diễn tả nổi luôn. Mình tưởng rằng chỉ có thể kể những câu chuyện phức tạp và đan xen như thế này được trong khuôn khổ của một quyển tiểu thuyế"
-        },
-        {
-          "id": "scp-4420",
-          "title": "Khát Vọng Của Củ Khoai Tây",
-          "url": "https://scp-vn.wikidot.com/scp-4420",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 11,
-          "desc": "SCP-4420 được quản thúc cách Khu-82 một khoảng cách 150 m bên trong một chiều không gian vi lượng nhân tạo, chứa trong Buồng Quản thúc Tạm thời #819. Các nhà nghiên cứu đã cài đặt một Máy Ổn Định Địa Hình Scranton-Marlowe (STMS) để bảo toàn sự ổn định về không…"
-        },
-        {
-          "id": "scp-3396",
-          "title": "SCP-3396",
-          "url": "https://scp-vn.wikidot.com/scp-3396",
-          "role": "primaryArticle",
-          "contentKind": "scp"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "“ Sự phong thần không phải khởi nguyên của con người vĩ đại. Người xuất hiện, kết tụ trong những lớp vỏ bất khả xâm phạm và từ lý trí, được ánh mắt chuyên chú soi sáng giữa đêm khuya, được ủ ấp trong cõi mộng tưởng, trở thành đối tượng của tiếng ngân nga từ những ý nghĩ lẩn khuất trong tâm trí, …” ―Wallace Stevens",
-      "articleSections": [
-        {
-          "id": "01-bai-viet",
-          "title": "Bài viết",
-          "articleIDs": [
-            "the-shape-of-a-gun",
-            "a-farewell-to-arms",
-            "a-new-age-of-magic",
-            "scp-3731",
-            "thrive",
-            "scp-4420"
-          ]
-        },
-        {
-          "id": "02-huong-dan-sang-tac-cho-canon-nay",
-          "title": "Hướng Dẫn Sáng Tác Cho Canon Này",
-          "articleIDs": [
-            "scp-3396"
           ]
         }
       ]
