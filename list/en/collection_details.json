@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1797271863,
-  "generatedAt": "2026-12-14T18:11:03Z",
-  "chunkRevision": "sha256-914974eaba26fd423acf461c90d3efce5ea808b6eaaaa0d50ddce820f8f9060a",
+  "listVersion": 1797283273,
+  "generatedAt": "2026-12-14T21:21:13Z",
+  "chunkRevision": "sha256-103c107ee20cf3dd7902da9402f9e78a128163f0f34504aabfdb29415bcdbcab",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-wiki-en",
         "path": "DataPipeline/list/en/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1797271789,
-        "generatedAt": "2026-12-14T18:09:48Z",
-        "contentHash": "sha256-74c49cb008c51abbcedb4e524b66438c32bb702195f384a72530fffb2e8228ce"
+        "listVersion": 1797282556,
+        "generatedAt": "2026-12-14T21:09:16Z",
+        "contentHash": "sha256-edfc9d773e8668f457c1235d65f53956c198fd7c598270454e0ede40539ed722"
       },
       {
         "kind": "manifest_collection_works",
@@ -28,9 +28,9 @@
         "branchID": "scp-wiki-en",
         "path": "DataPipeline/list/en/manifest_gois.json",
         "schemaVersion": 3,
-        "listVersion": 1797270881,
-        "generatedAt": "2026-12-14T17:54:41Z",
-        "contentHash": "sha256-8f9fad66e5ecc9bba3fc722872ed238680173283485c987726bec35b6c64e5d0"
+        "listVersion": 1797282643,
+        "generatedAt": "2026-12-14T21:10:43Z",
+        "contentHash": "sha256-b4604abb5780244aef94862dd5495fb7e0570fd2987808ac437e14dd44fec171"
       },
       {
         "kind": "manifest_scp-foundation",
@@ -66,9 +66,9 @@
       "branchID": "scp-wiki-en",
       "path": "DataPipeline/list/en/en_tag.json",
       "schemaVersion": 2,
-      "listVersion": 1797270783,
-      "generatedAt": "2026-12-14T17:53:03Z",
-      "contentHash": "sha256-96d8bfb1572ba34cb44e2f041520f3a112b1561622dc63811d6df320308992f7"
+      "listVersion": 1797282556,
+      "generatedAt": "2026-12-14T21:09:16Z",
+      "contentHash": "sha256-6687826ff2812e725a2bd537afb27162bc479187339c958d3943713049c45d15"
     },
     "deadURLSuppressions": {
       "path": "DataPipeline/collection_seeds/collection_dead_url_suppressions.json",
@@ -7902,7 +7902,7 @@
         }
       ],
       "supplementLinks": [],
-      "description": "Explore every way things can go wrong for each SCP-001 proposal. Choose random file? Exanimis decrypted.",
+      "description": "Explore every way things can go wrong for each SCP-001 proposal. Choose random file? Capitis decrypted.",
       "manualTagReason": "EN canon hub rows carry no hub metadata.g. Auto-derived 2026-06-21: canonical tag 'thaumiel' = hub slug form; 335 members via reverse-lookup across ['manifest_scp-foundation', 'manifest_tales']. Batch-approved method (slug=canonical, members>=3); pending per-hub spot-check.",
       "articleSections": [
         {
@@ -12418,7 +12418,7 @@
         }
       ],
       "supplementLinks": [],
-      "description": "Pick an item from the Log Of Anomalous Items , and make an interesting tale about it. A random object for you: Time After Time .",
+      "description": "Pick an item from the Log Of Anomalous Items , and make an interesting tale about it. A random object for you: White .",
       "manualTagReason": "EN Canon/Series hub metadata is region-only; the canonical tag was verified against the current EN tag index and official hub on 2026-07-24.",
       "articleSections": [
         {
@@ -66441,6 +66441,614 @@
       ]
     },
     {
+      "id": "scp-wiki-en:collection:series:scp-anthology-2022",
+      "branchID": "scp-wiki-en",
+      "kind": "series",
+      "hubID": "scp-anthology-2022",
+      "title": "SCP Anthology 2022",
+      "sourceListURL": "https://scp-wiki.wikidot.com/scp-anthology-2022",
+      "officialHubURL": "https://scp-wiki.wikidot.com/scp-anthology-2022",
+      "hubPresentation": "standard",
+      "canonicalTag": "scp-anthology-2022",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "scp-anthology-2022",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Native Series membership is the works the official hub lists."
+      },
+      "memberManifests": [
+        "manifest_scp-foundation",
+        "manifest_tales",
+        "manifest_collection_works"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "en_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-wiki.wikidot.com",
+          "scp-wiki.net",
+          "www.scp-wiki.net",
+          "scpwiki.com"
+        ],
+        "structureHash": "sha256-ac1f44a9bcf12abb9369d2e5222753a8a396ff584094a63c50d6c95645674f42"
+      },
+      "primaryArticles": [
+        {
+          "id": "scp-7027",
+          "title": "A is for Annihilation",
+          "url": "https://scp-wiki.wikidot.com/scp-7027",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 434,
+          "desc": "Provisional Containment Site-95 has been constructed near SCP-7027’s point of (terrestrial) origin. Due to the relative isolation of Site-95 and the passive nature of GOI-0184/SCP-7027-1, minimal security is required. As of 2021, interacting with GOI-0184 is p…"
+        },
+        {
+          "id": "scp-7034",
+          "title": "Æ is for Aerials",
+          "url": "https://scp-wiki.wikidot.com/scp-7034",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 929,
+          "desc": "The exit ramp purportedly leading to SCP-7034 has been temporarily barred from public access for Foundation assessment. Further action is pending discovery of a conclusive entrance to SCP-7034, or lack thereof. The Foundation is conducting an ongoing appraisal…"
+        },
+        {
+          "id": "scp-7091",
+          "title": "B is for Blood-Borne",
+          "url": "https://scp-wiki.wikidot.com/scp-7091",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 175,
+          "desc": "Exploration of SCP-7091 is forbidden following the conclusion of the Prometheus Mission due to the unpredictable nature of SCP-7091-1. While standard precautions for anomalous biohazardous substances have been modified for the safety of Foundation employees, t…"
+        },
+        {
+          "id": "scp-7113",
+          "title": "C is for Closers",
+          "url": "https://scp-wiki.wikidot.com/scp-7113",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 162,
+          "desc": "Speak with the Assistant Regional Manager for Real Estate Acquisition for more details."
+        },
+        {
+          "id": "scp-7160",
+          "title": "D is for Dermatology",
+          "url": "https://scp-wiki.wikidot.com/scp-7160",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 363,
+          "desc": "SCP-7160 is, by all available metrics, terminated. Records containing evidence of the anomaly, including but not limited to letters of employment, archived tax forms, and government-issued identification, are to be redacted from all public databases. Minor amn…"
+        },
+        {
+          "id": "scp-7179",
+          "title": "E is for Eternity",
+          "url": "https://scp-wiki.wikidot.com/scp-7179",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 1489,
+          "desc": "As SCP-7179 is unable to be accessed or witnessed through non-anomalous means, containment is not required."
+        },
+        {
+          "id": "scp-7219",
+          "title": "F is for Fallout",
+          "url": "https://scp-wiki.wikidot.com/scp-7219",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 232,
+          "desc": "All perimeter breaches are to be investigated immediately. Perpetrators are to be detained and interrogated to determine whether they are affected by SCP-7219. Individuals under the anomaly's influence are to be contained within the nearest Foundation facility…"
+        },
+        {
+          "id": "scp-7234",
+          "title": "G is for Grease",
+          "url": "https://scp-wiki.wikidot.com/scp-7234",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 150,
+          "desc": "Due to the anomaly's location underneath a highly secured Foundation site, concealment from the public is redundant. The entrance to SCP-7234 is secured with a sealed airlock. Personnel are forbidden from entering the anomaly for any reason other than maintena…"
+        },
+        {
+          "id": "scp-7291",
+          "title": "Ȝ is for Ȝesundheit",
+          "url": "https://scp-wiki.wikidot.com/scp-7291",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 339,
+          "desc": "SCP-7291 is sealed. It must not be unsealed. A security cordon has been established at a one kilometre radius from its entrance. Individuals found within the cordon without express written permission from the Department of Tactical Theology are to be executed…"
+        },
+        {
+          "id": "scp-7303",
+          "title": "H is for \"Health\"",
+          "url": "https://scp-wiki.wikidot.com/scp-7303",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 271,
+          "desc": "Instances of SCP-7303 are monitored for by Foundation spyware installed on the networks of healthcare systems and providers, and by covert surveillance equipment situated within hospitals, doctor's offices, and other medical facilities. There is, to date, no k…"
+        },
+        {
+          "id": "scp-7340",
+          "title": "I is for \"Incision\"",
+          "url": "https://scp-wiki.wikidot.com/scp-7340",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 393,
+          "desc": "Use of SCP-7340 is strictly governed by the research head. It may only be employed under the following conditions: A patient's life is threatened by a medical emergency. Surgery is the only viable course of treatment. Said surgery has less than a 25% chance of…"
+        },
+        {
+          "id": "scp-7396",
+          "title": "J is for 𝙅𝙚𝙩𝙨𝙖𝙢",
+          "url": "https://scp-wiki.wikidot.com/scp-7396",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 181,
+          "desc": "SCP-7396 currently represents significant risk to Veil protocols, though actions are being taken to limit this influence, including: Restrictions on deep space remote viewing technologies Replacement of personnel at observatories and places of academia with Fo…"
+        },
+        {
+          "id": "scp-7432",
+          "title": "K is for Keystone",
+          "url": "https://scp-wiki.wikidot.com/scp-7432",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 131,
+          "desc": "SCP-7432 must not be removed from 17 Cromwell Street, London until the Foundation of TL-7432 does so independently. The discovery of SCP-7432 on September 9, 1999, must not be averted or delayed. SCP-7432 must be present at Site-115 on February 26, 2188, along…"
+        },
+        {
+          "id": "scp-7450",
+          "title": "L is for Lamentations",
+          "url": "https://scp-wiki.wikidot.com/scp-7450",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 566,
+          "desc": "SCP-7450 is uncontained. The SCP Foundation, in its current iteration, no longer possesses the resources or personnel required to contain SCP-7450. It is unlikely that any third-party paranatural classification and containment organizations would, if they inde…"
+        },
+        {
+          "id": "scp-7470",
+          "title": "M is for Moonlight",
+          "url": "https://scp-wiki.wikidot.com/scp-7470",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 358,
+          "desc": "The search for Daniel Collins and other missing persons related to SCP-7470 is ongoing and considered a top priority. Monitoring of Le Blanc University and the surrounding environs is to be conducted at all times. Standard Foundation disinformation protocol ap…"
+        },
+        {
+          "id": "scp-7533",
+          "title": "N is for Neon",
+          "url": "https://scp-wiki.wikidot.com/scp-7533",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 150,
+          "desc": "Due to the nature of SCP-7533, full containment is unlikely. Members of Mobile Task Force Ifalos-Rho (\"Deadliest Catch\") are to track SCP-7533 at all times, updating research staff on the whereabouts and behaviour of the anomaly whenever new information arises…"
+        },
+        {
+          "id": "scp-7559",
+          "title": "O is for Organs",
+          "url": "https://scp-wiki.wikidot.com/scp-7559",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 231,
+          "desc": "Until SCP-7559 is sufficiently understood, priority directive is identification and isolation of cases through use of endoscopy on currently contained SCP-7559 hosts. SCP-7559 hosts are to be housed in Standard Humanoid Containment Cells in Site-183 and monito…"
+        },
+        {
+          "id": "scp-7579",
+          "title": "Ø IS FOR ØRKESLØS",
+          "url": "https://scp-wiki.wikidot.com/scp-7579",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 434,
+          "desc": "SCP-079 is stored in a double-locked room adjoined to Site-15's secure general holding area, and should . Indefinitely disabling a digital entity is a form of decommissioning, and is therefore reserved for Keter-class anomalies. remain connected by 120 VAC pow…"
+        },
+        {
+          "id": "scp-7603",
+          "title": "P is for “Pluto, Previously. Presently Primrose.”",
+          "url": "https://scp-wiki.wikidot.com/scp-7603",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 226,
+          "desc": "1 SCP-7603 is contained in a standard Foundation container. Primrose Fatish Von Trevil, Esq. , nor Cpt. Adrian , aren't permitted access to the object until proceedings for full neutralization is concluded. SCP-7603 is to be subject to regular Tartarean Resona…"
+        },
+        {
+          "id": "scp-7660",
+          "title": "Q is for \"Questions\"",
+          "url": "https://scp-wiki.wikidot.com/scp-7660",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 179,
+          "desc": "SCP-7660’s viewport should not be looked through. Its containment cell may be aperiodically visited by blindfolded individuals wearing a light brown, European military-style greatcoat. These persons should be checked by the guards on-duty to verify that A) a t…"
+        },
+        {
+          "id": "scp-7686",
+          "title": "R is for \"Reshape\"",
+          "url": "https://scp-wiki.wikidot.com/scp-7686",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 253,
+          "desc": "Civilians found in possession of SCP-7686 are to be interrogated in an effort to locate the source of the substance. They are then to be amnesticized with all recovered SCP-7686 instances being disposed of at the discretion of the local Site Director. As of th…"
+        },
+        {
+          "id": "scp-7725",
+          "title": "S is for Saintly",
+          "url": "https://scp-wiki.wikidot.com/scp-7725",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 197,
+          "desc": "SCP-7725-A has been seized by the Foundation. The structure has been condemned and a 2-meter tall fence has been constructed to keep civilians from entering the premises. The fence is to be brought down upon SCP-7725-C manifestation and put back in place follo…"
+        },
+        {
+          "id": "scp-7759",
+          "title": "T is for \"Transmission\"",
+          "url": "https://scp-wiki.wikidot.com/scp-7759",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 173,
+          "desc": "Not yet finalized; SCP-7759 represents an ongoing containment crisis. Information regarding the anomaly’s casefile shall be restricted to L-4 clearance until further notice. The profile of SCP-7759 is presently being developed by the Emergent Threat Tactical R…"
+        },
+        {
+          "id": "scp-7795",
+          "title": "Ð is for Ðirteen",
+          "url": "https://scp-wiki.wikidot.com/scp-7795",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 426,
+          "desc": "Until a method for neutralizing SCP-7795-A has proven successful, SCP-7795 shall remain in Foundation custody under the duty of an assigned caretaker. Each year, for the 48-hour duration spanning October 23rd and 24th, Applied Task Force Zen-13 \"Remediation\" i…"
+        },
+        {
+          "id": "scp-7840",
+          "title": "U is for the Unstrung",
+          "url": "https://scp-wiki.wikidot.com/scp-7840",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 233,
+          "desc": "SCP-7840 is to be kept in a humanoid containment chamber at Site-91. Any interactions with the anomaly are to be recorded. Requests made by the anomaly may be granted with approval of the Site Director. Update 28/11/2019 : Sharp implements are prohibited withi…"
+        },
+        {
+          "id": "scp-7841",
+          "title": "V is for Violence",
+          "url": "https://scp-wiki.wikidot.com/scp-7841",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 270,
+          "desc": "SCP-7841-ZA is to be stored in a containment cell located at Site-29. Restraints are to be utilized so as to prevent SCP-7841-ZA from escaping or attempting self-harm. Guards are forbidden from injuring or inflicting pain on SCP-7841-ZA unless specifically req…"
+        },
+        {
+          "id": "scp-7898",
+          "title": "W is for Walls",
+          "url": "https://scp-wiki.wikidot.com/scp-7898",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 378,
+          "desc": "All 122 existing instances of SCP-7898 are currently held in a specialized atrium habitat in Site-109. Upper atrium windows of SCP-7898’s containment are to be uncovered for a minimum of 5 hours per day, adjusted on overcast days to provide SCP-7898 sufficient…"
+        },
+        {
+          "id": "scp-7930",
+          "title": "X is for XXX",
+          "url": "https://scp-wiki.wikidot.com/scp-7930",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 156,
+          "desc": "In the interests of budget, SCP-7930 is to be forcibly acquired and operated by the SCP Foundation. Operations personnel are to keep on the premises a database of all known adult movies, updated daily; should a theatre room host a film missing from this databa…"
+        },
+        {
+          "id": "scp-7931",
+          "title": "X is for Xenotransplantation",
+          "url": "https://scp-wiki.wikidot.com/scp-7931",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 43,
+          "desc": "The \"Anterrak\" procedure has been barred from being enacted following several incidents, by the direct order of the Ethics Committee — citing extreme moral concerns and low chances of success. Any future attempts at conducting the experiment will be grounds fo…"
+        },
+        {
+          "id": "scp-7932",
+          "title": "X is for Xenobiotic",
+          "url": "https://scp-wiki.wikidot.com/scp-7932",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 120,
+          "desc": "Operatives working in the health care industry, and those specifically embedded within the Association of Optical Practitioners are to monitor for unregistered cases of SCP-7932 and log them appropriately. Amorphous Entity Requisition Operatives are to be depl…"
+        },
+        {
+          "id": "scp-7933",
+          "title": "X is for Xing",
+          "url": "https://scp-wiki.wikidot.com/scp-7933",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 296,
+          "desc": "Following the threshold contaminant ratio being met on 1/29/2025, SCP-7933 is no longer containable. It is currently believed that the resulting ØK-class Artistic Singularity Event will achieve planet-wide assimilation by 12/23/2030. So, they all headed Eastwa…"
+        },
+        {
+          "id": "scp-7972",
+          "title": "Y is for Youth",
+          "url": "https://scp-wiki.wikidot.com/scp-7972",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 64,
+          "desc": "SCP-7972 has been relocated whole from its original location in █████████████, Florida, to the Site-17 Alpha-187 Large Items Repository. Motion detectors have been installed in each room of SCP-7972. Autonomous activation is not expected. Requests for testing…"
+        },
+        {
+          "id": "scp-7980",
+          "title": "Z is for Ziggurat",
+          "url": "https://scp-wiki.wikidot.com/scp-7980",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 126,
+          "desc": "SCP-7980 is to be contained on-site, owing to both physical dimensions and possible effects of deconstruction and reconstruction necessary for transportation. Continuous observation of inner sections is to be maintained at all times. Outer sections are to be m…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "ANTHOLOGY is a 31-day event wherein each day of October, a horror SCP is posted, bound by the theme \"ABCs of Death\", each by a different author. There's something for everyone here — So long as it is nightmares you seek.",
+      "articleSections": [
+        {
+          "id": "01-what-is-anthology",
+          "title": "What is ANTHOLOGY?",
+          "articleIDs": [
+            "scp-7027"
+          ]
+        },
+        {
+          "id": "02-professor-nagarjuna",
+          "title": "Professor Nagarjuna",
+          "articleIDs": [
+            "scp-7034"
+          ]
+        },
+        {
+          "id": "03-professor-miller",
+          "title": "Professor Miller",
+          "articleIDs": [
+            "scp-7091"
+          ]
+        },
+        {
+          "id": "04-professor-of-mycology",
+          "title": "Professor of Mycology",
+          "articleIDs": [
+            "scp-7113"
+          ]
+        },
+        {
+          "id": "05-professor-warren",
+          "title": "Professor Warren",
+          "articleIDs": [
+            "scp-7160"
+          ]
+        },
+        {
+          "id": "06-the-professors-spierig",
+          "title": "The Professors Spierig",
+          "articleIDs": [
+            "scp-7179"
+          ]
+        },
+        {
+          "id": "07-professor-kruskal",
+          "title": "Professor Kruskal",
+          "articleIDs": [
+            "scp-7219"
+          ]
+        },
+        {
+          "id": "08-professor-oppenheimer",
+          "title": "Professor Oppenheimer",
+          "articleIDs": [
+            "scp-7234"
+          ]
+        },
+        {
+          "id": "09-professor-ramsey",
+          "title": "Professor Ramsey",
+          "articleIDs": [
+            "scp-7291"
+          ]
+        },
+        {
+          "id": "10-professor-carpenter",
+          "title": "Professor Carpenter",
+          "articleIDs": [
+            "scp-7303"
+          ]
+        },
+        {
+          "id": "11-professor-botswain",
+          "title": "Professor Botswain",
+          "articleIDs": [
+            "scp-7340"
+          ]
+        },
+        {
+          "id": "12-professor-morton",
+          "title": "Professor Morton",
+          "articleIDs": [
+            "scp-7396"
+          ]
+        },
+        {
+          "id": "13-professor-schwarzschild",
+          "title": "Professor Schwarzschild",
+          "articleIDs": [
+            "scp-7432"
+          ]
+        },
+        {
+          "id": "14-professor-anaximander",
+          "title": "Professor Anaximander",
+          "articleIDs": [
+            "scp-7450"
+          ]
+        },
+        {
+          "id": "15-the-professor-jerusalem",
+          "title": "The Professor Jerusalem",
+          "articleIDs": [
+            "scp-7470"
+          ]
+        },
+        {
+          "id": "16-professor-of-selenology",
+          "title": "Professor of Selenology",
+          "articleIDs": [
+            "scp-7533"
+          ]
+        },
+        {
+          "id": "17-professor-of-chromatics",
+          "title": "Professor of Chromatics",
+          "articleIDs": [
+            "scp-7559"
+          ]
+        },
+        {
+          "id": "18-professor-west",
+          "title": "Professor West",
+          "articleIDs": [
+            "scp-7579"
+          ]
+        },
+        {
+          "id": "19-professor-turing",
+          "title": "Professor Turing",
+          "articleIDs": [
+            "scp-7603"
+          ]
+        },
+        {
+          "id": "20-passion-professor-professor-possum",
+          "title": "Passion Professor & Professor Possum",
+          "articleIDs": [
+            "scp-7660"
+          ]
+        },
+        {
+          "id": "21-professor-peele",
+          "title": "Professor Peele",
+          "articleIDs": [
+            "scp-7686"
+          ]
+        },
+        {
+          "id": "22-professor-cronenberg",
+          "title": "Professor Cronenberg",
+          "articleIDs": [
+            "scp-7725"
+          ]
+        },
+        {
+          "id": "23-stinky-professor",
+          "title": "Stinky Professor",
+          "articleIDs": [
+            "scp-7759"
+          ]
+        },
+        {
+          "id": "24-professor-drake",
+          "title": "Professor Drake",
+          "articleIDs": [
+            "scp-7795"
+          ]
+        },
+        {
+          "id": "25-professor-lazarus",
+          "title": "Professor Lazarus",
+          "articleIDs": [
+            "scp-7840"
+          ]
+        },
+        {
+          "id": "26-professor-geppetto",
+          "title": "Professor Geppetto",
+          "articleIDs": [
+            "scp-7841"
+          ]
+        },
+        {
+          "id": "27-professor-of-antiquity",
+          "title": "Professor of Antiquity",
+          "articleIDs": [
+            "scp-7898"
+          ]
+        },
+        {
+          "id": "28-the-professors-multitude",
+          "title": "The Professors Multitude",
+          "articleIDs": [
+            "scp-7930",
+            "scp-7931",
+            "scp-7932",
+            "scp-7933",
+            "scp-7972"
+          ]
+        },
+        {
+          "id": "29-professor-aster",
+          "title": "Professor Aster",
+          "articleIDs": [
+            "scp-7980"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scp-wiki-en:collection:series:totally-legit-scp-anthology-2025",
       "branchID": "scp-wiki-en",
       "kind": "series",
@@ -79463,6 +80071,158 @@
             404
           ],
           "reason": "Confirmed dead official Series member link"
+        }
+      ]
+    },
+    {
+      "id": "scp-wiki-en:collection:series:scp-anthology-2023",
+      "branchID": "scp-wiki-en",
+      "kind": "series",
+      "hubID": "scp-anthology-2023",
+      "title": "Anthology 2023 Hub",
+      "sourceListURL": "https://scp-wiki.wikidot.com/scp-anthology-2023",
+      "officialHubURL": "https://scp-wiki.wikidot.com/scp-anthology-2023",
+      "hubPresentation": "standard",
+      "canonicalTag": "scp-anthology-2023",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "scp-anthology-2023",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Native Series membership is the works the official hub lists."
+      },
+      "memberManifests": [
+        "manifest_scp-foundation",
+        "manifest_tales",
+        "manifest_collection_works"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "en_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-wiki.wikidot.com",
+          "scp-wiki.net",
+          "www.scp-wiki.net",
+          "scpwiki.com"
+        ],
+        "structureHash": "sha256-e98d6833a7507168c54f481188e0a53e0a306a56e99d7f7cbb01c5abcf7748a0"
+      },
+      "primaryArticles": [
+        {
+          "id": "scp-7514",
+          "title": "Three Of Wands",
+          "url": "https://scp-wiki.wikidot.com/scp-7514",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 85,
+          "desc": "Webcrawlers are to actively monitor major social media and filesharing sites for instances of SCP-7514 or SCP-7514-related content."
+        },
+        {
+          "id": "scp-7460",
+          "title": "Emperor Of The Puppetshow",
+          "url": "https://scp-wiki.wikidot.com/scp-7460",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 23,
+          "desc": "SCP-7460 is a phenomenon that causes slumbering people to be transformed into puppets . All transformed individuals (Henceforth referred to as SCP-7460-A) are composed of wood, with their facial features having been painted on. Numerous members of personnel ha…"
+        },
+        {
+          "id": "scp-7562",
+          "title": "Ace of Swords",
+          "url": "https://scp-wiki.wikidot.com/scp-7562",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 36,
+          "desc": "SCP-7562 is believed to be neutralized. However, anomalous phenomena related to SCP-7562-1 continues activity, and is currently being tested by Area-53’s Hoplology Department. A separate investigation into SCP-7562’s history is pending approval."
+        },
+        {
+          "id": "scp-7375",
+          "title": "Knight of Swords",
+          "url": "https://scp-wiki.wikidot.com/scp-7375",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 32,
+          "desc": "SCP-7375 is a statue of bone and phlegmatic enamel, sealed within the Sepulchrum Santorum of the Arcana Institute of Xerophylla. It wields a blade of bone and steel. It cannot move on its own, but can be commanded to do so by one with the sufficient Arcana. It…"
+        },
+        {
+          "id": "scp-7547",
+          "title": "Seven of Cups",
+          "url": "https://scp-wiki.wikidot.com/scp-7547",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 50,
+          "desc": "SCP-7547 has not been removed from the scene of its initial discovery."
+        },
+        {
+          "id": "dr-cimmerian-s-proposal",
+          "title": "link",
+          "url": "https://scp-wiki.wikidot.com/dr-cimmerian-s-proposal",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "Flip Doctor Cimmerian - Two of Swords link"
+        },
+        {
+          "id": "aberrant-factor-manual",
+          "title": "Aberrant Factor (Manual)",
+          "url": "https://scp-wiki.wikidot.com/aberrant-factor-manual",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle",
+          "contentKind": "goiFormat",
+          "os": 77,
+          "desc": "gameworldsforum.com umbrellaconspiracy | 10/31/23(Tue)08:59:31 No.135492178 I've included the manual for anyone to read. I actually still have my copy from back when it was originally released — and they're going for upwards of $500 in pristine condition so I…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "Anthology 2023 is an event inspired by last year's SCP Anthology — during which a roster of talented authors posted horror SCPs every day over the month of October.",
+      "articleSections": [
+        {
+          "id": "01-what-is-this",
+          "title": "What is this?",
+          "articleIDs": [
+            "scp-7514",
+            "scp-7460",
+            "scp-7562",
+            "scp-7375",
+            "scp-7547",
+            "dr-cimmerian-s-proposal",
+            "aberrant-factor-manual"
+          ]
         }
       ]
     },
@@ -116521,766 +117281,6 @@
       ]
     },
     {
-      "id": "scp-wiki-en:collection:series:scp-anthology-2022",
-      "branchID": "scp-wiki-en",
-      "kind": "series",
-      "hubID": "scp-anthology-2022",
-      "title": "SCP Anthology 2022",
-      "sourceListURL": "https://scp-wiki.wikidot.com/scp-anthology-2022",
-      "officialHubURL": "https://scp-wiki.wikidot.com/scp-anthology-2022",
-      "hubPresentation": "standard",
-      "canonicalTag": "scp-anthology-2022",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "scp-anthology-2022",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Native Series membership is the works the official hub lists."
-      },
-      "memberManifests": [
-        "manifest_scp-foundation",
-        "manifest_tales",
-        "manifest_collection_works"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "en_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-wiki.wikidot.com",
-          "scp-wiki.net",
-          "www.scp-wiki.net",
-          "scpwiki.com"
-        ],
-        "structureHash": "sha256-ac1f44a9bcf12abb9369d2e5222753a8a396ff584094a63c50d6c95645674f42"
-      },
-      "primaryArticles": [
-        {
-          "id": "scp-7027",
-          "title": "A is for Annihilation",
-          "url": "https://scp-wiki.wikidot.com/scp-7027",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 434,
-          "desc": "Provisional Containment Site-95 has been constructed near SCP-7027’s point of (terrestrial) origin. Due to the relative isolation of Site-95 and the passive nature of GOI-0184/SCP-7027-1, minimal security is required. As of 2021, interacting with GOI-0184 is p…"
-        },
-        {
-          "id": "scp-7034",
-          "title": "Æ is for Aerials",
-          "url": "https://scp-wiki.wikidot.com/scp-7034",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 929,
-          "desc": "The exit ramp purportedly leading to SCP-7034 has been temporarily barred from public access for Foundation assessment. Further action is pending discovery of a conclusive entrance to SCP-7034, or lack thereof. The Foundation is conducting an ongoing appraisal…"
-        },
-        {
-          "id": "scp-7091",
-          "title": "B is for Blood-Borne",
-          "url": "https://scp-wiki.wikidot.com/scp-7091",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 175,
-          "desc": "Exploration of SCP-7091 is forbidden following the conclusion of the Prometheus Mission due to the unpredictable nature of SCP-7091-1. While standard precautions for anomalous biohazardous substances have been modified for the safety of Foundation employees, t…"
-        },
-        {
-          "id": "scp-7113",
-          "title": "C is for Closers",
-          "url": "https://scp-wiki.wikidot.com/scp-7113",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 162,
-          "desc": "Speak with the Assistant Regional Manager for Real Estate Acquisition for more details."
-        },
-        {
-          "id": "scp-7160",
-          "title": "D is for Dermatology",
-          "url": "https://scp-wiki.wikidot.com/scp-7160",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 363,
-          "desc": "SCP-7160 is, by all available metrics, terminated. Records containing evidence of the anomaly, including but not limited to letters of employment, archived tax forms, and government-issued identification, are to be redacted from all public databases. Minor amn…"
-        },
-        {
-          "id": "scp-7179",
-          "title": "E is for Eternity",
-          "url": "https://scp-wiki.wikidot.com/scp-7179",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 1489,
-          "desc": "As SCP-7179 is unable to be accessed or witnessed through non-anomalous means, containment is not required."
-        },
-        {
-          "id": "scp-7219",
-          "title": "F is for Fallout",
-          "url": "https://scp-wiki.wikidot.com/scp-7219",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 232,
-          "desc": "All perimeter breaches are to be investigated immediately. Perpetrators are to be detained and interrogated to determine whether they are affected by SCP-7219. Individuals under the anomaly's influence are to be contained within the nearest Foundation facility…"
-        },
-        {
-          "id": "scp-7234",
-          "title": "G is for Grease",
-          "url": "https://scp-wiki.wikidot.com/scp-7234",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 150,
-          "desc": "Due to the anomaly's location underneath a highly secured Foundation site, concealment from the public is redundant. The entrance to SCP-7234 is secured with a sealed airlock. Personnel are forbidden from entering the anomaly for any reason other than maintena…"
-        },
-        {
-          "id": "scp-7291",
-          "title": "Ȝ is for Ȝesundheit",
-          "url": "https://scp-wiki.wikidot.com/scp-7291",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 339,
-          "desc": "SCP-7291 is sealed. It must not be unsealed. A security cordon has been established at a one kilometre radius from its entrance. Individuals found within the cordon without express written permission from the Department of Tactical Theology are to be executed…"
-        },
-        {
-          "id": "scp-7303",
-          "title": "H is for \"Health\"",
-          "url": "https://scp-wiki.wikidot.com/scp-7303",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 271,
-          "desc": "Instances of SCP-7303 are monitored for by Foundation spyware installed on the networks of healthcare systems and providers, and by covert surveillance equipment situated within hospitals, doctor's offices, and other medical facilities. There is, to date, no k…"
-        },
-        {
-          "id": "scp-7340",
-          "title": "I is for \"Incision\"",
-          "url": "https://scp-wiki.wikidot.com/scp-7340",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 393,
-          "desc": "Use of SCP-7340 is strictly governed by the research head. It may only be employed under the following conditions: A patient's life is threatened by a medical emergency. Surgery is the only viable course of treatment. Said surgery has less than a 25% chance of…"
-        },
-        {
-          "id": "scp-7396",
-          "title": "J is for 𝙅𝙚𝙩𝙨𝙖𝙢",
-          "url": "https://scp-wiki.wikidot.com/scp-7396",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 181,
-          "desc": "SCP-7396 currently represents significant risk to Veil protocols, though actions are being taken to limit this influence, including: Restrictions on deep space remote viewing technologies Replacement of personnel at observatories and places of academia with Fo…"
-        },
-        {
-          "id": "scp-7432",
-          "title": "K is for Keystone",
-          "url": "https://scp-wiki.wikidot.com/scp-7432",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 131,
-          "desc": "SCP-7432 must not be removed from 17 Cromwell Street, London until the Foundation of TL-7432 does so independently. The discovery of SCP-7432 on September 9, 1999, must not be averted or delayed. SCP-7432 must be present at Site-115 on February 26, 2188, along…"
-        },
-        {
-          "id": "scp-7450",
-          "title": "L is for Lamentations",
-          "url": "https://scp-wiki.wikidot.com/scp-7450",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 566,
-          "desc": "SCP-7450 is uncontained. The SCP Foundation, in its current iteration, no longer possesses the resources or personnel required to contain SCP-7450. It is unlikely that any third-party paranatural classification and containment organizations would, if they inde…"
-        },
-        {
-          "id": "scp-7470",
-          "title": "M is for Moonlight",
-          "url": "https://scp-wiki.wikidot.com/scp-7470",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 358,
-          "desc": "The search for Daniel Collins and other missing persons related to SCP-7470 is ongoing and considered a top priority. Monitoring of Le Blanc University and the surrounding environs is to be conducted at all times. Standard Foundation disinformation protocol ap…"
-        },
-        {
-          "id": "scp-7533",
-          "title": "N is for Neon",
-          "url": "https://scp-wiki.wikidot.com/scp-7533",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 150,
-          "desc": "Due to the nature of SCP-7533, full containment is unlikely. Members of Mobile Task Force Ifalos-Rho (\"Deadliest Catch\") are to track SCP-7533 at all times, updating research staff on the whereabouts and behaviour of the anomaly whenever new information arises…"
-        },
-        {
-          "id": "scp-7559",
-          "title": "O is for Organs",
-          "url": "https://scp-wiki.wikidot.com/scp-7559",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 231,
-          "desc": "Until SCP-7559 is sufficiently understood, priority directive is identification and isolation of cases through use of endoscopy on currently contained SCP-7559 hosts. SCP-7559 hosts are to be housed in Standard Humanoid Containment Cells in Site-183 and monito…"
-        },
-        {
-          "id": "scp-7579",
-          "title": "Ø IS FOR ØRKESLØS",
-          "url": "https://scp-wiki.wikidot.com/scp-7579",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 434,
-          "desc": "SCP-079 is stored in a double-locked room adjoined to Site-15's secure general holding area, and should . Indefinitely disabling a digital entity is a form of decommissioning, and is therefore reserved for Keter-class anomalies. remain connected by 120 VAC pow…"
-        },
-        {
-          "id": "scp-7603",
-          "title": "P is for “Pluto, Previously. Presently Primrose.”",
-          "url": "https://scp-wiki.wikidot.com/scp-7603",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 226,
-          "desc": "1 SCP-7603 is contained in a standard Foundation container. Primrose Fatish Von Trevil, Esq. , nor Cpt. Adrian , aren't permitted access to the object until proceedings for full neutralization is concluded. SCP-7603 is to be subject to regular Tartarean Resona…"
-        },
-        {
-          "id": "scp-7660",
-          "title": "Q is for \"Questions\"",
-          "url": "https://scp-wiki.wikidot.com/scp-7660",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 179,
-          "desc": "SCP-7660’s viewport should not be looked through. Its containment cell may be aperiodically visited by blindfolded individuals wearing a light brown, European military-style greatcoat. These persons should be checked by the guards on-duty to verify that A) a t…"
-        },
-        {
-          "id": "scp-7686",
-          "title": "R is for \"Reshape\"",
-          "url": "https://scp-wiki.wikidot.com/scp-7686",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 253,
-          "desc": "Civilians found in possession of SCP-7686 are to be interrogated in an effort to locate the source of the substance. They are then to be amnesticized with all recovered SCP-7686 instances being disposed of at the discretion of the local Site Director. As of th…"
-        },
-        {
-          "id": "scp-7725",
-          "title": "S is for Saintly",
-          "url": "https://scp-wiki.wikidot.com/scp-7725",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 197,
-          "desc": "SCP-7725-A has been seized by the Foundation. The structure has been condemned and a 2-meter tall fence has been constructed to keep civilians from entering the premises. The fence is to be brought down upon SCP-7725-C manifestation and put back in place follo…"
-        },
-        {
-          "id": "scp-7759",
-          "title": "T is for \"Transmission\"",
-          "url": "https://scp-wiki.wikidot.com/scp-7759",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 173,
-          "desc": "Not yet finalized; SCP-7759 represents an ongoing containment crisis. Information regarding the anomaly’s casefile shall be restricted to L-4 clearance until further notice. The profile of SCP-7759 is presently being developed by the Emergent Threat Tactical R…"
-        },
-        {
-          "id": "scp-7795",
-          "title": "Ð is for Ðirteen",
-          "url": "https://scp-wiki.wikidot.com/scp-7795",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 426,
-          "desc": "Until a method for neutralizing SCP-7795-A has proven successful, SCP-7795 shall remain in Foundation custody under the duty of an assigned caretaker. Each year, for the 48-hour duration spanning October 23rd and 24th, Applied Task Force Zen-13 \"Remediation\" i…"
-        },
-        {
-          "id": "scp-7840",
-          "title": "U is for the Unstrung",
-          "url": "https://scp-wiki.wikidot.com/scp-7840",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 233,
-          "desc": "SCP-7840 is to be kept in a humanoid containment chamber at Site-91. Any interactions with the anomaly are to be recorded. Requests made by the anomaly may be granted with approval of the Site Director. Update 28/11/2019 : Sharp implements are prohibited withi…"
-        },
-        {
-          "id": "scp-7841",
-          "title": "V is for Violence",
-          "url": "https://scp-wiki.wikidot.com/scp-7841",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 270,
-          "desc": "SCP-7841-ZA is to be stored in a containment cell located at Site-29. Restraints are to be utilized so as to prevent SCP-7841-ZA from escaping or attempting self-harm. Guards are forbidden from injuring or inflicting pain on SCP-7841-ZA unless specifically req…"
-        },
-        {
-          "id": "scp-7898",
-          "title": "W is for Walls",
-          "url": "https://scp-wiki.wikidot.com/scp-7898",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 378,
-          "desc": "All 122 existing instances of SCP-7898 are currently held in a specialized atrium habitat in Site-109. Upper atrium windows of SCP-7898’s containment are to be uncovered for a minimum of 5 hours per day, adjusted on overcast days to provide SCP-7898 sufficient…"
-        },
-        {
-          "id": "scp-7930",
-          "title": "X is for XXX",
-          "url": "https://scp-wiki.wikidot.com/scp-7930",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 156,
-          "desc": "In the interests of budget, SCP-7930 is to be forcibly acquired and operated by the SCP Foundation. Operations personnel are to keep on the premises a database of all known adult movies, updated daily; should a theatre room host a film missing from this databa…"
-        },
-        {
-          "id": "scp-7931",
-          "title": "X is for Xenotransplantation",
-          "url": "https://scp-wiki.wikidot.com/scp-7931",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 43,
-          "desc": "The \"Anterrak\" procedure has been barred from being enacted following several incidents, by the direct order of the Ethics Committee — citing extreme moral concerns and low chances of success. Any future attempts at conducting the experiment will be grounds fo…"
-        },
-        {
-          "id": "scp-7932",
-          "title": "X is for Xenobiotic",
-          "url": "https://scp-wiki.wikidot.com/scp-7932",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 120,
-          "desc": "Operatives working in the health care industry, and those specifically embedded within the Association of Optical Practitioners are to monitor for unregistered cases of SCP-7932 and log them appropriately. Amorphous Entity Requisition Operatives are to be depl…"
-        },
-        {
-          "id": "scp-7933",
-          "title": "X is for Xing",
-          "url": "https://scp-wiki.wikidot.com/scp-7933",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 296,
-          "desc": "Following the threshold contaminant ratio being met on 1/29/2025, SCP-7933 is no longer containable. It is currently believed that the resulting ØK-class Artistic Singularity Event will achieve planet-wide assimilation by 12/23/2030. So, they all headed Eastwa…"
-        },
-        {
-          "id": "scp-7972",
-          "title": "Y is for Youth",
-          "url": "https://scp-wiki.wikidot.com/scp-7972",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 64,
-          "desc": "SCP-7972 has been relocated whole from its original location in █████████████, Florida, to the Site-17 Alpha-187 Large Items Repository. Motion detectors have been installed in each room of SCP-7972. Autonomous activation is not expected. Requests for testing…"
-        },
-        {
-          "id": "scp-7980",
-          "title": "Z is for Ziggurat",
-          "url": "https://scp-wiki.wikidot.com/scp-7980",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 126,
-          "desc": "SCP-7980 is to be contained on-site, owing to both physical dimensions and possible effects of deconstruction and reconstruction necessary for transportation. Continuous observation of inner sections is to be maintained at all times. Outer sections are to be m…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "ANTHOLOGY is a 31-day event wherein each day of October, a horror SCP is posted, bound by the theme \"ABCs of Death\", each by a different author.",
-      "articleSections": [
-        {
-          "id": "01-what-is-anthology",
-          "title": "What is ANTHOLOGY?",
-          "articleIDs": [
-            "scp-7027"
-          ]
-        },
-        {
-          "id": "02-professor-nagarjuna",
-          "title": "Professor Nagarjuna",
-          "articleIDs": [
-            "scp-7034"
-          ]
-        },
-        {
-          "id": "03-professor-miller",
-          "title": "Professor Miller",
-          "articleIDs": [
-            "scp-7091"
-          ]
-        },
-        {
-          "id": "04-professor-of-mycology",
-          "title": "Professor of Mycology",
-          "articleIDs": [
-            "scp-7113"
-          ]
-        },
-        {
-          "id": "05-professor-warren",
-          "title": "Professor Warren",
-          "articleIDs": [
-            "scp-7160"
-          ]
-        },
-        {
-          "id": "06-the-professors-spierig",
-          "title": "The Professors Spierig",
-          "articleIDs": [
-            "scp-7179"
-          ]
-        },
-        {
-          "id": "07-professor-kruskal",
-          "title": "Professor Kruskal",
-          "articleIDs": [
-            "scp-7219"
-          ]
-        },
-        {
-          "id": "08-professor-oppenheimer",
-          "title": "Professor Oppenheimer",
-          "articleIDs": [
-            "scp-7234"
-          ]
-        },
-        {
-          "id": "09-professor-ramsey",
-          "title": "Professor Ramsey",
-          "articleIDs": [
-            "scp-7291"
-          ]
-        },
-        {
-          "id": "10-professor-carpenter",
-          "title": "Professor Carpenter",
-          "articleIDs": [
-            "scp-7303"
-          ]
-        },
-        {
-          "id": "11-professor-botswain",
-          "title": "Professor Botswain",
-          "articleIDs": [
-            "scp-7340"
-          ]
-        },
-        {
-          "id": "12-professor-morton",
-          "title": "Professor Morton",
-          "articleIDs": [
-            "scp-7396"
-          ]
-        },
-        {
-          "id": "13-professor-schwarzschild",
-          "title": "Professor Schwarzschild",
-          "articleIDs": [
-            "scp-7432"
-          ]
-        },
-        {
-          "id": "14-professor-anaximander",
-          "title": "Professor Anaximander",
-          "articleIDs": [
-            "scp-7450"
-          ]
-        },
-        {
-          "id": "15-the-professor-jerusalem",
-          "title": "The Professor Jerusalem",
-          "articleIDs": [
-            "scp-7470"
-          ]
-        },
-        {
-          "id": "16-professor-of-selenology",
-          "title": "Professor of Selenology",
-          "articleIDs": [
-            "scp-7533"
-          ]
-        },
-        {
-          "id": "17-professor-of-chromatics",
-          "title": "Professor of Chromatics",
-          "articleIDs": [
-            "scp-7559"
-          ]
-        },
-        {
-          "id": "18-professor-west",
-          "title": "Professor West",
-          "articleIDs": [
-            "scp-7579"
-          ]
-        },
-        {
-          "id": "19-professor-turing",
-          "title": "Professor Turing",
-          "articleIDs": [
-            "scp-7603"
-          ]
-        },
-        {
-          "id": "20-passion-professor-professor-possum",
-          "title": "Passion Professor & Professor Possum",
-          "articleIDs": [
-            "scp-7660"
-          ]
-        },
-        {
-          "id": "21-professor-peele",
-          "title": "Professor Peele",
-          "articleIDs": [
-            "scp-7686"
-          ]
-        },
-        {
-          "id": "22-professor-cronenberg",
-          "title": "Professor Cronenberg",
-          "articleIDs": [
-            "scp-7725"
-          ]
-        },
-        {
-          "id": "23-stinky-professor",
-          "title": "Stinky Professor",
-          "articleIDs": [
-            "scp-7759"
-          ]
-        },
-        {
-          "id": "24-professor-drake",
-          "title": "Professor Drake",
-          "articleIDs": [
-            "scp-7795"
-          ]
-        },
-        {
-          "id": "25-professor-lazarus",
-          "title": "Professor Lazarus",
-          "articleIDs": [
-            "scp-7840"
-          ]
-        },
-        {
-          "id": "26-professor-geppetto",
-          "title": "Professor Geppetto",
-          "articleIDs": [
-            "scp-7841"
-          ]
-        },
-        {
-          "id": "27-professor-of-antiquity",
-          "title": "Professor of Antiquity",
-          "articleIDs": [
-            "scp-7898"
-          ]
-        },
-        {
-          "id": "28-the-professors-multitude",
-          "title": "The Professors Multitude",
-          "articleIDs": [
-            "scp-7930",
-            "scp-7931",
-            "scp-7932",
-            "scp-7933",
-            "scp-7972"
-          ]
-        },
-        {
-          "id": "29-professor-aster",
-          "title": "Professor Aster",
-          "articleIDs": [
-            "scp-7980"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scp-wiki-en:collection:series:scp-anthology-2023",
-      "branchID": "scp-wiki-en",
-      "kind": "series",
-      "hubID": "scp-anthology-2023",
-      "title": "Anthology 2023 Hub",
-      "sourceListURL": "https://scp-wiki.wikidot.com/scp-anthology-2023",
-      "officialHubURL": "https://scp-wiki.wikidot.com/scp-anthology-2023",
-      "hubPresentation": "standard",
-      "canonicalTag": "scp-anthology-2023",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "scp-anthology-2023",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Native Series membership is the works the official hub lists."
-      },
-      "memberManifests": [
-        "manifest_scp-foundation",
-        "manifest_tales",
-        "manifest_collection_works"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "en_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-wiki.wikidot.com",
-          "scp-wiki.net",
-          "www.scp-wiki.net",
-          "scpwiki.com"
-        ],
-        "structureHash": "sha256-e98d6833a7507168c54f481188e0a53e0a306a56e99d7f7cbb01c5abcf7748a0"
-      },
-      "primaryArticles": [
-        {
-          "id": "scp-7514",
-          "title": "Three Of Wands",
-          "url": "https://scp-wiki.wikidot.com/scp-7514",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 85,
-          "desc": "Webcrawlers are to actively monitor major social media and filesharing sites for instances of SCP-7514 or SCP-7514-related content."
-        },
-        {
-          "id": "scp-7460",
-          "title": "Emperor Of The Puppetshow",
-          "url": "https://scp-wiki.wikidot.com/scp-7460",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 23,
-          "desc": "SCP-7460 is a phenomenon that causes slumbering people to be transformed into puppets . All transformed individuals (Henceforth referred to as SCP-7460-A) are composed of wood, with their facial features having been painted on. Numerous members of personnel ha…"
-        },
-        {
-          "id": "scp-7562",
-          "title": "Ace of Swords",
-          "url": "https://scp-wiki.wikidot.com/scp-7562",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 36,
-          "desc": "SCP-7562 is believed to be neutralized. However, anomalous phenomena related to SCP-7562-1 continues activity, and is currently being tested by Area-53’s Hoplology Department. A separate investigation into SCP-7562’s history is pending approval."
-        },
-        {
-          "id": "scp-7375",
-          "title": "Knight of Swords",
-          "url": "https://scp-wiki.wikidot.com/scp-7375",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 32,
-          "desc": "SCP-7375 is a statue of bone and phlegmatic enamel, sealed within the Sepulchrum Santorum of the Arcana Institute of Xerophylla. It wields a blade of bone and steel. It cannot move on its own, but can be commanded to do so by one with the sufficient Arcana. It…"
-        },
-        {
-          "id": "scp-7547",
-          "title": "Seven of Cups",
-          "url": "https://scp-wiki.wikidot.com/scp-7547",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 50,
-          "desc": "SCP-7547 has not been removed from the scene of its initial discovery."
-        },
-        {
-          "id": "dr-cimmerian-s-proposal",
-          "title": "link",
-          "url": "https://scp-wiki.wikidot.com/dr-cimmerian-s-proposal",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "Flip Doctor Cimmerian - Two of Swords link"
-        },
-        {
-          "id": "aberrant-factor-manual",
-          "title": "Aberrant Factor (Manual)",
-          "url": "https://scp-wiki.wikidot.com/aberrant-factor-manual",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle",
-          "contentKind": "goiFormat",
-          "os": 77,
-          "desc": "gameworldsforum.com umbrellaconspiracy | 10/31/23(Tue)08:59:31 No.135492178 I've included the manual for anyone to read. I actually still have my copy from back when it was originally released — and they're going for upwards of $500 in pristine condition so I…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "Anthology 2023 is an event inspired by last year's SCP Anthology — during which a roster of talented authors posted horror SCPs every day over the month of October.",
-      "articleSections": [
-        {
-          "id": "01-what-is-this",
-          "title": "What is this?",
-          "articleIDs": [
-            "scp-7514",
-            "scp-7460",
-            "scp-7562",
-            "scp-7375",
-            "scp-7547",
-            "dr-cimmerian-s-proposal",
-            "aberrant-factor-manual"
-          ]
-        }
-      ]
-    },
-    {
       "id": "scp-wiki-en:collection:goi:the-alcur-hospital-hub",
       "branchID": "scp-wiki-en",
       "kind": "goi",
@@ -133694,20 +133694,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-7264",
-          "title": "SCP-7264",
-          "url": "https://scp-wiki.wikidot.com/scp-7264",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-9120",
-          "title": "SCP-9120",
-          "url": "https://scp-wiki.wikidot.com/scp-9120",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-4077",
           "title": "SCP-4077",
           "url": "https://scp-wiki.wikidot.com/scp-4077",
@@ -133722,23 +133708,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-6087",
-          "title": "SCP-6087",
-          "url": "https://scp-wiki.wikidot.com/scp-6087",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "djoric-dmatix-proposal",
           "title": "Djoric-Dmatix Proposal",
           "url": "https://scp-wiki.wikidot.com/djoric-dmatix-proposal",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8638",
-          "title": "SCP-8638",
-          "url": "https://scp-wiki.wikidot.com/scp-8638",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -133767,13 +133739,6 @@
           "id": "scp-6078",
           "title": "SCP-6078",
           "url": "https://scp-wiki.wikidot.com/scp-6078",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "wrong-proposal",
-          "title": "Wrong Proposal",
-          "url": "https://scp-wiki.wikidot.com/wrong-proposal",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -133823,6 +133788,41 @@
           "id": "scp-5613",
           "title": "SCP-5613",
           "url": "https://scp-wiki.wikidot.com/scp-5613",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6916",
+          "title": "SCP-6916",
+          "url": "https://scp-wiki.wikidot.com/scp-6916",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-2005",
+          "title": "SCP-2005",
+          "url": "https://scp-wiki.wikidot.com/scp-2005",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-2823",
+          "title": "SCP-2823",
+          "url": "https://scp-wiki.wikidot.com/scp-2823",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-8343",
+          "title": "SCP-8343",
+          "url": "https://scp-wiki.wikidot.com/scp-8343",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-8901",
+          "title": "SCP-8901",
+          "url": "https://scp-wiki.wikidot.com/scp-8901",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         }
@@ -147874,7 +147874,7 @@
         },
         {
           "id": "spc-105",
-          "title": "SPC-105: WORLD IRIS",
+          "title": "SPC-105",
           "url": "https://scp-wiki.wikidot.com/spc-105",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
@@ -150013,20 +150013,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-3535",
-          "title": "SCP-3535",
-          "url": "https://scp-wiki.wikidot.com/scp-3535",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8086",
-          "title": "SCP-8086",
-          "url": "https://scp-wiki.wikidot.com/scp-8086",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-8869",
           "title": "SCP-8869",
           "url": "https://scp-wiki.wikidot.com/scp-8869",
@@ -150048,13 +150034,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-3127",
-          "title": "SCP-3127",
-          "url": "https://scp-wiki.wikidot.com/scp-3127",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-6635",
           "title": "SCP-6635",
           "url": "https://scp-wiki.wikidot.com/scp-6635",
@@ -150069,20 +150048,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-6530",
-          "title": "SCP-6530",
-          "url": "https://scp-wiki.wikidot.com/scp-6530",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-5682",
-          "title": "SCP-5682",
-          "url": "https://scp-wiki.wikidot.com/scp-5682",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-2972",
           "title": "SCP-2972",
           "url": "https://scp-wiki.wikidot.com/scp-2972",
@@ -150090,23 +150055,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-4058",
-          "title": "SCP-4058",
-          "url": "https://scp-wiki.wikidot.com/scp-4058",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-4204",
           "title": "SCP-4204",
           "url": "https://scp-wiki.wikidot.com/scp-4204",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-1862",
-          "title": "SCP-1862",
-          "url": "https://scp-wiki.wikidot.com/scp-1862",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150125,23 +150076,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-4654",
-          "title": "SCP-4654",
-          "url": "https://scp-wiki.wikidot.com/scp-4654",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-7115",
           "title": "SCP-7115",
           "url": "https://scp-wiki.wikidot.com/scp-7115",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-2854",
-          "title": "SCP-2854",
-          "url": "https://scp-wiki.wikidot.com/scp-2854",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150167,20 +150104,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-7692",
-          "title": "SCP-7692",
-          "url": "https://scp-wiki.wikidot.com/scp-7692",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-3250",
-          "title": "SCP-3250",
-          "url": "https://scp-wiki.wikidot.com/scp-3250",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-5400",
           "title": "SCP-5400",
           "url": "https://scp-wiki.wikidot.com/scp-5400",
@@ -150191,13 +150114,6 @@
           "id": "scp-9639",
           "title": "SCP-9639",
           "url": "https://scp-wiki.wikidot.com/scp-9639",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8172",
-          "title": "SCP-8172",
-          "url": "https://scp-wiki.wikidot.com/scp-8172",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150216,20 +150132,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-2641",
-          "title": "SCP-2641",
-          "url": "https://scp-wiki.wikidot.com/scp-2641",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-9098",
-          "title": "SCP-9098",
-          "url": "https://scp-wiki.wikidot.com/scp-9098",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-5685",
           "title": "SCP-5685",
           "url": "https://scp-wiki.wikidot.com/scp-5685",
@@ -150237,44 +150139,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-285",
-          "title": "SCP-285",
-          "url": "https://scp-wiki.wikidot.com/scp-285",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "captain-kirby-s-proposal",
           "title": "Captain Kirby's Proposal",
           "url": "https://scp-wiki.wikidot.com/captain-kirby-s-proposal",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-5177",
-          "title": "SCP-5177",
-          "url": "https://scp-wiki.wikidot.com/scp-5177",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-7423",
-          "title": "SCP-7423",
-          "url": "https://scp-wiki.wikidot.com/scp-7423",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-2145",
-          "title": "SCP-2145",
-          "url": "https://scp-wiki.wikidot.com/scp-2145",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8477",
-          "title": "SCP-8477",
-          "url": "https://scp-wiki.wikidot.com/scp-8477",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150317,13 +150184,6 @@
           "id": "scp-2635",
           "title": "SCP-2635",
           "url": "https://scp-wiki.wikidot.com/scp-2635",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scantron-s-proposal",
-          "title": "Scantron's Proposal",
-          "url": "https://scp-wiki.wikidot.com/scantron-s-proposal",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150377,23 +150237,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-935",
-          "title": "SCP-935",
-          "url": "https://scp-wiki.wikidot.com/scp-935",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-378",
           "title": "SCP-378",
           "url": "https://scp-wiki.wikidot.com/scp-378",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-2610",
-          "title": "SCP-2610",
-          "url": "https://scp-wiki.wikidot.com/scp-2610",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150433,23 +150279,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-5442",
-          "title": "SCP-5442",
-          "url": "https://scp-wiki.wikidot.com/scp-5442",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-5675",
           "title": "SCP-5675",
           "url": "https://scp-wiki.wikidot.com/scp-5675",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-7890",
-          "title": "SCP-7890",
-          "url": "https://scp-wiki.wikidot.com/scp-7890",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150464,13 +150296,6 @@
           "id": "scp-4444",
           "title": "SCP-4444",
           "url": "https://scp-wiki.wikidot.com/scp-4444",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8936",
-          "title": "SCP-8936",
-          "url": "https://scp-wiki.wikidot.com/scp-8936",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150503,13 +150328,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-5350",
-          "title": "SCP-5350",
-          "url": "https://scp-wiki.wikidot.com/scp-5350",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-8514",
           "title": "SCP-8514",
           "url": "https://scp-wiki.wikidot.com/scp-8514",
@@ -150517,23 +150335,205 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-4908",
-          "title": "SCP-4908",
-          "url": "https://scp-wiki.wikidot.com/scp-4908",
+          "id": "scp-6126",
+          "title": "SCP-6126",
+          "url": "https://scp-wiki.wikidot.com/scp-6126",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
         {
-          "id": "scp-6644",
-          "title": "SCP-6644",
-          "url": "https://scp-wiki.wikidot.com/scp-6644",
+          "id": "scp-8507",
+          "title": "SCP-8507",
+          "url": "https://scp-wiki.wikidot.com/scp-8507",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
         {
-          "id": "scp-633",
-          "title": "SCP-633",
-          "url": "https://scp-wiki.wikidot.com/scp-633",
+          "id": "scp-5082",
+          "title": "SCP-5082",
+          "url": "https://scp-wiki.wikidot.com/scp-5082",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5290",
+          "title": "SCP-5290",
+          "url": "https://scp-wiki.wikidot.com/scp-5290",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-7293",
+          "title": "SCP-7293",
+          "url": "https://scp-wiki.wikidot.com/scp-7293",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-2600",
+          "title": "SCP-2600",
+          "url": "https://scp-wiki.wikidot.com/scp-2600",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9704",
+          "title": "SCP-9704",
+          "url": "https://scp-wiki.wikidot.com/scp-9704",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-2472",
+          "title": "SCP-2472",
+          "url": "https://scp-wiki.wikidot.com/scp-2472",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-8944",
+          "title": "SCP-8944",
+          "url": "https://scp-wiki.wikidot.com/scp-8944",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6660",
+          "title": "SCP-6660",
+          "url": "https://scp-wiki.wikidot.com/scp-6660",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6795",
+          "title": "SCP-6795",
+          "url": "https://scp-wiki.wikidot.com/scp-6795",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-3742",
+          "title": "SCP-3742",
+          "url": "https://scp-wiki.wikidot.com/scp-3742",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-2147",
+          "title": "SCP-2147",
+          "url": "https://scp-wiki.wikidot.com/scp-2147",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-3935",
+          "title": "SCP-3935",
+          "url": "https://scp-wiki.wikidot.com/scp-3935",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4665",
+          "title": "SCP-4665",
+          "url": "https://scp-wiki.wikidot.com/scp-4665",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "twistedgears-kaktus-proposal",
+          "title": "TwistedGears-Kaktus Proposal",
+          "url": "https://scp-wiki.wikidot.com/twistedgears-kaktus-proposal",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-3231",
+          "title": "SCP-3231",
+          "url": "https://scp-wiki.wikidot.com/scp-3231",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4566",
+          "title": "SCP-4566",
+          "url": "https://scp-wiki.wikidot.com/scp-4566",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4871",
+          "title": "SCP-4871",
+          "url": "https://scp-wiki.wikidot.com/scp-4871",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-7993",
+          "title": "SCP-7993",
+          "url": "https://scp-wiki.wikidot.com/scp-7993",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4985",
+          "title": "SCP-4985",
+          "url": "https://scp-wiki.wikidot.com/scp-4985",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5141",
+          "title": "SCP-5141",
+          "url": "https://scp-wiki.wikidot.com/scp-5141",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9643",
+          "title": "SCP-9643",
+          "url": "https://scp-wiki.wikidot.com/scp-9643",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5982",
+          "title": "SCP-5982",
+          "url": "https://scp-wiki.wikidot.com/scp-5982",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5050",
+          "title": "SCP-5050",
+          "url": "https://scp-wiki.wikidot.com/scp-5050",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6310",
+          "title": "SCP-6310",
+          "url": "https://scp-wiki.wikidot.com/scp-6310",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9966",
+          "title": "SCP-9966",
+          "url": "https://scp-wiki.wikidot.com/scp-9966",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-1949-ex",
+          "title": "SCP-1949-EX",
+          "url": "https://scp-wiki.wikidot.com/scp-1949-ex",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-7061",
+          "title": "SCP-7061",
+          "url": "https://scp-wiki.wikidot.com/scp-7061",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         }
