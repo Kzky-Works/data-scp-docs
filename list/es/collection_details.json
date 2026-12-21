@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1797672739,
-  "generatedAt": "2026-12-19T09:32:19Z",
-  "chunkRevision": "sha256-7a769d67cbdb7ac8cae614ebb9aa66a75fb8d773dae45e50190544367102eda8",
+  "listVersion": 1797851072,
+  "generatedAt": "2026-12-21T11:04:32Z",
+  "chunkRevision": "sha256-a8b953e378e190c6bdee7d17b5015543d71e7aa11ac75bb432fea0567d7ba4b2",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-es",
         "path": "DataPipeline/list/es/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1794840973,
-        "generatedAt": "2026-11-16T14:56:13Z",
-        "contentHash": "sha256-f5c65dd72ea1fa3ea52b7d77828380d30497856427722581564c23eaaff8d9b1"
+        "listVersion": 1797850831,
+        "generatedAt": "2026-12-21T11:00:31Z",
+        "contentHash": "sha256-e81369dd1d40fdb17f0d654e0c390b29c9e9a0478b6ea718382e96393f21ce92"
       },
       {
         "kind": "manifest_collection_works",
@@ -51927,511 +51927,6 @@
       ]
     },
     {
-      "id": "scp-es:collection:series:scp-anthology-hub",
-      "branchID": "scp-es",
-      "kind": "series",
-      "hubID": "scp-anthology-hub",
-      "title": "Hub de SCP Antología",
-      "sourceListURL": "https://lafundacionscp.wikidot.com/scp-anthology-hub",
-      "officialHubURL": "https://lafundacionscp.wikidot.com/scp-anthology-hub",
-      "hubPresentation": "standard",
-      "canonicalTag": "scp-anthology-hub",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "scp-anthology-hub",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-es",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "es_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "lafundacionscp.wikidot.com"
-        ],
-        "structureHash": "sha256-b1156345dce7b4ec9b68610a7d080a3ab9d55c26c165fa03a7441a065e3942f7"
-      },
-      "primaryArticles": [
-        {
-          "id": "scp-7027",
-          "title": "A de Aniquilación",
-          "url": "https://lafundacionscp.wikidot.com/scp-7027",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 8,
-          "desc": "El Sitio de Contención Provisional-95 ha sido construido cerca del punto de origen (terrestre) de SCP-7027. Debido al relativo aislamiento del Sitio-95 y a la naturaleza pasiva de GDI-0184/SCP-7027-1, se requiere una seguridad mínima. A partir de 2021, está pr…"
-        },
-        {
-          "id": "scp-7034",
-          "title": "Æ de Æreo",
-          "url": "https://lafundacionscp.wikidot.com/scp-7034",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 11,
-          "desc": "La vía de salida que se supone da acceso a SCP-7034 se ha prohibido temporalmente al público para la evaluación de la Fundación. Se está a la espera de que se descubra una entrada concluyente a SCP-7034, o la ausencia de ella. La Fundación está llevando a cabo…"
-        },
-        {
-          "id": "scp-7091",
-          "title": "B de Blood-Borne (Transmitido por la Sangre)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7091",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 2,
-          "desc": "La exploración de SCP-7091 está prohibida tras la conclusión de la Misión Prometeo debido a la naturaleza impredecible de SCP-7091-1. Aunque se han modificado las precauciones estándar para sustancias anómalas peligrosas para la seguridad de los empleados de l…"
-        },
-        {
-          "id": "scp-7113",
-          "title": "C de Cerradores",
-          "url": "https://lafundacionscp.wikidot.com/scp-7113",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "Consulte con el Subdirector Regional de Adquisición de Bienes Inmuebles para obtener más detalles."
-        },
-        {
-          "id": "scp-7160",
-          "title": "D de Dermatología",
-          "url": "https://lafundacionscp.wikidot.com/scp-7160",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "SCP-7160 ha sido, según todas las métricas disponibles, eliminado. Los registros que contengan pruebas de la anomalía, incluyendo, entre otros, cartas de contratación, formularios fiscales archivados e identificaciones emitidas por el gobierno, deben ser elimi…"
-        },
-        {
-          "id": "scp-7179",
-          "title": "E de Eternidad",
-          "url": "https://lafundacionscp.wikidot.com/scp-7179",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 16,
-          "desc": "Como no se puede acceder a SCP-7179 ni presenciarlo a través de medios no anómalos, la contención no es necesaria."
-        },
-        {
-          "id": "scp-7219",
-          "title": "F de Fisión",
-          "url": "https://lafundacionscp.wikidot.com/scp-7219",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "Todas las violaciones del perímetro deben ser investigadas inmediatamente. Los perpetradores deben ser detenidos e interrogados para determinar si están afectados por SCP-7219. Los individuos que se encuentren bajo la influencia de la anomalía deben ser confin…"
-        },
-        {
-          "id": "scp-7303",
-          "title": "H de Health (Salud)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7303",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 9,
-          "desc": "Las instancias de SCP-7303 son monitoreadas por programas espías de la Fundación instalados en las redes de los sistemas y proveedores de atención médica, y por equipos de vigilancia encubiertos situados dentro de hospitales, consultorios médicos y otras insta…"
-        },
-        {
-          "id": "scp-7340",
-          "title": "I de Incisión",
-          "url": "https://lafundacionscp.wikidot.com/scp-7340",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 6,
-          "desc": "El uso de SCP-7340 está estrictamente regulado por el jefe de investigación. Sólo puede emplearse bajo las siguientes condiciones: La vida de un paciente está en riesgo por una emergencia médica. La cirugía es el único tratamiento viable. Dicha cirugía tiene m…"
-        },
-        {
-          "id": "scp-7396",
-          "title": "J de Jetsam (Echazón)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7396",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 2,
-          "desc": "SCP-7396 representa actualmente un riesgo significativo para los protocolos del velo, aunque se están tomando medidas para limitar esta influencia, entre las que se incluyen: Restricciones a las tecnologías de visión remota en el espacio profundo Sustitución d…"
-        },
-        {
-          "id": "scp-7450",
-          "title": "L de Lamentaciones",
-          "url": "https://lafundacionscp.wikidot.com/scp-7450",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "SCP-7450 no está contenido. La Fundación SCP, en su iteración actual, ya no posee los recursos ni el personal necesarios para contener a SCP-7450. Es poco probable que organizaciones externas de clasificación y contención paranatural, si es que aún existen, se…"
-        },
-        {
-          "id": "scp-7470",
-          "title": "M de Moonlight (Luz de Luna)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7470",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "La búsqueda de Daniel Collins y otras personas desaparecidas relacionadas con SCP-7470 está en curso y se considera de máxima prioridad. La Universidad de Le Blanc y sus alrededores permanecerán vigilados en todo momento. Se aplicará el protocolo estándar de d…"
-        },
-        {
-          "id": "scp-7533",
-          "title": "N de Neón",
-          "url": "https://lafundacionscp.wikidot.com/scp-7533",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "Debido a la naturaleza de SCP-7533, la contención es improbable. Los miembros del Destacamento Móvil Ifalos-Ro (\"Pesca Mortal\") deben rastrear a SCP-7533 en todo momento, actualizando al personal de investigación sobre el paradero y el comportamiento de la ano…"
-        },
-        {
-          "id": "scp-7559",
-          "title": "O de Órganos",
-          "url": "https://lafundacionscp.wikidot.com/scp-7559",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "Hasta que SCP-7559 sea lo suficientemente entendido, la directiva prioritaria es la identificación y el aislamiento de casos mediante el uso de endoscopia en los huéspedes de SCP-7559 actualmente contenidos. Los huéspedes de SCP-7559 serán alojados en Celdas d…"
-        },
-        {
-          "id": "scp-7660",
-          "title": "Q de Questions (Preguntas)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7660",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 1,
-          "desc": "No se debe mirar a través de la mirilla de SCP-7660. Su celda de contención puede ser visitada de forma aperiódica por personas con los ojos vendados que vistan un abrigo largo de estilo militar europeo de color marrón claro. Los guardias de servicio deben ins…"
-        },
-        {
-          "id": "scp-7725",
-          "title": "S de Santo",
-          "url": "https://lafundacionscp.wikidot.com/scp-7725",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "SCP-7725-A ha sido adquirida por la Fundación. La estructura ha sido condenada y se ha construido una valla de 2 metros de altura para evitar que los civiles entren en el recinto. La valla deberá ser retirada cuando SCP-7725-C se manifieste y colocada de nuevo…"
-        },
-        {
-          "id": "scp-7759",
-          "title": "T de Transmisión",
-          "url": "https://lafundacionscp.wikidot.com/scp-7759",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "Aún no se han concretado; SCP-7759 representa una crisis de contención en curso. La información relativa al expediente de la anomalía estará restringida para autorización N-4 hasta nuevo aviso. El perfil de SCP-7759 está siendo desarrollado actualmente por la…"
-        },
-        {
-          "id": "scp-7795",
-          "title": "Ð de \"Ðirteen\" (Trece)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7795",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 6,
-          "desc": "Hasta que se demuestre un método eficaz para neutralizar a SCP-7795-A, SCP-7795 permanecerá bajo la custodia de la Fundación, a cargo de un cuidador asignado. Cada año, durante las 48 horas que transcurren entre el 23 y el 24 de octubre, el Destacamento Móvil…"
-        },
-        {
-          "id": "scp-7840",
-          "title": "U de Unstrung (Sin Cuerdas)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7840",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 1,
-          "desc": "SCP-7840 debe ser guardado en una cámara de contención humanoide en el Sitio-91. Cualquier interacción con la anomalía debe ser grabada. Las solicitudes hechas por la anomalía serán concedidas con la aprobación del Director del Sitio. Actualización 28/11/2019…"
-        },
-        {
-          "id": "scp-7841",
-          "title": "V de Violencia",
-          "url": "https://lafundacionscp.wikidot.com/scp-7841",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "SCP-7841-ZA debe ser almacenado en una celda de contención ubicada en el Sitio-29. Se utilizarán correas para evitar que SCP-7841-ZA escape o intente autoinfligirse heridas. Los guardias tienen prohibido herir o infligir dolor a SCP-7841-ZA a menos que así lo…"
-        },
-        {
-          "id": "scp-7898",
-          "title": "W de Walls (Paredes)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7898",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "Las 122 instancias existentes de SCP-7898 se encuentran actualmente en un hábitat atrio especializado en el Sitio-109. Las ventanas superiores del atrio de la contención de SCP-7898 deben estar descubiertas durante un mínimo de 5 horas al día, ajustadas en los…"
-        },
-        {
-          "id": "scp-7930",
-          "title": "X de XXX",
-          "url": "https://lafundacionscp.wikidot.com/scp-7930",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "En aras del presupuesto, SCP-7930 será adquirido por la fuerza y operada por la Fundación SCP. El personal de operaciones mantendrá en las instalaciones una base de datos de todas las películas para adultos conocidas, que se actualizará diariamente; en caso de…"
-        },
-        {
-          "id": "scp-7931",
-          "title": "X de Xenotransplante",
-          "url": "https://lafundacionscp.wikidot.com/scp-7931",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "El procedimiento \"Anterrak\" ha sido prohibido tras varios incidentes, por orden directa del Comité de Ética, alegando preocupaciones morales extremas y escasas posibilidades de éxito. Cualquier intento futuro de llevar a cabo el experimento será motivo de medi…"
-        },
-        {
-          "id": "scp-7932",
-          "title": "X de Xenobiótico",
-          "url": "https://lafundacionscp.wikidot.com/scp-7932",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "Los agentes que trabajen en el sector sanitario y los que estén específicamente integrados en la Asociación de Profesionales de la Óptica deben vigilar los casos no registrados de SCP-7932 y documentarlos adecuadamente. Los Operativos de Requisición de Entidad…"
-        },
-        {
-          "id": "scp-7933",
-          "title": "X de Xing (Cruzando)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7933",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "Tras alcanzarse el umbral de contaminantes el 29/01/2025, SCP-7933 ya no es contenible. Actualmente se cree que el Evento de Singularidad Artística de clase-ØK resultante logrará la asimilación a nivel planetario el 23/12/2030. Así que todos se dirigieron haci…"
-        },
-        {
-          "id": "scp-7972",
-          "title": "Y de Youth (Juventud)",
-          "url": "https://lafundacionscp.wikidot.com/scp-7972",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 2,
-          "desc": "SCP-7972 ha sido trasladado entero desde su ubicación original en █████████████, Florida, al Depósito de Grandes Objetos Alfa-187 del Sitio-17. Se han instalado detectores de movimiento en cada habitación de SCP-7972. No se espera su activación autónoma. Las s…"
-        },
-        {
-          "id": "scp-7980",
-          "title": "Z de Zigurat",
-          "url": "https://lafundacionscp.wikidot.com/scp-7980",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "SCP-7980 debe ser contenido in situ, debido tanto a las dimensiones físicas como a los posibles efectos de la deconstrucción y reconstrucción necesarias para el transporte. Se mantendrá una observación continua de las secciones interiores en todo momento. Las…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "ANTOLOGÍA es un evento de 31 días en el que cada día de octubre un SCP de terror es publicado, cada uno por un autor diferente. Todos los SCP están relacionados con el tema \"ABC de la Muerte\" - el reto era que cada autor escribiera un SCP basado en una palabra que comenzara con su letra asignada. No hay ninguna interconexión o línea argumental aquí — aparte de la disposición, las historias divergen de cualquier manera, o se extienden a través de cualquier tema o canon.",
-      "articleSections": [
-        {
-          "id": "01-que-es-antologia",
-          "title": "¿Qué es ANTOLOGÍA?",
-          "articleIDs": [
-            "scp-7027"
-          ]
-        },
-        {
-          "id": "02-profesor-nagarjuna",
-          "title": "Profesor Nagarjuna",
-          "articleIDs": [
-            "scp-7034"
-          ]
-        },
-        {
-          "id": "03-profesor-miller",
-          "title": "Profesor Miller",
-          "articleIDs": [
-            "scp-7091"
-          ]
-        },
-        {
-          "id": "04-profesor-de-micologia",
-          "title": "Profesor de Micología",
-          "articleIDs": [
-            "scp-7113"
-          ]
-        },
-        {
-          "id": "05-profesor-warren",
-          "title": "Profesor Warren",
-          "articleIDs": [
-            "scp-7160"
-          ]
-        },
-        {
-          "id": "06-los-profesores-spierig",
-          "title": "Los Profesores Spierig",
-          "articleIDs": [
-            "scp-7179"
-          ]
-        },
-        {
-          "id": "07-profesor-kruskal",
-          "title": "Profesor Kruskal",
-          "articleIDs": [
-            "scp-7219"
-          ]
-        },
-        {
-          "id": "08-profesor-carpenter",
-          "title": "Profesor Carpenter",
-          "articleIDs": [
-            "scp-7303"
-          ]
-        },
-        {
-          "id": "09-profesor-botswain",
-          "title": "Profesor Botswain",
-          "articleIDs": [
-            "scp-7340"
-          ]
-        },
-        {
-          "id": "10-profesor-morton",
-          "title": "Profesor Morton",
-          "articleIDs": [
-            "scp-7396"
-          ]
-        },
-        {
-          "id": "11-profesor-anaximandro",
-          "title": "Profesor Anaximandro",
-          "articleIDs": [
-            "scp-7450"
-          ]
-        },
-        {
-          "id": "12-el-profesor-jerusalen",
-          "title": "El Profesor Jerusalén",
-          "articleIDs": [
-            "scp-7470"
-          ]
-        },
-        {
-          "id": "13-profesor-de-selenologia",
-          "title": "Profesor de Selenología",
-          "articleIDs": [
-            "scp-7533"
-          ]
-        },
-        {
-          "id": "14-profesora-de-cromatica",
-          "title": "Profesora de Cromática",
-          "articleIDs": [
-            "scp-7559"
-          ]
-        },
-        {
-          "id": "15-profesora-de-pasion-perfectamente-protegida",
-          "title": "Profesora de Pasión Perfectamente Protegida",
-          "articleIDs": [
-            "scp-7660"
-          ]
-        },
-        {
-          "id": "16-profesor-cronenberg",
-          "title": "Profesor Cronenberg",
-          "articleIDs": [
-            "scp-7725"
-          ]
-        },
-        {
-          "id": "17-profesor-apestoso",
-          "title": "Profesor Apestoso",
-          "articleIDs": [
-            "scp-7759"
-          ]
-        },
-        {
-          "id": "18-profesor-drake",
-          "title": "Profesor Drake",
-          "articleIDs": [
-            "scp-7795"
-          ]
-        },
-        {
-          "id": "19-profesor-lazaro",
-          "title": "Profesor Lázaro",
-          "articleIDs": [
-            "scp-7840"
-          ]
-        },
-        {
-          "id": "20-profesor-geppetto",
-          "title": "Profesor Geppetto",
-          "articleIDs": [
-            "scp-7841"
-          ]
-        },
-        {
-          "id": "21-profesor-de-antiguedad",
-          "title": "Profesor de Antigüedad",
-          "articleIDs": [
-            "scp-7898"
-          ]
-        },
-        {
-          "id": "22-la-multitud-de-profesores",
-          "title": "La Multitud de Profesores",
-          "articleIDs": [
-            "scp-7930",
-            "scp-7931",
-            "scp-7932",
-            "scp-7933",
-            "scp-7972"
-          ]
-        },
-        {
-          "id": "23-profesor-aster",
-          "title": "Profesor Aster",
-          "articleIDs": [
-            "scp-7980"
-          ]
-        }
-      ]
-    },
-    {
       "id": "scp-es:collection:series:wilson-s-wildlife-solutions-hub",
       "branchID": "scp-es",
       "kind": "series",
@@ -85093,6 +84588,511 @@
             "time-travel-ch1",
             "time-travel-ch2",
             "time-travel-ch3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scp-es:collection:series:scp-anthology-hub",
+      "branchID": "scp-es",
+      "kind": "series",
+      "hubID": "scp-anthology-hub",
+      "title": "Hub de SCP Antología",
+      "sourceListURL": "https://lafundacionscp.wikidot.com/scp-anthology-hub",
+      "officialHubURL": "https://lafundacionscp.wikidot.com/scp-anthology-hub",
+      "hubPresentation": "standard",
+      "canonicalTag": "scp-anthology-hub",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "scp-anthology-hub",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-es",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "es_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "lafundacionscp.wikidot.com"
+        ],
+        "structureHash": "sha256-b1156345dce7b4ec9b68610a7d080a3ab9d55c26c165fa03a7441a065e3942f7"
+      },
+      "primaryArticles": [
+        {
+          "id": "scp-7027",
+          "title": "A de Aniquilación",
+          "url": "https://lafundacionscp.wikidot.com/scp-7027",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 8,
+          "desc": "El Sitio de Contención Provisional-95 ha sido construido cerca del punto de origen (terrestre) de SCP-7027. Debido al relativo aislamiento del Sitio-95 y a la naturaleza pasiva de GDI-0184/SCP-7027-1, se requiere una seguridad mínima. A partir de 2021, está pr…"
+        },
+        {
+          "id": "scp-7034",
+          "title": "Æ de Æreo",
+          "url": "https://lafundacionscp.wikidot.com/scp-7034",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 11,
+          "desc": "La vía de salida que se supone da acceso a SCP-7034 se ha prohibido temporalmente al público para la evaluación de la Fundación. Se está a la espera de que se descubra una entrada concluyente a SCP-7034, o la ausencia de ella. La Fundación está llevando a cabo…"
+        },
+        {
+          "id": "scp-7091",
+          "title": "B de Blood-Borne (Transmitido por la Sangre)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7091",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 2,
+          "desc": "La exploración de SCP-7091 está prohibida tras la conclusión de la Misión Prometeo debido a la naturaleza impredecible de SCP-7091-1. Aunque se han modificado las precauciones estándar para sustancias anómalas peligrosas para la seguridad de los empleados de l…"
+        },
+        {
+          "id": "scp-7113",
+          "title": "C de Cerradores",
+          "url": "https://lafundacionscp.wikidot.com/scp-7113",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "Consulte con el Subdirector Regional de Adquisición de Bienes Inmuebles para obtener más detalles."
+        },
+        {
+          "id": "scp-7160",
+          "title": "D de Dermatología",
+          "url": "https://lafundacionscp.wikidot.com/scp-7160",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "SCP-7160 ha sido, según todas las métricas disponibles, eliminado. Los registros que contengan pruebas de la anomalía, incluyendo, entre otros, cartas de contratación, formularios fiscales archivados e identificaciones emitidas por el gobierno, deben ser elimi…"
+        },
+        {
+          "id": "scp-7179",
+          "title": "E de Eternidad",
+          "url": "https://lafundacionscp.wikidot.com/scp-7179",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 16,
+          "desc": "Como no se puede acceder a SCP-7179 ni presenciarlo a través de medios no anómalos, la contención no es necesaria."
+        },
+        {
+          "id": "scp-7219",
+          "title": "F de Fisión",
+          "url": "https://lafundacionscp.wikidot.com/scp-7219",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "Todas las violaciones del perímetro deben ser investigadas inmediatamente. Los perpetradores deben ser detenidos e interrogados para determinar si están afectados por SCP-7219. Los individuos que se encuentren bajo la influencia de la anomalía deben ser confin…"
+        },
+        {
+          "id": "scp-7303",
+          "title": "H de Health (Salud)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7303",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 9,
+          "desc": "Las instancias de SCP-7303 son monitoreadas por programas espías de la Fundación instalados en las redes de los sistemas y proveedores de atención médica, y por equipos de vigilancia encubiertos situados dentro de hospitales, consultorios médicos y otras insta…"
+        },
+        {
+          "id": "scp-7340",
+          "title": "I de Incisión",
+          "url": "https://lafundacionscp.wikidot.com/scp-7340",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 6,
+          "desc": "El uso de SCP-7340 está estrictamente regulado por el jefe de investigación. Sólo puede emplearse bajo las siguientes condiciones: La vida de un paciente está en riesgo por una emergencia médica. La cirugía es el único tratamiento viable. Dicha cirugía tiene m…"
+        },
+        {
+          "id": "scp-7396",
+          "title": "J de Jetsam (Echazón)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7396",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 2,
+          "desc": "SCP-7396 representa actualmente un riesgo significativo para los protocolos del velo, aunque se están tomando medidas para limitar esta influencia, entre las que se incluyen: Restricciones a las tecnologías de visión remota en el espacio profundo Sustitución d…"
+        },
+        {
+          "id": "scp-7450",
+          "title": "L de Lamentaciones",
+          "url": "https://lafundacionscp.wikidot.com/scp-7450",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "SCP-7450 no está contenido. La Fundación SCP, en su iteración actual, ya no posee los recursos ni el personal necesarios para contener a SCP-7450. Es poco probable que organizaciones externas de clasificación y contención paranatural, si es que aún existen, se…"
+        },
+        {
+          "id": "scp-7470",
+          "title": "M de Moonlight (Luz de Luna)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7470",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "La búsqueda de Daniel Collins y otras personas desaparecidas relacionadas con SCP-7470 está en curso y se considera de máxima prioridad. La Universidad de Le Blanc y sus alrededores permanecerán vigilados en todo momento. Se aplicará el protocolo estándar de d…"
+        },
+        {
+          "id": "scp-7533",
+          "title": "N de Neón",
+          "url": "https://lafundacionscp.wikidot.com/scp-7533",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "Debido a la naturaleza de SCP-7533, la contención es improbable. Los miembros del Destacamento Móvil Ifalos-Ro (\"Pesca Mortal\") deben rastrear a SCP-7533 en todo momento, actualizando al personal de investigación sobre el paradero y el comportamiento de la ano…"
+        },
+        {
+          "id": "scp-7559",
+          "title": "O de Órganos",
+          "url": "https://lafundacionscp.wikidot.com/scp-7559",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "Hasta que SCP-7559 sea lo suficientemente entendido, la directiva prioritaria es la identificación y el aislamiento de casos mediante el uso de endoscopia en los huéspedes de SCP-7559 actualmente contenidos. Los huéspedes de SCP-7559 serán alojados en Celdas d…"
+        },
+        {
+          "id": "scp-7660",
+          "title": "Q de Questions (Preguntas)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7660",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 1,
+          "desc": "No se debe mirar a través de la mirilla de SCP-7660. Su celda de contención puede ser visitada de forma aperiódica por personas con los ojos vendados que vistan un abrigo largo de estilo militar europeo de color marrón claro. Los guardias de servicio deben ins…"
+        },
+        {
+          "id": "scp-7725",
+          "title": "S de Santo",
+          "url": "https://lafundacionscp.wikidot.com/scp-7725",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "SCP-7725-A ha sido adquirida por la Fundación. La estructura ha sido condenada y se ha construido una valla de 2 metros de altura para evitar que los civiles entren en el recinto. La valla deberá ser retirada cuando SCP-7725-C se manifieste y colocada de nuevo…"
+        },
+        {
+          "id": "scp-7759",
+          "title": "T de Transmisión",
+          "url": "https://lafundacionscp.wikidot.com/scp-7759",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "Aún no se han concretado; SCP-7759 representa una crisis de contención en curso. La información relativa al expediente de la anomalía estará restringida para autorización N-4 hasta nuevo aviso. El perfil de SCP-7759 está siendo desarrollado actualmente por la…"
+        },
+        {
+          "id": "scp-7795",
+          "title": "Ð de \"Ðirteen\" (Trece)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7795",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 6,
+          "desc": "Hasta que se demuestre un método eficaz para neutralizar a SCP-7795-A, SCP-7795 permanecerá bajo la custodia de la Fundación, a cargo de un cuidador asignado. Cada año, durante las 48 horas que transcurren entre el 23 y el 24 de octubre, el Destacamento Móvil…"
+        },
+        {
+          "id": "scp-7840",
+          "title": "U de Unstrung (Sin Cuerdas)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7840",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 1,
+          "desc": "SCP-7840 debe ser guardado en una cámara de contención humanoide en el Sitio-91. Cualquier interacción con la anomalía debe ser grabada. Las solicitudes hechas por la anomalía serán concedidas con la aprobación del Director del Sitio. Actualización 28/11/2019…"
+        },
+        {
+          "id": "scp-7841",
+          "title": "V de Violencia",
+          "url": "https://lafundacionscp.wikidot.com/scp-7841",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "SCP-7841-ZA debe ser almacenado en una celda de contención ubicada en el Sitio-29. Se utilizarán correas para evitar que SCP-7841-ZA escape o intente autoinfligirse heridas. Los guardias tienen prohibido herir o infligir dolor a SCP-7841-ZA a menos que así lo…"
+        },
+        {
+          "id": "scp-7898",
+          "title": "W de Walls (Paredes)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7898",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "Las 122 instancias existentes de SCP-7898 se encuentran actualmente en un hábitat atrio especializado en el Sitio-109. Las ventanas superiores del atrio de la contención de SCP-7898 deben estar descubiertas durante un mínimo de 5 horas al día, ajustadas en los…"
+        },
+        {
+          "id": "scp-7930",
+          "title": "X de XXX",
+          "url": "https://lafundacionscp.wikidot.com/scp-7930",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "En aras del presupuesto, SCP-7930 será adquirido por la fuerza y operada por la Fundación SCP. El personal de operaciones mantendrá en las instalaciones una base de datos de todas las películas para adultos conocidas, que se actualizará diariamente; en caso de…"
+        },
+        {
+          "id": "scp-7931",
+          "title": "X de Xenotransplante",
+          "url": "https://lafundacionscp.wikidot.com/scp-7931",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "El procedimiento \"Anterrak\" ha sido prohibido tras varios incidentes, por orden directa del Comité de Ética, alegando preocupaciones morales extremas y escasas posibilidades de éxito. Cualquier intento futuro de llevar a cabo el experimento será motivo de medi…"
+        },
+        {
+          "id": "scp-7932",
+          "title": "X de Xenobiótico",
+          "url": "https://lafundacionscp.wikidot.com/scp-7932",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "Los agentes que trabajen en el sector sanitario y los que estén específicamente integrados en la Asociación de Profesionales de la Óptica deben vigilar los casos no registrados de SCP-7932 y documentarlos adecuadamente. Los Operativos de Requisición de Entidad…"
+        },
+        {
+          "id": "scp-7933",
+          "title": "X de Xing (Cruzando)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7933",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "Tras alcanzarse el umbral de contaminantes el 29/01/2025, SCP-7933 ya no es contenible. Actualmente se cree que el Evento de Singularidad Artística de clase-ØK resultante logrará la asimilación a nivel planetario el 23/12/2030. Así que todos se dirigieron haci…"
+        },
+        {
+          "id": "scp-7972",
+          "title": "Y de Youth (Juventud)",
+          "url": "https://lafundacionscp.wikidot.com/scp-7972",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 2,
+          "desc": "SCP-7972 ha sido trasladado entero desde su ubicación original en █████████████, Florida, al Depósito de Grandes Objetos Alfa-187 del Sitio-17. Se han instalado detectores de movimiento en cada habitación de SCP-7972. No se espera su activación autónoma. Las s…"
+        },
+        {
+          "id": "scp-7980",
+          "title": "Z de Zigurat",
+          "url": "https://lafundacionscp.wikidot.com/scp-7980",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "SCP-7980 debe ser contenido in situ, debido tanto a las dimensiones físicas como a los posibles efectos de la deconstrucción y reconstrucción necesarias para el transporte. Se mantendrá una observación continua de las secciones interiores en todo momento. Las…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "ANTOLOGÍA es un evento de 31 días en el que cada día de octubre un SCP de terror es publicado, cada uno por un autor diferente. Todos los SCP están relacionados con el tema \"ABC de la Muerte\" - el reto era que cada autor escribiera un SCP basado en una palabra que comenzara con su letra asignada. No hay ninguna interconexión o línea argumental aquí — aparte de la disposición, las historias divergen de cualquier manera, o se extienden a través de cualquier tema o canon.",
+      "articleSections": [
+        {
+          "id": "01-que-es-antologia",
+          "title": "¿Qué es ANTOLOGÍA?",
+          "articleIDs": [
+            "scp-7027"
+          ]
+        },
+        {
+          "id": "02-profesor-nagarjuna",
+          "title": "Profesor Nagarjuna",
+          "articleIDs": [
+            "scp-7034"
+          ]
+        },
+        {
+          "id": "03-profesor-miller",
+          "title": "Profesor Miller",
+          "articleIDs": [
+            "scp-7091"
+          ]
+        },
+        {
+          "id": "04-profesor-de-micologia",
+          "title": "Profesor de Micología",
+          "articleIDs": [
+            "scp-7113"
+          ]
+        },
+        {
+          "id": "05-profesor-warren",
+          "title": "Profesor Warren",
+          "articleIDs": [
+            "scp-7160"
+          ]
+        },
+        {
+          "id": "06-los-profesores-spierig",
+          "title": "Los Profesores Spierig",
+          "articleIDs": [
+            "scp-7179"
+          ]
+        },
+        {
+          "id": "07-profesor-kruskal",
+          "title": "Profesor Kruskal",
+          "articleIDs": [
+            "scp-7219"
+          ]
+        },
+        {
+          "id": "08-profesor-carpenter",
+          "title": "Profesor Carpenter",
+          "articleIDs": [
+            "scp-7303"
+          ]
+        },
+        {
+          "id": "09-profesor-botswain",
+          "title": "Profesor Botswain",
+          "articleIDs": [
+            "scp-7340"
+          ]
+        },
+        {
+          "id": "10-profesor-morton",
+          "title": "Profesor Morton",
+          "articleIDs": [
+            "scp-7396"
+          ]
+        },
+        {
+          "id": "11-profesor-anaximandro",
+          "title": "Profesor Anaximandro",
+          "articleIDs": [
+            "scp-7450"
+          ]
+        },
+        {
+          "id": "12-el-profesor-jerusalen",
+          "title": "El Profesor Jerusalén",
+          "articleIDs": [
+            "scp-7470"
+          ]
+        },
+        {
+          "id": "13-profesor-de-selenologia",
+          "title": "Profesor de Selenología",
+          "articleIDs": [
+            "scp-7533"
+          ]
+        },
+        {
+          "id": "14-profesora-de-cromatica",
+          "title": "Profesora de Cromática",
+          "articleIDs": [
+            "scp-7559"
+          ]
+        },
+        {
+          "id": "15-profesora-de-pasion-perfectamente-protegida",
+          "title": "Profesora de Pasión Perfectamente Protegida",
+          "articleIDs": [
+            "scp-7660"
+          ]
+        },
+        {
+          "id": "16-profesor-cronenberg",
+          "title": "Profesor Cronenberg",
+          "articleIDs": [
+            "scp-7725"
+          ]
+        },
+        {
+          "id": "17-profesor-apestoso",
+          "title": "Profesor Apestoso",
+          "articleIDs": [
+            "scp-7759"
+          ]
+        },
+        {
+          "id": "18-profesor-drake",
+          "title": "Profesor Drake",
+          "articleIDs": [
+            "scp-7795"
+          ]
+        },
+        {
+          "id": "19-profesor-lazaro",
+          "title": "Profesor Lázaro",
+          "articleIDs": [
+            "scp-7840"
+          ]
+        },
+        {
+          "id": "20-profesor-geppetto",
+          "title": "Profesor Geppetto",
+          "articleIDs": [
+            "scp-7841"
+          ]
+        },
+        {
+          "id": "21-profesor-de-antiguedad",
+          "title": "Profesor de Antigüedad",
+          "articleIDs": [
+            "scp-7898"
+          ]
+        },
+        {
+          "id": "22-la-multitud-de-profesores",
+          "title": "La Multitud de Profesores",
+          "articleIDs": [
+            "scp-7930",
+            "scp-7931",
+            "scp-7932",
+            "scp-7933",
+            "scp-7972"
+          ]
+        },
+        {
+          "id": "23-profesor-aster",
+          "title": "Profesor Aster",
+          "articleIDs": [
+            "scp-7980"
           ]
         }
       ]
