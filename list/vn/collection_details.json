@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1797848345,
-  "generatedAt": "2026-12-21T10:19:05Z",
-  "chunkRevision": "sha256-a7924299752c8bbf8157e708a3a843100297136e6b7fea5267162b60989ae2b9",
+  "listVersion": 1797935965,
+  "generatedAt": "2026-12-22T10:39:25Z",
+  "chunkRevision": "sha256-12caac854552f91f3f9115caac7a7099cd36b8290b761141e79bd7ad2a5ee96f",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-vn",
         "path": "DataPipeline/list/vn/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1797848257,
-        "generatedAt": "2026-12-21T10:17:36Z",
-        "contentHash": "sha256-db17cfcbf95eca7de649f4f647109df55eac9ff12992961a25797fa5468d151c"
+        "listVersion": 1797935839,
+        "generatedAt": "2026-12-22T10:37:19Z",
+        "contentHash": "sha256-e81899936a1ba9d2046dc2d59227d6bc4d40b2795d0e128c5e38d4728962a7b7"
       },
       {
         "kind": "manifest_collection_works",
@@ -84,9 +84,9 @@
       "branchID": "scp-vn",
       "path": "DataPipeline/list/vn/vn_tag.json",
       "schemaVersion": 2,
-      "listVersion": 1796741190,
-      "generatedAt": "2026-12-08T14:46:30Z",
-      "contentHash": "sha256-d91505518db3381818e944309500e1b02782e92378e84eda9dfc38cdc6352510"
+      "listVersion": 1797935839,
+      "generatedAt": "2026-12-22T10:37:19Z",
+      "contentHash": "sha256-5a69baa13ecdd567f965f810c602c52642df70b3a7f366d840c0b584fdcbec94"
     },
     "deadURLSuppressions": {
       "path": "DataPipeline/collection_seeds/collection_dead_url_suppressions.json",
@@ -6644,6 +6644,262 @@
       ]
     },
     {
+      "id": "scp-vn:collection:series:scp-anthology-2026",
+      "branchID": "scp-vn",
+      "kind": "series",
+      "hubID": "scp-anthology-2026",
+      "title": "Tuyển Tập SCP 2026",
+      "sourceListURL": "https://scp-vn.wikidot.com/scp-anthology-2026",
+      "officialHubURL": "https://scp-vn.wikidot.com/scp-anthology-2026",
+      "hubPresentation": "standard",
+      "canonicalTag": "scp-anthology-2026",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "scp-anthology-2026",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-vn",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "vn_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-vn.wikidot.com"
+        ],
+        "structureHash": "sha256-bd9ca19222a4080fa53d941fa3ccd643f86ff79f801c310312cffef846c73299"
+      },
+      "primaryArticles": [
+        {
+          "id": "scp-9496",
+          "title": "Up Helly Aa: You Know You Want It",
+          "url": "https://scp-vn.wikidot.com/scp-9496",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "01 IAmTheOoga"
+        },
+        {
+          "id": "scp-1944-ex",
+          "title": "Lady Day: The Fallen Angels",
+          "url": "https://scp-vn.wikidot.com/scp-1944-ex",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "02 LightlessLantern"
+        },
+        {
+          "id": "scp-9631",
+          "title": "Sweetest Day: Falling in Love Again",
+          "url": "https://scp-vn.wikidot.com/scp-9631",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "03 Elenee FishTruck"
+        },
+        {
+          "id": "scp-9754",
+          "title": "Bonfire Night: We Burn for Good",
+          "url": "https://scp-vn.wikidot.com/scp-9754",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "04 Aldi_Shopper"
+        },
+        {
+          "id": "scp-l098",
+          "title": "Holi: Anemoia",
+          "url": "https://scp-vn.wikidot.com/scp-l098",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "05 Freila"
+        },
+        {
+          "id": "scp-9849",
+          "title": "Transgender Day of Visibility: Down With The King",
+          "url": "https://scp-vn.wikidot.com/scp-9849",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "06 badooga"
+        },
+        {
+          "id": "scp-9829",
+          "title": "Pi Day: Circle of Life",
+          "url": "https://scp-vn.wikidot.com/scp-9829",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "07 Cathy Autumn"
+        },
+        {
+          "id": "scp-l599",
+          "title": "White Day: Once It's Quiet",
+          "url": "https://scp-vn.wikidot.com/scp-l599",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "08 PlaguePJP"
+        },
+        {
+          "id": "scp-9589",
+          "title": "World Habitat Day: My Castle",
+          "url": "https://scp-vn.wikidot.com/scp-9589",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "09 BlazingPie"
+        },
+        {
+          "id": "scp-l267",
+          "title": "El Día de la Rebeldía Nacional: Con Todos Y Para El Bien De Todos",
+          "url": "https://scp-vn.wikidot.com/scp-l267",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "10 Uncle Nicolini"
+        },
+        {
+          "id": "scp-9479",
+          "title": "9/11 Remembrance Day: Save Your Complex",
+          "url": "https://scp-vn.wikidot.com/scp-9479",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "11 popsioak"
+        },
+        {
+          "id": "scp-9704",
+          "title": "Mardi Gras: The Lagniappe",
+          "url": "https://scp-vn.wikidot.com/scp-9704",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "12 frozenFoxB"
+        },
+        {
+          "id": "scp-9613",
+          "title": "Old Farmer's Day: The Children of the Corn",
+          "url": "https://scp-vn.wikidot.com/scp-9613",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "13 Doctor Cimmerian"
+        },
+        {
+          "id": "scp-l420",
+          "title": "Memorial Day: MEMORIAL",
+          "url": "https://scp-vn.wikidot.com/scp-l420",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "14 LordStonefish"
+        },
+        {
+          "id": "scp-l919",
+          "title": "Armistice Day: Death's Providence",
+          "url": "https://scp-vn.wikidot.com/scp-l919",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "15 KatyaStrangelove"
+        },
+        {
+          "id": "scp-9489",
+          "title": "Easter:",
+          "url": "https://scp-vn.wikidot.com/scp-9489",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "16 Calibold"
+        },
+        {
+          "id": "scp-l970",
+          "title": "Feast of Holy Innocents: Agony in the Garden",
+          "url": "https://scp-vn.wikidot.com/scp-l970",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "17 whenwerewe"
+        },
+        {
+          "id": "scp-l134",
+          "title": "Arbor Day: Dendroanthropology",
+          "url": "https://scp-vn.wikidot.com/scp-l134",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "18 Akumeoy"
+        },
+        {
+          "id": "scp-9675",
+          "title": "International Day of Human Spaceflight: Our Summit",
+          "url": "https://scp-vn.wikidot.com/scp-9675",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "desc": "19 zoempaws"
+        },
+        {
+          "id": "scp-l862",
+          "title": "Cinco de Mayo: Mente, Heart, Anima, Astre, Miqui",
+          "url": "https://scp-vn.wikidot.com/scp-l862",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "desc": "20 DigitalHaruspex"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "Từ thuở hồng hoang, ngay từ khoảnh khắc nhân loại bắt đầu tụ họp lại thành cộng đồng và xây dựng nên những mối gắn kết bền chặt, chúng ta đã cùng nhau kỷ niệm những thời khắc trọng đại trong đời mình. Những dịp mừng mùa màng bội thu, mừng sự sống và sự ra đi. Những ngày để dâng lễ lên các vị thần linh hay để tôn vinh quê hương — chúng ta đã tổ chức các lễ hội để ca ngợi cộng đồng và gia đình. Cứ thế, năm này qua năm khác, chúng ta vẫn tiếp tục kỷ niệm những dịp này cùng mọi ý nghĩa chúng mang theo, từ đó hình thành nên truyền thống kết nối các thế hệ cha ông ngày xưa cho đến thế hệ con cháu mai sau.",
+      "articleSections": [
+        {
+          "id": "01-articles",
+          "title": "Articles",
+          "articleIDs": [
+            "scp-9496",
+            "scp-1944-ex",
+            "scp-9631",
+            "scp-9754",
+            "scp-l098",
+            "scp-9849",
+            "scp-9829",
+            "scp-l599",
+            "scp-9589",
+            "scp-l267",
+            "scp-9479",
+            "scp-9704",
+            "scp-9613",
+            "scp-l420",
+            "scp-l919",
+            "scp-9489",
+            "scp-l970",
+            "scp-l134",
+            "scp-9675",
+            "scp-l862"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scp-vn:collection:series:those-who-lived-on-hub",
       "branchID": "scp-vn",
       "kind": "series",
@@ -10993,6 +11249,461 @@
       ]
     },
     {
+      "id": "scp-vn:collection:series:scp-anthology-2022",
+      "branchID": "scp-vn",
+      "kind": "series",
+      "hubID": "scp-anthology-2022",
+      "title": "Tuyển Tập SCP 2022",
+      "sourceListURL": "https://scp-vn.wikidot.com/scp-anthology-2022",
+      "officialHubURL": "https://scp-vn.wikidot.com/scp-anthology-2022",
+      "hubPresentation": "standard",
+      "canonicalTag": "scp-anthology-2022",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "scp-anthology-2022",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-vn",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "vn_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-vn.wikidot.com"
+        ],
+        "structureHash": "sha256-a48830ab8b7927f0bd9a36a4bcddfec51fb6941e35b6d778a5543c3524ce2b20"
+      },
+      "primaryArticles": [
+        {
+          "id": "scp-7034",
+          "title": "Æ tượng trưng cho Aerials (Màn Khói)",
+          "url": "https://scp-vn.wikidot.com/scp-7034",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 14,
+          "desc": "Tổ Chức đã niêm phong dốc ra được cho là dẫn vào SCP-7034 khỏi tầm mắt của công chúng. Các quy trình quản thúc khác sẽ được trì hoãn cho đến khi Tổ Chức xác định được cổng vào thật sự của SCP-7034 hoặc xác thực rằng không có cổng nào tồn tại. Tổ Chức đang tiếp…"
+        },
+        {
+          "id": "scp-7113",
+          "title": "C tượng trưng cho Closers",
+          "url": "https://scp-vn.wikidot.com/scp-7113",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "Liên hệ với Trợ Lý Giám Đốc Khu Vực của Văn Phòng Thu Hồi Bất Động Sản để biết thêm thông tin chi tiết."
+        },
+        {
+          "id": "scp-7160",
+          "title": "D tượng trưng cho \"Dermatology\" (Da Liễu Học)",
+          "url": "https://scp-vn.wikidot.com/scp-7160",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "Dựa trên mọi phương diện hiện có, SCP-7160 đã hoàn toàn bị vô hiệu hóa. Các hồ sơ lưu trữ bằng chứng về dị thể, bao gồm nhưng không giới hạn như: thư xác nhận việc làm, biểu mẫu thuế và giấy tờ định danh do Chính phủ cấp, phải được xóa bỏ khỏi mọi cơ sở dữ liệ…"
+        },
+        {
+          "id": "scp-7179",
+          "title": "E tượng trưng cho Eternity (Vĩnh Hằng)",
+          "url": "https://scp-vn.wikidot.com/scp-7179",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 21,
+          "desc": "Do SCP-7179 không thể được tiếp cận hoặc nhìn thấy bằng những phương thức thông thường, việc quản thúc là không cần thiết."
+        },
+        {
+          "id": "scp-7219",
+          "title": "F tượng trưng cho Fallout (Tàn Tro)",
+          "url": "https://scp-vn.wikidot.com/scp-7219",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 8,
+          "desc": "Mọi vi phạm trong khu vực cần được điều tra ngay lập tức. Những cá nhân vi phạm cần phải bị bắt giữ và thẩm vấn xem liệu họ có bị ảnh hưởng bởi SCP-7219 hay không. Những cá nhân bị ảnh hưởng sẽ được quản thúc trong cơ sở vật chất gần nhất thuộc Tổ Chức và chẩn…"
+        },
+        {
+          "id": "scp-7303",
+          "title": "H tượng trưng cho Health (Sức Khoẻ)",
+          "url": "https://scp-vn.wikidot.com/scp-7303",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 7,
+          "desc": "Những biến thể của SCP-7303 sẽ được Tổ Chức theo dõi thông qua phần mềm do thám được cài đặt vào các hệ thống và dịch vụ chăm sóc sức khoẻ trên toàn cầu, đồng thời bằng những thiết bị giám sát được đặt bí mật trong bệnh viện, văn phòng của bác sĩ, và những cơ…"
+        },
+        {
+          "id": "scp-7340",
+          "title": "I tượng trưng cho Incision (Cắt Mổ)",
+          "url": "https://scp-vn.wikidot.com/scp-7340",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 12,
+          "desc": "Việc sử dụng SCP-7340 chỉ có thể do trưởng nghiên cứu chỉ định. Dị thể chỉ có thể được triển khai dưới các điều kiện sau: Tính mạng của một bệnh nhân đang bị đe doạ bởi một tình trạng khẩn cấp về y tế. Phẫu thuật là biện pháp điều trị khả thi duy nhất. Cuộc ph…"
+        },
+        {
+          "id": "scp-7396",
+          "title": "J tượng trưng cho Jetsam (Hàng Trôi Dạt)",
+          "url": "https://scp-vn.wikidot.com/scp-7396",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 7,
+          "desc": "SCP-7396 hiện đang gây nguy hại tới Bức Màn, mặc cho một số quy trình đang được thực hiện để hạn chế ảnh hưởng của dị thể, bao gồm: Hạn chế về công nghệ quan sát từ xa trong vùng vũ trụ sâu Thay thế nhân sự tại các đài quan sát và học viện bằng đặc vụ Tổ Chức…"
+        },
+        {
+          "id": "scp-7450",
+          "title": "L tượng trưng cho Lamentations (Ai Ca)",
+          "url": "https://scp-vn.wikidot.com/scp-7450",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 21,
+          "desc": "SCP-7450 không thể được quản thúc. Tổ Chức SCP, trong tình trạng hiện tại, không sở hữu bất kỳ nguồn lực hay nhân sự cần thiết nào để quản thúc SCP-7450. Hiện không có bất kỳ tổ chức phân loại dị thường hoặc cơ quan quản thúc bên thứ ba nào, nếu còn tồn tại, c…"
+        },
+        {
+          "id": "scp-7470",
+          "title": "M tượng trưng cho Moonlight (Ánh Trăng)",
+          "url": "https://scp-vn.wikidot.com/scp-7470",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 8,
+          "desc": "Tiếp tục tìm kiếm Daniel Collins và những nạn nhân mất tích trong SCP-7470 được đặt lên ưu tiên hàng đầu. Theo dõi Đại học Le Blanc và khu vực xung quanh mọi lúc. Giao thức làm giả thông tin Tiêu chuẩn của Tổ Chức sẽ được áp dụng với các câu hỏi liên quan đến…"
+        },
+        {
+          "id": "scp-7533",
+          "title": "N tượng trưng cho Neon",
+          "url": "https://scp-vn.wikidot.com/scp-7533",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 9,
+          "desc": "Do đặc tính của SCP-7533, việc quản thúc hiện tại là bất khả thi. Thành viên của Đội Đặc nhiệm Cơ động Ifalos-Rho (“Cuộc Truy Bắt Chết Người”) cần theo dấu SCP-7533 mọi lúc, đồng thời cập nhật vị trí và hành vi của dị thể cho nghiên cứu viên. Cần giới hạn môi…"
+        },
+        {
+          "id": "scp-7559",
+          "title": "O tượng trưng cho Organs (Nội Tạng)",
+          "url": "https://scp-vn.wikidot.com/scp-7559",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 11,
+          "desc": "Cho tới khi SCP-7559 được hiểu rõ, quy trình hiện tại ưu tiên xác định và cách ly các trường hợp thông qua việc sử dụng nội soi trên các vật chủ hiện đang chứa SCP-7559. Các vật chủ phải được giam giữ trong Buồng Quản Thúc Dị Thể Dạng Người Tiêu Chuẩn tại Điểm…"
+        },
+        {
+          "id": "scp-7579",
+          "title": "Ø TƯỢNG TRƯNG CHO ØRKESLØS",
+          "url": "https://scp-vn.wikidot.com/scp-7579",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 11,
+          "desc": "SCP-079 cần được quản thúc trong một căn phòng khoá kép kết nối với khu vực quản thúc an ninh chung của Điểm-15, và cần được kết nối với . Ngắt kết nối nguồn điện của một dị thể điện tử được xem là một dạng vô hiệu hoá, và chỉ nên được áp dụng cho dạng dị thể…"
+        },
+        {
+          "id": "scp-7660",
+          "title": "Q tượng trưng cho Question (Những Câu Hỏi)",
+          "url": "https://scp-vn.wikidot.com/scp-7660",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 6,
+          "desc": "Không được nhìn vào bên trong buồng quản thúc của SCP-7660. Buồng quản thúc dị thể phải được những cá nhân đeo bịt mặt mà mặc đồng phục lính châu Âu màu nâu nhẹ thăm non không theo một chu kỳ thời gian nào. Ngoài ra, những cá nhân này cần phải được những bảo v…"
+        },
+        {
+          "id": "scp-7686",
+          "title": "R tượng trưng cho Reshape (Thay Hình Đổi Dạng)",
+          "url": "https://scp-vn.wikidot.com/scp-7686",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 13,
+          "desc": "Cần tiến hành thẩm vấn những thường dân sở hữu SCP-7686 để xác định nguồn gốc của dị thể. Sau khi thẩm vấn, cần cấp thuốc lú cho những cá nhân này và tiêu hủy mọi vật thể SCP-7686 theo chỉ dẫn của Giám đốc Điểm tại nơi phát hiện. Ở thời điểm soạn thảo tài liệu…"
+        },
+        {
+          "id": "scp-7725",
+          "title": "S tượng trưng cho Saintly (Thánh Thiện)",
+          "url": "https://scp-vn.wikidot.com/scp-7725",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 6,
+          "desc": "SCP-7725-A đã được Tổ Chức tịch thu. Căn nhà trên đã bị niêm phong và được bao quanh bởi một hàng rào cao 2 mét nhằm ngăn dân thường xâm nhập. Hàng rào phải được gỡ trong trường hợp SCP-7725-C xuất hiện và dựng lại sau khi đối tượng biến mất. Điểm Bổ Sung-32X…"
+        },
+        {
+          "id": "scp-7759",
+          "title": "T tượng trưng cho Transmission (Truyền Phát)",
+          "url": "https://scp-vn.wikidot.com/scp-7759",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 4,
+          "desc": "Chưa hoàn thiện; SCP-7759 tượng trưng cho một cuộc khủng hoảng quản thúc đang xảy ra. Thông tin nằm trong hồ sơ dị thể chỉ có thể được truy cập bởi nhân sự với quyền hạn cấp L-4 cho đến khi có thêm thông báo. Hồ sơ của SCP-7759 hiện được quản lý bởi Cơ quan Ứn…"
+        },
+        {
+          "id": "scp-7795",
+          "title": "Đ tượng trưng cho Đirteen",
+          "url": "https://scp-vn.wikidot.com/scp-7795",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 8,
+          "desc": "SCP-7795 sẽ được chăm sóc bởi một cá nhân được chọn lọc trong hàng ngũ Tổ Chức cho đến khi tìm ra được phương pháp vô hiệu hóa triệt để SCP-7795-A. Trong khoảng thời gian 48 tiếng trải dài từ 23 tháng 10 đến 24 tháng 10 mỗi năm, Đội Đặc Nhiệm Tại Chỗ Zen-13 \"L…"
+        },
+        {
+          "id": "scp-7841",
+          "title": "V tượng trưng cho \"Violence\" (Bạo Lực)",
+          "url": "https://scp-vn.wikidot.com/scp-7841",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "SCP-7841-ZA phải được lưu trữ trong một buồng quản thúc tại Điểm-29. Cần sử dụng các thiết bị kiềm chế để ngăn SCP-7841-ZA trốn thoát hoặc tự gây hại. Nhân sự an ninh bị cấm làm tổn thương hoặc gây đau đớn cho SCP-7841-ZA, trừ khi có yêu cầu cụ thể từ nhân sự…"
+        },
+        {
+          "id": "scp-7898",
+          "title": "W tượng trưng cho Walls (Bức Tường)",
+          "url": "https://scp-vn.wikidot.com/scp-7898",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "Tất cả 122 cá thể SCP-7898 hiện đang được quản thúc trong một môi trường sống thông tầng chuyên biệt ở Điểm-109. Các cửa sổ thông tầng phía trên của nơi quản thúc SCP-7898 phải được mở tối thiểu 5 giờ mỗi ngày và được điều chỉnh vào những ngày nhiều mây để cun…"
+        },
+        {
+          "id": "scp-7930",
+          "title": "X tượng trưng cho XXX",
+          "url": "https://scp-vn.wikidot.com/scp-7930",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 8,
+          "desc": "Tịch thu và điều hành SCP-7930 bằng nhân lực của Tổ Chức SCP nhằm đảm bảo ngân sách. Nhân viên điều hành phải tạo và giám sát một kho dữ liệu được cập nhật thường xuyên, chứa toàn bộ những phim đã biết; các nhân viên cần mua ngay mọi vé có sẵn trong trường hợp…"
+        },
+        {
+          "id": "scp-7933",
+          "title": "X tượng trưng cho Xing",
+          "url": "https://scp-vn.wikidot.com/scp-7933",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "Do tỷ lệ nhiễm đã đạt ngưỡng vào ngày 1/29/2025, SCP-7933 hiện không thể được quản thúc. Sự Kiện Đồng Nhất Nghệ Thuật Cấp ØK được cho là sẽ xảy ra trên qui mô toàn cầu vào ngày 12/23/2030. Thế là chúng tiến về nơi đó. Vì vậy, trọng tâm của công tác quản thúc đ…"
+        },
+        {
+          "id": "scp-7980",
+          "title": "Z tượng trưng cho Ziggurat",
+          "url": "https://scp-vn.wikidot.com/scp-7980",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 5,
+          "desc": "SCP-7980 phải được quản thúc tại chỗ do kích thước của nó và những rủi ro tiềm ẩn trong quá trình tháo rời và tái thiết khi vận chuyển. Các cấu trúc bên trong phải được giám sát liên tục. Cấu trúc bên ngoài phải được giám sát theo giao thức tiêu chuẩn dành cho…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "TUYỂN TẬP là một sự kiện được diễn ra 31 ngày liên tục, trong đó một tác giả sẽ đăng một tác phẩm kinh dị mỗi ngày, mang chủ đề \"Bảng Chữ Cái Tử Thần\".",
+      "articleSections": [
+        {
+          "id": "01-giao-su-nagarjuna",
+          "title": "Giáo sư Nagarjuna",
+          "articleIDs": [
+            "scp-7034"
+          ]
+        },
+        {
+          "id": "02-giao-su-nam-hoc",
+          "title": "Giáo sư Nấm học",
+          "articleIDs": [
+            "scp-7113"
+          ]
+        },
+        {
+          "id": "03-giao-su-warren",
+          "title": "Giáo sư Warren",
+          "articleIDs": [
+            "scp-7160"
+          ]
+        },
+        {
+          "id": "04-giao-su-spierig",
+          "title": "Giáo sư Spierig",
+          "articleIDs": [
+            "scp-7179"
+          ]
+        },
+        {
+          "id": "05-giao-su-kruskal",
+          "title": "Giáo sư Kruskal",
+          "articleIDs": [
+            "scp-7219"
+          ]
+        },
+        {
+          "id": "06-giao-su-carpenter",
+          "title": "Giáo sư Carpenter",
+          "articleIDs": [
+            "scp-7303"
+          ]
+        },
+        {
+          "id": "07-giao-su-botswain",
+          "title": "Giáo sư Botswain",
+          "articleIDs": [
+            "scp-7340"
+          ]
+        },
+        {
+          "id": "08-giao-su-morton",
+          "title": "Giáo sư Morton",
+          "articleIDs": [
+            "scp-7396"
+          ]
+        },
+        {
+          "id": "09-giao-su-anaximander",
+          "title": "Giáo sư Anaximander",
+          "articleIDs": [
+            "scp-7450"
+          ]
+        },
+        {
+          "id": "10-giao-su-tu-jerusalem",
+          "title": "Giáo sư từ Jerusalem",
+          "articleIDs": [
+            "scp-7470"
+          ]
+        },
+        {
+          "id": "11-giao-su-nguyet-cau-hoc",
+          "title": "Giáo sư Nguyệt Cầu Học",
+          "articleIDs": [
+            "scp-7533"
+          ]
+        },
+        {
+          "id": "12-giao-su-mau-sac-hoc",
+          "title": "Giáo sư Màu Sắc Học",
+          "articleIDs": [
+            "scp-7559"
+          ]
+        },
+        {
+          "id": "13-giao-su-west",
+          "title": "Giáo sư West",
+          "articleIDs": [
+            "scp-7579"
+          ]
+        },
+        {
+          "id": "14-giao-su-co-am-me-giao-su-possum",
+          "title": "Giáo sư có Đam Mê & Giáo sư Possum",
+          "articleIDs": [
+            "scp-7660"
+          ]
+        },
+        {
+          "id": "15-giao-su-peele",
+          "title": "Giáo sư Peele",
+          "articleIDs": [
+            "scp-7686"
+          ]
+        },
+        {
+          "id": "16-giao-su-cronenberg",
+          "title": "Giáo sư Cronenberg",
+          "articleIDs": [
+            "scp-7725"
+          ]
+        },
+        {
+          "id": "17-giao-su-boc-mui",
+          "title": "Giáo Sư Bốc Mùi",
+          "articleIDs": [
+            "scp-7759"
+          ]
+        },
+        {
+          "id": "18-giao-su-drake",
+          "title": "Giáo sư Drake",
+          "articleIDs": [
+            "scp-7795"
+          ]
+        },
+        {
+          "id": "19-giao-su-geppetto",
+          "title": "Giáo sư Geppetto",
+          "articleIDs": [
+            "scp-7841"
+          ]
+        },
+        {
+          "id": "20-giao-su-khao-co-hoc",
+          "title": "Giáo sư Khảo Cổ Học",
+          "articleIDs": [
+            "scp-7898"
+          ]
+        },
+        {
+          "id": "21-a-giao-su",
+          "title": "Đa Giáo sư",
+          "articleIDs": [
+            "scp-7930",
+            "scp-7933"
+          ]
+        },
+        {
+          "id": "22-giao-su-aster",
+          "title": "Giáo sư Aster",
+          "articleIDs": [
+            "scp-7980"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scp-vn:collection:series:stealingsolidarityhub",
       "branchID": "scp-vn",
       "kind": "series",
@@ -13489,717 +14200,6 @@
             "looking-back",
             "scp-1833",
             "scp-1423"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scp-vn:collection:series:scp-anthology-2026",
-      "branchID": "scp-vn",
-      "kind": "series",
-      "hubID": "scp-anthology-2026",
-      "title": "Tuyển Tập SCP 2026",
-      "sourceListURL": "https://scp-vn.wikidot.com/scp-anthology-2026",
-      "officialHubURL": "https://scp-vn.wikidot.com/scp-anthology-2026",
-      "hubPresentation": "standard",
-      "canonicalTag": "scp-anthology-2026",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "scp-anthology-2026",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-vn",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "vn_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-vn.wikidot.com"
-        ],
-        "structureHash": "sha256-bd9ca19222a4080fa53d941fa3ccd643f86ff79f801c310312cffef846c73299"
-      },
-      "primaryArticles": [
-        {
-          "id": "scp-9496",
-          "title": "Up Helly Aa: You Know You Want It",
-          "url": "https://scp-vn.wikidot.com/scp-9496",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "01 IAmTheOoga"
-        },
-        {
-          "id": "scp-1944-ex",
-          "title": "Lady Day: The Fallen Angels",
-          "url": "https://scp-vn.wikidot.com/scp-1944-ex",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "02 LightlessLantern"
-        },
-        {
-          "id": "scp-9631",
-          "title": "Sweetest Day: Falling in Love Again",
-          "url": "https://scp-vn.wikidot.com/scp-9631",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "03 Elenee FishTruck"
-        },
-        {
-          "id": "scp-9754",
-          "title": "Bonfire Night: We Burn for Good",
-          "url": "https://scp-vn.wikidot.com/scp-9754",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "04 Aldi_Shopper"
-        },
-        {
-          "id": "scp-l098",
-          "title": "Holi: Anemoia",
-          "url": "https://scp-vn.wikidot.com/scp-l098",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "05 Freila"
-        },
-        {
-          "id": "scp-9849",
-          "title": "Transgender Day of Visibility: Down With The King",
-          "url": "https://scp-vn.wikidot.com/scp-9849",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "06 badooga"
-        },
-        {
-          "id": "scp-9829",
-          "title": "Pi Day: Circle of Life",
-          "url": "https://scp-vn.wikidot.com/scp-9829",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "07 Cathy Autumn"
-        },
-        {
-          "id": "scp-l599",
-          "title": "White Day: Once It's Quiet",
-          "url": "https://scp-vn.wikidot.com/scp-l599",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "08 PlaguePJP"
-        },
-        {
-          "id": "scp-9589",
-          "title": "World Habitat Day: My Castle",
-          "url": "https://scp-vn.wikidot.com/scp-9589",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "09 BlazingPie"
-        },
-        {
-          "id": "scp-l267",
-          "title": "El Día de la Rebeldía Nacional: Con Todos Y Para El Bien De Todos",
-          "url": "https://scp-vn.wikidot.com/scp-l267",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "10 Uncle Nicolini"
-        },
-        {
-          "id": "scp-9479",
-          "title": "9/11 Remembrance Day: Save Your Complex",
-          "url": "https://scp-vn.wikidot.com/scp-9479",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "11 popsioak"
-        },
-        {
-          "id": "scp-9704",
-          "title": "Mardi Gras: The Lagniappe",
-          "url": "https://scp-vn.wikidot.com/scp-9704",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "12 frozenFoxB"
-        },
-        {
-          "id": "scp-9613",
-          "title": "Old Farmer's Day: The Children of the Corn",
-          "url": "https://scp-vn.wikidot.com/scp-9613",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "13 Doctor Cimmerian"
-        },
-        {
-          "id": "scp-l420",
-          "title": "Memorial Day: MEMORIAL",
-          "url": "https://scp-vn.wikidot.com/scp-l420",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "14 LordStonefish"
-        },
-        {
-          "id": "scp-l919",
-          "title": "Armistice Day: Death's Providence",
-          "url": "https://scp-vn.wikidot.com/scp-l919",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "15 KatyaStrangelove"
-        },
-        {
-          "id": "scp-9489",
-          "title": "Easter:",
-          "url": "https://scp-vn.wikidot.com/scp-9489",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "16 Calibold"
-        },
-        {
-          "id": "scp-l970",
-          "title": "Feast of Holy Innocents: Agony in the Garden",
-          "url": "https://scp-vn.wikidot.com/scp-l970",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "17 whenwerewe"
-        },
-        {
-          "id": "scp-l134",
-          "title": "Arbor Day: Dendroanthropology",
-          "url": "https://scp-vn.wikidot.com/scp-l134",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "18 Akumeoy"
-        },
-        {
-          "id": "scp-9675",
-          "title": "International Day of Human Spaceflight: Our Summit",
-          "url": "https://scp-vn.wikidot.com/scp-9675",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "desc": "19 zoempaws"
-        },
-        {
-          "id": "scp-l862",
-          "title": "Cinco de Mayo: Mente, Heart, Anima, Astre, Miqui",
-          "url": "https://scp-vn.wikidot.com/scp-l862",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "desc": "20 DigitalHaruspex"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "Từ thuở hồng hoang, ngay từ khoảnh khắc nhân loại bắt đầu tụ họp lại thành cộng đồng và xây dựng nên những mối gắn kết bền chặt, chúng ta đã cùng nhau kỷ niệm những thời khắc trọng đại trong đời mình. Những dịp mừng mùa màng bội thu, mừng sự sống và sự ra đi. Những ngày để dâng lễ lên các vị thần linh hay để tôn vinh quê hương — chúng ta đã tổ chức các lễ hội để ca ngợi cộng đồng và gia đình. Cứ thế, năm này qua năm khác, chúng ta vẫn tiếp tục kỷ niệm những dịp này cùng mọi ý nghĩa chúng mang theo, từ đó hình thành nên truyền thống kết nối các thế hệ cha ông ngày xưa cho đến thế hệ con cháu mai sau.",
-      "articleSections": [
-        {
-          "id": "01-articles",
-          "title": "Articles",
-          "articleIDs": [
-            "scp-9496",
-            "scp-1944-ex",
-            "scp-9631",
-            "scp-9754",
-            "scp-l098",
-            "scp-9849",
-            "scp-9829",
-            "scp-l599",
-            "scp-9589",
-            "scp-l267",
-            "scp-9479",
-            "scp-9704",
-            "scp-9613",
-            "scp-l420",
-            "scp-l919",
-            "scp-9489",
-            "scp-l970",
-            "scp-l134",
-            "scp-9675",
-            "scp-l862"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scp-vn:collection:series:scp-anthology-2022",
-      "branchID": "scp-vn",
-      "kind": "series",
-      "hubID": "scp-anthology-2022",
-      "title": "Tuyển Tập SCP 2022",
-      "sourceListURL": "https://scp-vn.wikidot.com/scp-anthology-2022",
-      "officialHubURL": "https://scp-vn.wikidot.com/scp-anthology-2022",
-      "hubPresentation": "standard",
-      "canonicalTag": "scp-anthology-2022",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "scp-anthology-2022",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-vn",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "vn_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-vn.wikidot.com"
-        ],
-        "structureHash": "sha256-a48830ab8b7927f0bd9a36a4bcddfec51fb6941e35b6d778a5543c3524ce2b20"
-      },
-      "primaryArticles": [
-        {
-          "id": "scp-7034",
-          "title": "Æ tượng trưng cho Aerials (Màn Khói)",
-          "url": "https://scp-vn.wikidot.com/scp-7034",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 14,
-          "desc": "Tổ Chức đã niêm phong dốc ra được cho là dẫn vào SCP-7034 khỏi tầm mắt của công chúng. Các quy trình quản thúc khác sẽ được trì hoãn cho đến khi Tổ Chức xác định được cổng vào thật sự của SCP-7034 hoặc xác thực rằng không có cổng nào tồn tại. Tổ Chức đang tiếp…"
-        },
-        {
-          "id": "scp-7113",
-          "title": "C tượng trưng cho Closers",
-          "url": "https://scp-vn.wikidot.com/scp-7113",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "Liên hệ với Trợ Lý Giám Đốc Khu Vực của Văn Phòng Thu Hồi Bất Động Sản để biết thêm thông tin chi tiết."
-        },
-        {
-          "id": "scp-7160",
-          "title": "D tượng trưng cho \"Dermatology\" (Da Liễu Học)",
-          "url": "https://scp-vn.wikidot.com/scp-7160",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "Dựa trên mọi phương diện hiện có, SCP-7160 đã hoàn toàn bị vô hiệu hóa. Các hồ sơ lưu trữ bằng chứng về dị thể, bao gồm nhưng không giới hạn như: thư xác nhận việc làm, biểu mẫu thuế và giấy tờ định danh do Chính phủ cấp, phải được xóa bỏ khỏi mọi cơ sở dữ liệ…"
-        },
-        {
-          "id": "scp-7179",
-          "title": "E tượng trưng cho Eternity (Vĩnh Hằng)",
-          "url": "https://scp-vn.wikidot.com/scp-7179",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 21,
-          "desc": "Do SCP-7179 không thể được tiếp cận hoặc nhìn thấy bằng những phương thức thông thường, việc quản thúc là không cần thiết."
-        },
-        {
-          "id": "scp-7219",
-          "title": "F tượng trưng cho Fallout (Tàn Tro)",
-          "url": "https://scp-vn.wikidot.com/scp-7219",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 8,
-          "desc": "Mọi vi phạm trong khu vực cần được điều tra ngay lập tức. Những cá nhân vi phạm cần phải bị bắt giữ và thẩm vấn xem liệu họ có bị ảnh hưởng bởi SCP-7219 hay không. Những cá nhân bị ảnh hưởng sẽ được quản thúc trong cơ sở vật chất gần nhất thuộc Tổ Chức và chẩn…"
-        },
-        {
-          "id": "scp-7303",
-          "title": "H tượng trưng cho Health (Sức Khoẻ)",
-          "url": "https://scp-vn.wikidot.com/scp-7303",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 7,
-          "desc": "Những biến thể của SCP-7303 sẽ được Tổ Chức theo dõi thông qua phần mềm do thám được cài đặt vào các hệ thống và dịch vụ chăm sóc sức khoẻ trên toàn cầu, đồng thời bằng những thiết bị giám sát được đặt bí mật trong bệnh viện, văn phòng của bác sĩ, và những cơ…"
-        },
-        {
-          "id": "scp-7340",
-          "title": "I tượng trưng cho Incision (Cắt Mổ)",
-          "url": "https://scp-vn.wikidot.com/scp-7340",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 12,
-          "desc": "Việc sử dụng SCP-7340 chỉ có thể do trưởng nghiên cứu chỉ định. Dị thể chỉ có thể được triển khai dưới các điều kiện sau: Tính mạng của một bệnh nhân đang bị đe doạ bởi một tình trạng khẩn cấp về y tế. Phẫu thuật là biện pháp điều trị khả thi duy nhất. Cuộc ph…"
-        },
-        {
-          "id": "scp-7396",
-          "title": "J tượng trưng cho Jetsam (Hàng Trôi Dạt)",
-          "url": "https://scp-vn.wikidot.com/scp-7396",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 7,
-          "desc": "SCP-7396 hiện đang gây nguy hại tới Bức Màn, mặc cho một số quy trình đang được thực hiện để hạn chế ảnh hưởng của dị thể, bao gồm: Hạn chế về công nghệ quan sát từ xa trong vùng vũ trụ sâu Thay thế nhân sự tại các đài quan sát và học viện bằng đặc vụ Tổ Chức…"
-        },
-        {
-          "id": "scp-7450",
-          "title": "L tượng trưng cho Lamentations (Ai Ca)",
-          "url": "https://scp-vn.wikidot.com/scp-7450",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 21,
-          "desc": "SCP-7450 không thể được quản thúc. Tổ Chức SCP, trong tình trạng hiện tại, không sở hữu bất kỳ nguồn lực hay nhân sự cần thiết nào để quản thúc SCP-7450. Hiện không có bất kỳ tổ chức phân loại dị thường hoặc cơ quan quản thúc bên thứ ba nào, nếu còn tồn tại, c…"
-        },
-        {
-          "id": "scp-7470",
-          "title": "M tượng trưng cho Moonlight (Ánh Trăng)",
-          "url": "https://scp-vn.wikidot.com/scp-7470",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 8,
-          "desc": "Tiếp tục tìm kiếm Daniel Collins và những nạn nhân mất tích trong SCP-7470 được đặt lên ưu tiên hàng đầu. Theo dõi Đại học Le Blanc và khu vực xung quanh mọi lúc. Giao thức làm giả thông tin Tiêu chuẩn của Tổ Chức sẽ được áp dụng với các câu hỏi liên quan đến…"
-        },
-        {
-          "id": "scp-7533",
-          "title": "N tượng trưng cho Neon",
-          "url": "https://scp-vn.wikidot.com/scp-7533",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 9,
-          "desc": "Do đặc tính của SCP-7533, việc quản thúc hiện tại là bất khả thi. Thành viên của Đội Đặc nhiệm Cơ động Ifalos-Rho (“Cuộc Truy Bắt Chết Người”) cần theo dấu SCP-7533 mọi lúc, đồng thời cập nhật vị trí và hành vi của dị thể cho nghiên cứu viên. Cần giới hạn môi…"
-        },
-        {
-          "id": "scp-7559",
-          "title": "O tượng trưng cho Organs (Nội Tạng)",
-          "url": "https://scp-vn.wikidot.com/scp-7559",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 11,
-          "desc": "Cho tới khi SCP-7559 được hiểu rõ, quy trình hiện tại ưu tiên xác định và cách ly các trường hợp thông qua việc sử dụng nội soi trên các vật chủ hiện đang chứa SCP-7559. Các vật chủ phải được giam giữ trong Buồng Quản Thúc Dị Thể Dạng Người Tiêu Chuẩn tại Điểm…"
-        },
-        {
-          "id": "scp-7579",
-          "title": "Ø TƯỢNG TRƯNG CHO ØRKESLØS",
-          "url": "https://scp-vn.wikidot.com/scp-7579",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 11,
-          "desc": "SCP-079 cần được quản thúc trong một căn phòng khoá kép kết nối với khu vực quản thúc an ninh chung của Điểm-15, và cần được kết nối với . Ngắt kết nối nguồn điện của một dị thể điện tử được xem là một dạng vô hiệu hoá, và chỉ nên được áp dụng cho dạng dị thể…"
-        },
-        {
-          "id": "scp-7660",
-          "title": "Q tượng trưng cho Question (Những Câu Hỏi)",
-          "url": "https://scp-vn.wikidot.com/scp-7660",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 6,
-          "desc": "Không được nhìn vào bên trong buồng quản thúc của SCP-7660. Buồng quản thúc dị thể phải được những cá nhân đeo bịt mặt mà mặc đồng phục lính châu Âu màu nâu nhẹ thăm non không theo một chu kỳ thời gian nào. Ngoài ra, những cá nhân này cần phải được những bảo v…"
-        },
-        {
-          "id": "scp-7686",
-          "title": "R tượng trưng cho Reshape (Thay Hình Đổi Dạng)",
-          "url": "https://scp-vn.wikidot.com/scp-7686",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 13,
-          "desc": "Cần tiến hành thẩm vấn những thường dân sở hữu SCP-7686 để xác định nguồn gốc của dị thể. Sau khi thẩm vấn, cần cấp thuốc lú cho những cá nhân này và tiêu hủy mọi vật thể SCP-7686 theo chỉ dẫn của Giám đốc Điểm tại nơi phát hiện. Ở thời điểm soạn thảo tài liệu…"
-        },
-        {
-          "id": "scp-7725",
-          "title": "S tượng trưng cho Saintly (Thánh Thiện)",
-          "url": "https://scp-vn.wikidot.com/scp-7725",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 6,
-          "desc": "SCP-7725-A đã được Tổ Chức tịch thu. Căn nhà trên đã bị niêm phong và được bao quanh bởi một hàng rào cao 2 mét nhằm ngăn dân thường xâm nhập. Hàng rào phải được gỡ trong trường hợp SCP-7725-C xuất hiện và dựng lại sau khi đối tượng biến mất. Điểm Bổ Sung-32X…"
-        },
-        {
-          "id": "scp-7759",
-          "title": "T tượng trưng cho Transmission (Truyền Phát)",
-          "url": "https://scp-vn.wikidot.com/scp-7759",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 4,
-          "desc": "Chưa hoàn thiện; SCP-7759 tượng trưng cho một cuộc khủng hoảng quản thúc đang xảy ra. Thông tin nằm trong hồ sơ dị thể chỉ có thể được truy cập bởi nhân sự với quyền hạn cấp L-4 cho đến khi có thêm thông báo. Hồ sơ của SCP-7759 hiện được quản lý bởi Cơ quan Ứn…"
-        },
-        {
-          "id": "scp-7795",
-          "title": "Đ tượng trưng cho Đirteen",
-          "url": "https://scp-vn.wikidot.com/scp-7795",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 8,
-          "desc": "SCP-7795 sẽ được chăm sóc bởi một cá nhân được chọn lọc trong hàng ngũ Tổ Chức cho đến khi tìm ra được phương pháp vô hiệu hóa triệt để SCP-7795-A. Trong khoảng thời gian 48 tiếng trải dài từ 23 tháng 10 đến 24 tháng 10 mỗi năm, Đội Đặc Nhiệm Tại Chỗ Zen-13 \"L…"
-        },
-        {
-          "id": "scp-7841",
-          "title": "V tượng trưng cho \"Violence\" (Bạo Lực)",
-          "url": "https://scp-vn.wikidot.com/scp-7841",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "SCP-7841-ZA phải được lưu trữ trong một buồng quản thúc tại Điểm-29. Cần sử dụng các thiết bị kiềm chế để ngăn SCP-7841-ZA trốn thoát hoặc tự gây hại. Nhân sự an ninh bị cấm làm tổn thương hoặc gây đau đớn cho SCP-7841-ZA, trừ khi có yêu cầu cụ thể từ nhân sự…"
-        },
-        {
-          "id": "scp-7898",
-          "title": "W tượng trưng cho Walls (Bức Tường)",
-          "url": "https://scp-vn.wikidot.com/scp-7898",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "Tất cả 122 cá thể SCP-7898 hiện đang được quản thúc trong một môi trường sống thông tầng chuyên biệt ở Điểm-109. Các cửa sổ thông tầng phía trên của nơi quản thúc SCP-7898 phải được mở tối thiểu 5 giờ mỗi ngày và được điều chỉnh vào những ngày nhiều mây để cun…"
-        },
-        {
-          "id": "scp-7930",
-          "title": "X tượng trưng cho XXX",
-          "url": "https://scp-vn.wikidot.com/scp-7930",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 8,
-          "desc": "Tịch thu và điều hành SCP-7930 bằng nhân lực của Tổ Chức SCP nhằm đảm bảo ngân sách. Nhân viên điều hành phải tạo và giám sát một kho dữ liệu được cập nhật thường xuyên, chứa toàn bộ những phim đã biết; các nhân viên cần mua ngay mọi vé có sẵn trong trường hợp…"
-        },
-        {
-          "id": "scp-7933",
-          "title": "X tượng trưng cho Xing",
-          "url": "https://scp-vn.wikidot.com/scp-7933",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "Do tỷ lệ nhiễm đã đạt ngưỡng vào ngày 1/29/2025, SCP-7933 hiện không thể được quản thúc. Sự Kiện Đồng Nhất Nghệ Thuật Cấp ØK được cho là sẽ xảy ra trên qui mô toàn cầu vào ngày 12/23/2030. Thế là chúng tiến về nơi đó. Vì vậy, trọng tâm của công tác quản thúc đ…"
-        },
-        {
-          "id": "scp-7980",
-          "title": "Z tượng trưng cho Ziggurat",
-          "url": "https://scp-vn.wikidot.com/scp-7980",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 5,
-          "desc": "SCP-7980 phải được quản thúc tại chỗ do kích thước của nó và những rủi ro tiềm ẩn trong quá trình tháo rời và tái thiết khi vận chuyển. Các cấu trúc bên trong phải được giám sát liên tục. Cấu trúc bên ngoài phải được giám sát theo giao thức tiêu chuẩn dành cho…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "TUYỂN TẬP là một sự kiện được diễn ra 31 ngày liên tục, trong đó một tác giả sẽ đăng một tác phẩm kinh dị mỗi ngày, mang chủ đề \"Bảng Chữ Cái Tử Thần\".",
-      "articleSections": [
-        {
-          "id": "01-giao-su-nagarjuna",
-          "title": "Giáo sư Nagarjuna",
-          "articleIDs": [
-            "scp-7034"
-          ]
-        },
-        {
-          "id": "02-giao-su-nam-hoc",
-          "title": "Giáo sư Nấm học",
-          "articleIDs": [
-            "scp-7113"
-          ]
-        },
-        {
-          "id": "03-giao-su-warren",
-          "title": "Giáo sư Warren",
-          "articleIDs": [
-            "scp-7160"
-          ]
-        },
-        {
-          "id": "04-giao-su-spierig",
-          "title": "Giáo sư Spierig",
-          "articleIDs": [
-            "scp-7179"
-          ]
-        },
-        {
-          "id": "05-giao-su-kruskal",
-          "title": "Giáo sư Kruskal",
-          "articleIDs": [
-            "scp-7219"
-          ]
-        },
-        {
-          "id": "06-giao-su-carpenter",
-          "title": "Giáo sư Carpenter",
-          "articleIDs": [
-            "scp-7303"
-          ]
-        },
-        {
-          "id": "07-giao-su-botswain",
-          "title": "Giáo sư Botswain",
-          "articleIDs": [
-            "scp-7340"
-          ]
-        },
-        {
-          "id": "08-giao-su-morton",
-          "title": "Giáo sư Morton",
-          "articleIDs": [
-            "scp-7396"
-          ]
-        },
-        {
-          "id": "09-giao-su-anaximander",
-          "title": "Giáo sư Anaximander",
-          "articleIDs": [
-            "scp-7450"
-          ]
-        },
-        {
-          "id": "10-giao-su-tu-jerusalem",
-          "title": "Giáo sư từ Jerusalem",
-          "articleIDs": [
-            "scp-7470"
-          ]
-        },
-        {
-          "id": "11-giao-su-nguyet-cau-hoc",
-          "title": "Giáo sư Nguyệt Cầu Học",
-          "articleIDs": [
-            "scp-7533"
-          ]
-        },
-        {
-          "id": "12-giao-su-mau-sac-hoc",
-          "title": "Giáo sư Màu Sắc Học",
-          "articleIDs": [
-            "scp-7559"
-          ]
-        },
-        {
-          "id": "13-giao-su-west",
-          "title": "Giáo sư West",
-          "articleIDs": [
-            "scp-7579"
-          ]
-        },
-        {
-          "id": "14-giao-su-co-am-me-giao-su-possum",
-          "title": "Giáo sư có Đam Mê & Giáo sư Possum",
-          "articleIDs": [
-            "scp-7660"
-          ]
-        },
-        {
-          "id": "15-giao-su-peele",
-          "title": "Giáo sư Peele",
-          "articleIDs": [
-            "scp-7686"
-          ]
-        },
-        {
-          "id": "16-giao-su-cronenberg",
-          "title": "Giáo sư Cronenberg",
-          "articleIDs": [
-            "scp-7725"
-          ]
-        },
-        {
-          "id": "17-giao-su-boc-mui",
-          "title": "Giáo Sư Bốc Mùi",
-          "articleIDs": [
-            "scp-7759"
-          ]
-        },
-        {
-          "id": "18-giao-su-drake",
-          "title": "Giáo sư Drake",
-          "articleIDs": [
-            "scp-7795"
-          ]
-        },
-        {
-          "id": "19-giao-su-geppetto",
-          "title": "Giáo sư Geppetto",
-          "articleIDs": [
-            "scp-7841"
-          ]
-        },
-        {
-          "id": "20-giao-su-khao-co-hoc",
-          "title": "Giáo sư Khảo Cổ Học",
-          "articleIDs": [
-            "scp-7898"
-          ]
-        },
-        {
-          "id": "21-a-giao-su",
-          "title": "Đa Giáo sư",
-          "articleIDs": [
-            "scp-7930",
-            "scp-7933"
-          ]
-        },
-        {
-          "id": "22-giao-su-aster",
-          "title": "Giáo sư Aster",
-          "articleIDs": [
-            "scp-7980"
           ]
         }
       ]
