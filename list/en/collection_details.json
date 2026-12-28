@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1798453871,
-  "generatedAt": "2026-12-28T10:31:11Z",
-  "chunkRevision": "sha256-fdde3d41db46dad4d2acbfc6a2346d064283544bf5188aa713571afd1594b6cd",
+  "listVersion": 1798467240,
+  "generatedAt": "2026-12-28T14:14:00Z",
+  "chunkRevision": "sha256-22d947f458c0bf92e9a52f1f44ba2e4d8a745a37bd13fc562dc2f7ca2ad38e83",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-wiki-en",
         "path": "DataPipeline/list/en/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1798453796,
-        "generatedAt": "2026-12-28T10:29:55Z",
-        "contentHash": "sha256-9c6e17231ab8a42b80a7fdc682e3015756365b168b836e5f3f148ef31fe2fb21"
+        "listVersion": 1798466437,
+        "generatedAt": "2026-12-28T14:00:37Z",
+        "contentHash": "sha256-2a75398fb9a2b3bcfb92c7080371645d07d2becb82502067dc3aec6c4ecd5c10"
       },
       {
         "kind": "manifest_collection_works",
@@ -28,9 +28,9 @@
         "branchID": "scp-wiki-en",
         "path": "DataPipeline/list/en/manifest_gois.json",
         "schemaVersion": 3,
-        "listVersion": 1798452835,
-        "generatedAt": "2026-12-28T10:13:55Z",
-        "contentHash": "sha256-5f20668ccaee2b8a35547cd17b8c078b25e9a7db6797b97c828c6e4b365a0b72"
+        "listVersion": 1798466527,
+        "generatedAt": "2026-12-28T14:02:07Z",
+        "contentHash": "sha256-1e2c28d6f7ba2069ea1d8cbdaf3bdf4d7481a8d02699aae88fd9ffef76d0bc2c"
       },
       {
         "kind": "manifest_scp-foundation",
@@ -66,9 +66,9 @@
       "branchID": "scp-wiki-en",
       "path": "DataPipeline/list/en/en_tag.json",
       "schemaVersion": 2,
-      "listVersion": 1797282556,
-      "generatedAt": "2026-12-14T21:09:16Z",
-      "contentHash": "sha256-6687826ff2812e725a2bd537afb27162bc479187339c958d3943713049c45d15"
+      "listVersion": 1798466437,
+      "generatedAt": "2026-12-28T14:00:37Z",
+      "contentHash": "sha256-6d6c1f42599ec95a7b505241fb62b6734c87a84875bc7971ef666ca92407a9d6"
     },
     "deadURLSuppressions": {
       "path": "DataPipeline/collection_seeds/collection_dead_url_suppressions.json",
@@ -1543,7 +1543,7 @@
       "branchID": "scp-wiki-en",
       "kind": "series",
       "hubID": "animal-hospital-hub",
-      "title": "ANIMAL HOSPITAL HUB",
+      "title": "ANIMAL HOSPITAL",
       "sourceListURL": "https://scp-wiki.wikidot.com/animal-hospital-hub",
       "officialHubURL": "https://scp-wiki.wikidot.com/animal-hospital-hub",
       "hubPresentation": "standard",
@@ -7902,7 +7902,7 @@
         }
       ],
       "supplementLinks": [],
-      "description": "Explore every way things can go wrong for each SCP-001 proposal. Choose random file? Illac decrypted.",
+      "description": "Explore every way things can go wrong for each SCP-001 proposal. Choose random file? Serus decrypted.",
       "manualTagReason": "EN canon hub rows carry no hub metadata.g. Auto-derived 2026-06-21: canonical tag 'thaumiel' = hub slug form; 335 members via reverse-lookup across ['manifest_scp-foundation', 'manifest_tales']. Batch-approved method (slug=canonical, members>=3); pending per-hub spot-check.",
       "articleSections": [
         {
@@ -12435,7 +12435,7 @@
         }
       ],
       "supplementLinks": [],
-      "description": "Pick an item from the Log Of Anomalous Items , and make an interesting tale about it. A random object for you: White .",
+      "description": "Pick an item from the Log Of Anomalous Items , and make an interesting tale about it. A random object for you: Charcoal .",
       "manualTagReason": "EN Canon/Series hub metadata is region-only; the canonical tag was verified against the current EN tag index and official hub on 2026-07-24.",
       "articleSections": [
         {
@@ -65365,6 +65365,188 @@
       ]
     },
     {
+      "id": "scp-wiki-en:collection:series:from-the-depths-of-the-archives-hub",
+      "branchID": "scp-wiki-en",
+      "kind": "series",
+      "hubID": "from-the-depths-of-the-archives-hub",
+      "title": "From The Depths Of The Archives Hub",
+      "sourceListURL": "https://scp-wiki.wikidot.com/from-the-depths-of-the-archives-hub",
+      "officialHubURL": "https://scp-wiki.wikidot.com/from-the-depths-of-the-archives-hub",
+      "hubPresentation": "standard",
+      "canonicalTag": "from-the-depths-of-the-archives-hub",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "from-the-depths-of-the-archives-hub",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Native Series membership is the works the official hub lists."
+      },
+      "memberManifests": [
+        "manifest_scp-foundation",
+        "manifest_tales",
+        "manifest_collection_works"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "en_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-wiki.wikidot.com",
+          "scp-wiki.net",
+          "www.scp-wiki.net",
+          "scpwiki.com"
+        ],
+        "structureHash": "sha256-07cc354b73cf70dfbccab809abf75e8e195340a0e79a6234ea88afa0f1917c10"
+      },
+      "primaryArticles": [
+        {
+          "id": "scp-093",
+          "title": "Red Sea Object",
+          "url": "https://scp-wiki.wikidot.com/scp-093",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3498,
+          "desc": "See testing document SCP-093-T1 for outline of testing conditions. SCP-093 must remain on a mirror at all times and under video surveillance. Admittance into the area of SCP-093's containment must be authorized only with proper video recording and subject retr…"
+        },
+        {
+          "id": "scp-106",
+          "title": "The Old Man",
+          "url": "https://scp-wiki.wikidot.com/scp-106",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3816,
+          "desc": "REVISION 11-6 - Hide No physical interaction with SCP-106 is allowed at any time. All physical interaction must be approved by no less than a two-thirds vote from O5-Command, and may only extend to testing situations. All staff (Research, Security, Class D, et…"
+        },
+        {
+          "id": "scp-131",
+          "title": "The \"Eye Pods\"",
+          "url": "https://scp-wiki.wikidot.com/scp-131",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 1355,
+          "desc": "No special safety procedures are to be taken with SCP-131-A and SCP-131-B. They are free to travel about Site-19 so long as they do not attempt to enter any restricted areas or attempt to leave the facility. Casual contact with the subjects is permitted, but i…"
+        },
+        {
+          "id": "scp-153",
+          "title": "Drain Worms",
+          "url": "https://scp-wiki.wikidot.com/scp-153",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 188,
+          "desc": "Specimens of SCP-153 are to be kept isolated in acid-resistant containers measuring no less than 10 m x 10 m x 5 m, partially filled with sewage and organic material, at Bio-Research Area-12. Every four hours, both the level of organic content and the structur…"
+        },
+        {
+          "id": "scp-173",
+          "title": "The Sculpture - The Original",
+          "url": "https://scp-wiki.wikidot.com/scp-173",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 11213,
+          "desc": "Item SCP-173 is to be kept in a locked container at all times. When personnel must enter SCP-173's container, no fewer than 3 may enter at any time and the door is to be relocked behind them. At all times, two persons must maintain direct eye contact with SCP-…"
+        },
+        {
+          "id": "scp-280",
+          "title": "Eyes in the Dark",
+          "url": "https://scp-wiki.wikidot.com/scp-280",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 313,
+          "desc": "SCP-280 is to be contained in a 5 x 5 meter cell, and no equipment of any kind is to be left inside when staff are not present. Containment area is to be kept in total darkness at all times. Any items taken into the containment cell must be removed by staff at…"
+        },
+        {
+          "id": "scp-323",
+          "title": "Wendigo Skull",
+          "url": "https://scp-wiki.wikidot.com/scp-323",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 451,
+          "desc": "SCP-323 is to be kept in a 17m x 17m x 17m concrete containment cell in Site-91. The object is to be restrained in the center of the cell within a 1m 3 container of 8.8cm thick transparent armor lined with one-way laminate, which is to be fit with one (1) elec…"
+        },
+        {
+          "id": "scp-2006",
+          "title": "Too Spooky",
+          "url": "https://scp-wiki.wikidot.com/scp-2006",
+          "sourceManifest": "manifest_scp-foundation",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 2281,
+          "desc": "SCP-2006 is to be contained at Site 118 in an airtight containment cell. SCP-2006 must be constantly monitored for changes in form, which are to be noted immediately. All personnel coming into contact with SCP-2006 are required to enroll in an acting course wi…"
+        },
+        {
+          "id": "dangers-of-the-job",
+          "title": "Dangers Of The Job",
+          "url": "https://scp-wiki.wikidot.com/dangers-of-the-job",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Doctor Avery walked over to a door and scanned a coloured keycard against a panel that flashed with the number 093. As he walked in, his expression gave the impression of boredom and impatience, as if he'd rather be doing something else. Flicking on the lights…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "Deep in the back of the file archives, behind dusty reports and old notes, you find it. Three leather bound books, blue, green and red. Inside, you read, the story of those long forgotten. Whether they were from your world or not, your timeline or not, your future or your past, it doesn't matter. Their story is one in which we can all learn from.",
+      "articleSections": [
+        {
+          "id": "01-what-are-this-tale-s-canons",
+          "title": "What are this Tale's canons?",
+          "articleIDs": [
+            "scp-093",
+            "scp-106",
+            "scp-131",
+            "scp-153",
+            "scp-173",
+            "scp-280",
+            "scp-323",
+            "scp-2006"
+          ]
+        },
+        {
+          "id": "02-book-1",
+          "title": "BOOK 1",
+          "articleIDs": [
+            "dangers-of-the-job"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scp-wiki-en:collection:series:test-run-hub",
       "branchID": "scp-wiki-en",
       "kind": "series",
@@ -117734,188 +117916,6 @@
       ]
     },
     {
-      "id": "scp-wiki-en:collection:series:from-the-depths-of-the-archives-hub",
-      "branchID": "scp-wiki-en",
-      "kind": "series",
-      "hubID": "from-the-depths-of-the-archives-hub",
-      "title": "From The Depths Of The Archives Hub",
-      "sourceListURL": "https://scp-wiki.wikidot.com/from-the-depths-of-the-archives-hub",
-      "officialHubURL": "https://scp-wiki.wikidot.com/from-the-depths-of-the-archives-hub",
-      "hubPresentation": "standard",
-      "canonicalTag": "from-the-depths-of-the-archives-hub",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "from-the-depths-of-the-archives-hub",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Native Series membership is the works the official hub lists."
-      },
-      "memberManifests": [
-        "manifest_scp-foundation",
-        "manifest_tales",
-        "manifest_collection_works"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "en_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-wiki.wikidot.com",
-          "scp-wiki.net",
-          "www.scp-wiki.net",
-          "scpwiki.com"
-        ],
-        "structureHash": "sha256-07cc354b73cf70dfbccab809abf75e8e195340a0e79a6234ea88afa0f1917c10"
-      },
-      "primaryArticles": [
-        {
-          "id": "scp-093",
-          "title": "Red Sea Object",
-          "url": "https://scp-wiki.wikidot.com/scp-093",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3498,
-          "desc": "See testing document SCP-093-T1 for outline of testing conditions. SCP-093 must remain on a mirror at all times and under video surveillance. Admittance into the area of SCP-093's containment must be authorized only with proper video recording and subject retr…"
-        },
-        {
-          "id": "scp-106",
-          "title": "The Old Man",
-          "url": "https://scp-wiki.wikidot.com/scp-106",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3816,
-          "desc": "REVISION 11-6 - Hide No physical interaction with SCP-106 is allowed at any time. All physical interaction must be approved by no less than a two-thirds vote from O5-Command, and may only extend to testing situations. All staff (Research, Security, Class D, et…"
-        },
-        {
-          "id": "scp-131",
-          "title": "The \"Eye Pods\"",
-          "url": "https://scp-wiki.wikidot.com/scp-131",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 1355,
-          "desc": "No special safety procedures are to be taken with SCP-131-A and SCP-131-B. They are free to travel about Site-19 so long as they do not attempt to enter any restricted areas or attempt to leave the facility. Casual contact with the subjects is permitted, but i…"
-        },
-        {
-          "id": "scp-153",
-          "title": "Drain Worms",
-          "url": "https://scp-wiki.wikidot.com/scp-153",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 188,
-          "desc": "Specimens of SCP-153 are to be kept isolated in acid-resistant containers measuring no less than 10 m x 10 m x 5 m, partially filled with sewage and organic material, at Bio-Research Area-12. Every four hours, both the level of organic content and the structur…"
-        },
-        {
-          "id": "scp-173",
-          "title": "The Sculpture - The Original",
-          "url": "https://scp-wiki.wikidot.com/scp-173",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 11213,
-          "desc": "Item SCP-173 is to be kept in a locked container at all times. When personnel must enter SCP-173's container, no fewer than 3 may enter at any time and the door is to be relocked behind them. At all times, two persons must maintain direct eye contact with SCP-…"
-        },
-        {
-          "id": "scp-280",
-          "title": "Eyes in the Dark",
-          "url": "https://scp-wiki.wikidot.com/scp-280",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 313,
-          "desc": "SCP-280 is to be contained in a 5 x 5 meter cell, and no equipment of any kind is to be left inside when staff are not present. Containment area is to be kept in total darkness at all times. Any items taken into the containment cell must be removed by staff at…"
-        },
-        {
-          "id": "scp-323",
-          "title": "Wendigo Skull",
-          "url": "https://scp-wiki.wikidot.com/scp-323",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 451,
-          "desc": "SCP-323 is to be kept in a 17m x 17m x 17m concrete containment cell in Site-91. The object is to be restrained in the center of the cell within a 1m 3 container of 8.8cm thick transparent armor lined with one-way laminate, which is to be fit with one (1) elec…"
-        },
-        {
-          "id": "scp-2006",
-          "title": "Too Spooky",
-          "url": "https://scp-wiki.wikidot.com/scp-2006",
-          "sourceManifest": "manifest_scp-foundation",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 2281,
-          "desc": "SCP-2006 is to be contained at Site 118 in an airtight containment cell. SCP-2006 must be constantly monitored for changes in form, which are to be noted immediately. All personnel coming into contact with SCP-2006 are required to enroll in an acting course wi…"
-        },
-        {
-          "id": "dangers-of-the-job",
-          "title": "Dangers Of The Job",
-          "url": "https://scp-wiki.wikidot.com/dangers-of-the-job",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 4,
-          "desc": "Doctor Avery walked over to a door and scanned a coloured keycard against a panel that flashed with the number 093. As he walked in, his expression gave the impression of boredom and impatience, as if he'd rather be doing something else. Flicking on the lights…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "Deep in the back of the file archives, behind dusty reports and old notes, you find it. Three leather bound books, blue, green and red. Inside, you read, the story of those long forgotten. Whether they were from your world or not, your timeline or not, your future or your past, it doesn't matter. Their story is one in which we can all learn from.",
-      "articleSections": [
-        {
-          "id": "01-what-are-this-tale-s-canons",
-          "title": "What are this Tale's canons?",
-          "articleIDs": [
-            "scp-093",
-            "scp-106",
-            "scp-131",
-            "scp-153",
-            "scp-173",
-            "scp-280",
-            "scp-323",
-            "scp-2006"
-          ]
-        },
-        {
-          "id": "02-book-1",
-          "title": "BOOK 1",
-          "articleIDs": [
-            "dangers-of-the-job"
-          ]
-        }
-      ]
-    },
-    {
       "id": "scp-wiki-en:collection:goi:the-alcur-hospital-hub",
       "branchID": "scp-wiki-en",
       "kind": "goi",
@@ -134399,13 +134399,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-6916",
-          "title": "SCP-6916",
-          "url": "https://scp-wiki.wikidot.com/scp-6916",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-8181",
           "title": "SCP-8181",
           "url": "https://scp-wiki.wikidot.com/scp-8181",
@@ -134430,13 +134423,6 @@
           "id": "scp-6735",
           "title": "SCP-6735",
           "url": "https://scp-wiki.wikidot.com/scp-6735",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-2500",
-          "title": "SCP-2500",
-          "url": "https://scp-wiki.wikidot.com/scp-2500",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -134469,23 +134455,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-8120",
-          "title": "SCP-8120",
-          "url": "https://scp-wiki.wikidot.com/scp-8120",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-2005",
           "title": "SCP-2005",
           "url": "https://scp-wiki.wikidot.com/scp-2005",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-5613",
-          "title": "SCP-5613",
-          "url": "https://scp-wiki.wikidot.com/scp-5613",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -134504,13 +134476,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-5332",
-          "title": "SCP-5332",
-          "url": "https://scp-wiki.wikidot.com/scp-5332",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-6614",
           "title": "SCP-6614",
           "url": "https://scp-wiki.wikidot.com/scp-6614",
@@ -134521,6 +134486,41 @@
           "id": "wrong-proposal",
           "title": "Wrong Proposal",
           "url": "https://scp-wiki.wikidot.com/wrong-proposal",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-7264",
+          "title": "SCP-7264",
+          "url": "https://scp-wiki.wikidot.com/scp-7264",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9120",
+          "title": "SCP-9120",
+          "url": "https://scp-wiki.wikidot.com/scp-9120",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4077",
+          "title": "SCP-4077",
+          "url": "https://scp-wiki.wikidot.com/scp-4077",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6078",
+          "title": "SCP-6078",
+          "url": "https://scp-wiki.wikidot.com/scp-6078",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6087",
+          "title": "SCP-6087",
+          "url": "https://scp-wiki.wikidot.com/scp-6087",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         }
@@ -150788,20 +150788,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-4444",
-          "title": "SCP-4444",
-          "url": "https://scp-wiki.wikidot.com/scp-4444",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8734",
-          "title": "SCP-8734",
-          "url": "https://scp-wiki.wikidot.com/scp-8734",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-2906",
           "title": "SCP-2906",
           "url": "https://scp-wiki.wikidot.com/scp-2906",
@@ -150837,13 +150823,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-5682",
-          "title": "SCP-5682",
-          "url": "https://scp-wiki.wikidot.com/scp-5682",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-2635",
           "title": "SCP-2635",
           "url": "https://scp-wiki.wikidot.com/scp-2635",
@@ -150851,30 +150830,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-8869",
-          "title": "SCP-8869",
-          "url": "https://scp-wiki.wikidot.com/scp-8869",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-9704",
           "title": "SCP-9704",
           "url": "https://scp-wiki.wikidot.com/scp-9704",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-9998",
-          "title": "SCP-9998",
-          "url": "https://scp-wiki.wikidot.com/scp-9998",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8320",
-          "title": "SCP-8320",
-          "url": "https://scp-wiki.wikidot.com/scp-8320",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150907,13 +150865,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-9550",
-          "title": "SCP-9550",
-          "url": "https://scp-wiki.wikidot.com/scp-9550",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-2600",
           "title": "SCP-2600",
           "url": "https://scp-wiki.wikidot.com/scp-2600",
@@ -150935,30 +150886,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-6660",
-          "title": "SCP-6660",
-          "url": "https://scp-wiki.wikidot.com/scp-6660",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-9110",
           "title": "SCP-9110",
           "url": "https://scp-wiki.wikidot.com/scp-9110",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-5982",
-          "title": "SCP-5982",
-          "url": "https://scp-wiki.wikidot.com/scp-5982",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-019-j",
-          "title": "SCP-019-J",
-          "url": "https://scp-wiki.wikidot.com/scp-019-j",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -150991,27 +150921,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-2145",
-          "title": "SCP-2145",
-          "url": "https://scp-wiki.wikidot.com/scp-2145",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-6644",
-          "title": "SCP-6644",
-          "url": "https://scp-wiki.wikidot.com/scp-6644",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-3256",
-          "title": "SCP-3256",
-          "url": "https://scp-wiki.wikidot.com/scp-3256",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-7293",
           "title": "SCP-7293",
           "url": "https://scp-wiki.wikidot.com/scp-7293",
@@ -151033,30 +150942,9 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-5335",
-          "title": "SCP-5335",
-          "url": "https://scp-wiki.wikidot.com/scp-5335",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-2414",
-          "title": "SCP-2414",
-          "url": "https://scp-wiki.wikidot.com/scp-2414",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-1862",
           "title": "SCP-1862",
           "url": "https://scp-wiki.wikidot.com/scp-1862",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-2854",
-          "title": "SCP-2854",
-          "url": "https://scp-wiki.wikidot.com/scp-2854",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -151071,34 +150959,6 @@
           "id": "scp-3935",
           "title": "SCP-3935",
           "url": "https://scp-wiki.wikidot.com/scp-3935",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-4058",
-          "title": "SCP-4058",
-          "url": "https://scp-wiki.wikidot.com/scp-4058",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-1949-ex",
-          "title": "SCP-1949-EX",
-          "url": "https://scp-wiki.wikidot.com/scp-1949-ex",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-6635",
-          "title": "SCP-6635",
-          "url": "https://scp-wiki.wikidot.com/scp-6635",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-8172",
-          "title": "SCP-8172",
-          "url": "https://scp-wiki.wikidot.com/scp-8172",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -151166,13 +151026,6 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-2472",
-          "title": "SCP-2472",
-          "url": "https://scp-wiki.wikidot.com/scp-2472",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
           "id": "scp-7423",
           "title": "SCP-7423",
           "url": "https://scp-wiki.wikidot.com/scp-7423",
@@ -151183,20 +151036,6 @@
           "id": "scp-7061",
           "title": "SCP-7061",
           "url": "https://scp-wiki.wikidot.com/scp-7061",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-9810",
-          "title": "SCP-9810",
-          "url": "https://scp-wiki.wikidot.com/scp-9810",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle"
-        },
-        {
-          "id": "scp-3535",
-          "title": "SCP-3535",
-          "url": "https://scp-wiki.wikidot.com/scp-3535",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
@@ -151271,16 +151110,177 @@
           "role": "primaryArticle"
         },
         {
-          "id": "scp-8944",
-          "title": "SCP-8944",
-          "url": "https://scp-wiki.wikidot.com/scp-8944",
+          "id": "scp-633",
+          "title": "SCP-633",
+          "url": "https://scp-wiki.wikidot.com/scp-633",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         },
         {
-          "id": "scp-633",
-          "title": "SCP-633",
-          "url": "https://scp-wiki.wikidot.com/scp-633",
+          "id": "scp-9966",
+          "title": "SCP-9966",
+          "url": "https://scp-wiki.wikidot.com/scp-9966",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-3742",
+          "title": "SCP-3742",
+          "url": "https://scp-wiki.wikidot.com/scp-3742",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6126",
+          "title": "SCP-6126",
+          "url": "https://scp-wiki.wikidot.com/scp-6126",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9098",
+          "title": "SCP-9098",
+          "url": "https://scp-wiki.wikidot.com/scp-9098",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9451",
+          "title": "SCP-9451",
+          "url": "https://scp-wiki.wikidot.com/scp-9451",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5400",
+          "title": "SCP-5400",
+          "url": "https://scp-wiki.wikidot.com/scp-5400",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5853",
+          "title": "SCP-5853",
+          "url": "https://scp-wiki.wikidot.com/scp-5853",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-972",
+          "title": "SCP-972",
+          "url": "https://scp-wiki.wikidot.com/scp-972",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-7115",
+          "title": "SCP-7115",
+          "url": "https://scp-wiki.wikidot.com/scp-7115",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5017",
+          "title": "SCP-5017",
+          "url": "https://scp-wiki.wikidot.com/scp-5017",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4871",
+          "title": "SCP-4871",
+          "url": "https://scp-wiki.wikidot.com/scp-4871",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "twistedgears-kaktus-proposal",
+          "title": "TwistedGears-Kaktus Proposal",
+          "url": "https://scp-wiki.wikidot.com/twistedgears-kaktus-proposal",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-9643",
+          "title": "SCP-9643",
+          "url": "https://scp-wiki.wikidot.com/scp-9643",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-8936",
+          "title": "SCP-8936",
+          "url": "https://scp-wiki.wikidot.com/scp-8936",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-2641",
+          "title": "SCP-2641",
+          "url": "https://scp-wiki.wikidot.com/scp-2641",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-3250",
+          "title": "SCP-3250",
+          "url": "https://scp-wiki.wikidot.com/scp-3250",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-4406",
+          "title": "SCP-4406",
+          "url": "https://scp-wiki.wikidot.com/scp-4406",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-6795",
+          "title": "SCP-6795",
+          "url": "https://scp-wiki.wikidot.com/scp-6795",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5675",
+          "title": "SCP-5675",
+          "url": "https://scp-wiki.wikidot.com/scp-5675",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-5512",
+          "title": "SCP-5512",
+          "url": "https://scp-wiki.wikidot.com/scp-5512",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-8676",
+          "title": "SCP-8676",
+          "url": "https://scp-wiki.wikidot.com/scp-8676",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-922",
+          "title": "SCP-922",
+          "url": "https://scp-wiki.wikidot.com/scp-922",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "scp-3551",
+          "title": "SCP-3551",
+          "url": "https://scp-wiki.wikidot.com/scp-3551",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle"
+        },
+        {
+          "id": "captain-kirby-s-proposal",
+          "title": "Captain Kirby's Proposal",
+          "url": "https://scp-wiki.wikidot.com/captain-kirby-s-proposal",
           "sourceManifest": "manifest_gois",
           "role": "primaryArticle"
         }
