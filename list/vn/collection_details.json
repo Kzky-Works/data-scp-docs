@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1798109336,
-  "generatedAt": "2026-12-24T10:48:56Z",
-  "chunkRevision": "sha256-018d473e9b639d970835120dce842bd5f52191f9f1b8df5c7c815d77b7e4da1c",
+  "listVersion": 1798628601,
+  "generatedAt": "2026-12-30T11:03:21Z",
+  "chunkRevision": "sha256-765e7419e605999c24ed3c1900474fdcbb6fb8f9b49844d2f21f6704860bc22c",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-vn",
         "path": "DataPipeline/list/vn/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1798109288,
-        "generatedAt": "2026-12-24T10:48:08Z",
-        "contentHash": "sha256-8ff0def9a8fa772199349463c859cb3d4e4586b3422e3c2b7046cd5ad453f400"
+        "listVersion": 1798628576,
+        "generatedAt": "2026-12-30T11:02:56Z",
+        "contentHash": "sha256-72cfc123076a5e621ca178f8163298eb957cd009a52133e94106612f1ed1ec6a"
       },
       {
         "kind": "manifest_collection_works",
@@ -46,9 +46,9 @@
         "branchID": "scp-vn",
         "path": "DataPipeline/list/vn/manifest_scp-main.json",
         "schemaVersion": 2,
-        "listVersion": 1797848005,
-        "generatedAt": "2026-12-21T10:13:25Z",
-        "contentHash": "sha256-ad92a934c2b266ceeb864404a4c99a84ecf72aaa3ea6189ceabc803c082bc04b"
+        "listVersion": 1798475015,
+        "generatedAt": "2026-12-28T16:23:35Z",
+        "contentHash": "sha256-33c5cd5c358403ae0ca1286031517311577af367ca98128b44006c25eceed6ba"
       },
       {
         "kind": "manifest_scp-vn",
@@ -10620,104 +10620,6 @@
       ]
     },
     {
-      "id": "scp-vn:collection:series:crossoverprojectindex",
-      "branchID": "scp-vn",
-      "kind": "series",
-      "hubID": "crossoverprojectindex",
-      "title": "Dự Án Crossover",
-      "sourceListURL": "https://scp-vn.wikidot.com/crossoverprojectindex",
-      "officialHubURL": "https://scp-vn.wikidot.com/crossoverprojectindex",
-      "hubPresentation": "standard",
-      "canonicalTag": "crossoverprojectindex",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "crossoverprojectindex",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-vn",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "vn_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-vn.wikidot.com"
-        ],
-        "structureHash": "sha256-6f04064c4e738f8c345e62d2c9169d6253d192409bf342c47f21aa1186f81a99"
-      },
-      "primaryArticles": [
-        {
-          "id": "knee-deep-in-the-keter",
-          "title": "Keter Ngập Đầu Gối",
-          "url": "https://scp-vn.wikidot.com/knee-deep-in-the-keter",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 2,
-          "desc": "SCP-076-2, Ablu ben Adam, người cháu của Chúa, bị nhuộm màu máu, bị acid ăn mòn, bị lửa thiêu đốt, lại đang cực kỳ sảng khoái."
-        },
-        {
-          "id": "scp-foundation-the-movie-2",
-          "title": "Phần 2 Bộ Phim Tổ Chức SCP: Điện Giật Đành Đạch",
-          "url": "https://scp-vn.wikidot.com/scp-foundation-the-movie-2",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 3,
-          "desc": "Ts. Edison hắt hơi vào điện thoại. Cả ngày hôm nay ông đã luôn bận rộn với việc quản thúc đám kỳ dị kinh hoàng tại Điểm-██, và vị tiến sĩ tốt không thích bị bệnh. Việc Điểm-██ được đặt tại Nam Cực không thật sự giúp ích cho ông vào lúc này. \"Xin lỗi tiến sĩ.\"…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "Bạn biết đấy, Tổ Chức SCP đang nhanh chóng trở thành, nếu không muốn nói là một \"thế lực\" ở trên internet, dù vậy chúng ta còn thiếu một bước nữa để trở thành một \"thế lực\" đầy đủ và phong phú.",
-      "articleSections": [
-        {
-          "id": "01-articles",
-          "title": "Articles",
-          "articleIDs": [
-            "knee-deep-in-the-keter",
-            "scp-foundation-the-movie-2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "scp-vn:collection:series:admonition",
       "branchID": "scp-vn",
       "kind": "series",
@@ -12373,6 +12275,104 @@
           "title": "THỂ KHÔNG",
           "articleIDs": [
             "scp-031-vn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scp-vn:collection:series:crossoverprojectindex",
+      "branchID": "scp-vn",
+      "kind": "series",
+      "hubID": "crossoverprojectindex",
+      "title": "Dự Án Crossover",
+      "sourceListURL": "https://scp-vn.wikidot.com/crossoverprojectindex",
+      "officialHubURL": "https://scp-vn.wikidot.com/crossoverprojectindex",
+      "hubPresentation": "standard",
+      "canonicalTag": "crossoverprojectindex",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "crossoverprojectindex",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-vn",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "vn_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-vn.wikidot.com"
+        ],
+        "structureHash": "sha256-6f04064c4e738f8c345e62d2c9169d6253d192409bf342c47f21aa1186f81a99"
+      },
+      "primaryArticles": [
+        {
+          "id": "knee-deep-in-the-keter",
+          "title": "Keter Ngập Đầu Gối",
+          "url": "https://scp-vn.wikidot.com/knee-deep-in-the-keter",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 2,
+          "desc": "SCP-076-2, Ablu ben Adam, người cháu của Chúa, bị nhuộm màu máu, bị acid ăn mòn, bị lửa thiêu đốt, lại đang cực kỳ sảng khoái."
+        },
+        {
+          "id": "scp-foundation-the-movie-2",
+          "title": "Phần 2 Bộ Phim Tổ Chức SCP: Điện Giật Đành Đạch",
+          "url": "https://scp-vn.wikidot.com/scp-foundation-the-movie-2",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Ts. Edison hắt hơi vào điện thoại. Cả ngày hôm nay ông đã luôn bận rộn với việc quản thúc đám kỳ dị kinh hoàng tại Điểm-██, và vị tiến sĩ tốt không thích bị bệnh. Việc Điểm-██ được đặt tại Nam Cực không thật sự giúp ích cho ông vào lúc này. \"Xin lỗi tiến sĩ.\"…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "Bạn biết đấy, Tổ Chức SCP đang nhanh chóng trở thành, nếu không muốn nói là một \"thế lực\" ở trên internet, dù vậy chúng ta còn thiếu một bước nữa để trở thành một \"thế lực\" đầy đủ và phong phú.",
+      "articleSections": [
+        {
+          "id": "01-articles",
+          "title": "Articles",
+          "articleIDs": [
+            "knee-deep-in-the-keter",
+            "scp-foundation-the-movie-2"
           ]
         }
       ]
