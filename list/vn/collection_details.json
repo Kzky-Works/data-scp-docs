@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "listVersion": 1798628601,
-  "generatedAt": "2026-12-30T11:03:21Z",
-  "chunkRevision": "sha256-765e7419e605999c24ed3c1900474fdcbb6fb8f9b49844d2f21f6704860bc22c",
+  "listVersion": 1798886664,
+  "generatedAt": "2027-01-02T10:44:24Z",
+  "chunkRevision": "sha256-95587c9649ee6fedee48458bb3c9c8e36a485fe32174404922867f413204edee",
   "builtFrom": {
     "manifests": [
       {
@@ -10,9 +10,9 @@
         "branchID": "scp-vn",
         "path": "DataPipeline/list/vn/manifest_canons.json",
         "schemaVersion": 2,
-        "listVersion": 1798628576,
-        "generatedAt": "2026-12-30T11:02:56Z",
-        "contentHash": "sha256-72cfc123076a5e621ca178f8163298eb957cd009a52133e94106612f1ed1ec6a"
+        "listVersion": 1798886516,
+        "generatedAt": "2027-01-02T10:41:56Z",
+        "contentHash": "sha256-902cbed27954fac1a9e42374b7c6a9e0b252c757d0d7a3916f148972744182f0"
       },
       {
         "kind": "manifest_collection_works",
@@ -10262,364 +10262,6 @@
       ]
     },
     {
-      "id": "scp-vn:collection:series:white-space-hub",
-      "branchID": "scp-vn",
-      "kind": "series",
-      "hubID": "white-space-hub",
-      "title": "khoảng trắng (HUB)",
-      "sourceListURL": "https://scp-vn.wikidot.com/white-space-hub",
-      "officialHubURL": "https://scp-vn.wikidot.com/white-space-hub",
-      "hubPresentation": "standard",
-      "canonicalTag": "white-space-hub",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "white-space-hub",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-vn",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "vn_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-vn.wikidot.com"
-        ],
-        "structureHash": "sha256-4451db577dbe4f2fece07db426f12ce463fb7cb61b46a735f73a0d17b42a5853"
-      },
-      "primaryArticles": [
-        {
-          "id": "slipping-away",
-          "title": "HẬU KIẾP CHUYỂN XÀ /// Tổ Chức Hóa Chúa Thiên",
-          "url": "https://scp-vn.wikidot.com/slipping-away",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 12,
-          "desc": "Chứa chủ đề về tự sát. Tôi lao dốc xuống thẳng đáy đại dương, muối mặn xát chua chát xót vết thương. Khắp thế gian, chỉ có biển cả là không có bóng dáng của ngọn lửa đốt thành diệt lũy mà nhân loài đã dựng xây, còn máu thì ướt đẫm trên đôi bàn tay của Tổ Chức."
-        },
-        {
-          "id": "the-eschaton",
-          "title": "Xà Duyên \\\\\\ NHÂN CHỨNG",
-          "url": "https://scp-vn.wikidot.com/the-eschaton",
-          "sourceManifest": "manifest_gois",
-          "role": "primaryArticle",
-          "contentKind": "goiFormat",
-          "os": 13,
-          "desc": "Khuôn mẫu tài liệu này đã được Thủ Thư Trưởng trưng dụng để ghi chép về Kỳ Mạt Thế. Việc này được thực hiện vì mục đích thuận tiện. Mọi mối liên hệ với thế lực Xà Thủ — nếu như có thể cho rằng họ vẫn còn tồn tại — là không hề có chủ đích."
-        },
-        {
-          "id": "scp-4736",
-          "title": "GÁNH NẶNG ≡ CHỚ PHÁ CUỘC VUI",
-          "url": "https://scp-vn.wikidot.com/scp-4736",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 17,
-          "desc": "Việc Quản thúc không còn cần thiết nhờ Chiến dịch Astaroth. Tử thi thuộc quyền sở hữu bởi Ban Lệnh Tối Cao của Tổ Chức giờ sẽ được chôn cất ở một cánh đồng tại Arizona theo di nguyện của người đã mất. Quy trình quản thúc cũ đã được thay thế sau khi Chiến dịch…"
-        },
-        {
-          "id": "nagiros-proposal",
-          "title": "P ¦ H ¦ Ẫ ¦ N",
-          "url": "https://scp-vn.wikidot.com/nagiros-proposal",
-          "role": "primaryArticle",
-          "contentKind": "scp"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "Con người đã không còn là thiết yếu trong các hoạt động của Tổ chức từ rất lâu rồi. Thành thực mà nói, chúng tôi chỉ thuê tuyển một vài con người bằng xương bằng thịt chỉ cho có mà thôi. Trước đây mọi thứ đâu có luôn luôn như thế này — ngày xửa ngày xưa, người ta từng có lý do để mà tồn tại — nhưng thế giới ngày nay giờ là như vậy đấy.",
-      "articleSections": [
-        {
-          "id": "01-phat-trien-chi-e-phat-trien-la-tu-tuong-cua-mot-te-bao-ung-thu",
-          "title": "\"Phát triển chỉ để phát triển là tư tưởng của một tế bào ung thư.\"",
-          "articleIDs": [
-            "slipping-away",
-            "the-eschaton",
-            "scp-4736",
-            "nagiros-proposal"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scp-vn:collection:series:resurrection-old-foes-hub",
-      "branchID": "scp-vn",
-      "kind": "series",
-      "hubID": "resurrection-old-foes-hub",
-      "title": "Hub Tái Sinh: Thù Xưa",
-      "sourceListURL": "https://scp-vn.wikidot.com/resurrection-old-foes-hub",
-      "officialHubURL": "https://scp-vn.wikidot.com/resurrection-old-foes-hub",
-      "hubPresentation": "standard",
-      "canonicalTag": "resurrection-old-foes-hub",
-      "tagReview": {
-        "status": "reviewed",
-        "accepted": "resurrection-old-foes-hub",
-        "notes": [
-          "auto-derived from curated canonRegions.seriesEn archive row"
-        ]
-      },
-      "quality": {
-        "reviewStatus": "reviewed",
-        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
-      },
-      "memberManifests": [
-        "manifest_scp-vn",
-        "manifest_tales",
-        "manifest_collection_works",
-        "manifest_scp-main",
-        "manifest_scp-int"
-      ],
-      "memberResolution": {
-        "mode": "officialHubStructure",
-        "tagSource": "vn_tag.json",
-        "allowUntaggedMembers": true,
-        "excludedSections": [
-          "Setting",
-          "Settings",
-          "Setting information",
-          "Worldbuilding",
-          "Credits",
-          "References",
-          "Authors",
-          "Guides",
-          "設定",
-          "設定資料",
-          "クレジット",
-          "参考資料",
-          "설정",
-          "크레딧",
-          "참고 자료",
-          "设定",
-          "設定",
-          "鸣谢",
-          "鳴謝",
-          "参考资料",
-          "參考資料",
-          "Настройки",
-          "Справка"
-        ],
-        "membershipPolicy": "officialHubWorks",
-        "allowedHosts": [
-          "scp-vn.wikidot.com"
-        ],
-        "structureHash": "sha256-04702057a5abced982e7ad243e492a3fe7e5af5f9b8570549a506a314e513614"
-      },
-      "primaryArticles": [
-        {
-          "id": "blood-in-the-water",
-          "title": "Bộc Lộ Điểm Yếu",
-          "url": "https://scp-vn.wikidot.com/blood-in-the-water",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 4,
-          "desc": "Mặt đất mềm nhũn và ẩm ướt. Một làn gió nhẹ chạm vào bàn chải xung quanh đống gạch vụn nhỏ. Khoảng đất ấy có lẽ bị bỏ hoang trong nhiều năm. Mặt trời hắt ra từ những mảnh kim loại nhàu nát khi nó từ từ nhúng mình vào những lá thông xanh. Cây cối rậm rạp quanh…"
-        },
-        {
-          "id": "footage-recovered-from-a-private-server",
-          "title": "Đoạn Ghi Hình Thu Hồi Từ Một Máy Chủ Riêng Tư",
-          "url": "https://scp-vn.wikidot.com/footage-recovered-from-a-private-server",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "Đại Tướng George Bowe (sinh năm 1930, được cho là đã chết năm 1983) nổi tiếng nhất với nhiều chiến công trong thời kỳ Chiến Tranh Lạnh. Nhiều nhân sự Tổ Chức biết ông ta là liên lạc viên của Quân Đội Hoa Kỳ. Tuy nhiên, một chi tiết thường bị bỏ qua là ông chịu…"
-        },
-        {
-          "id": "such-a-shame-it-didn-t-work",
-          "title": "Tiếc Là Nó Đã Thất Bại",
-          "url": "https://scp-vn.wikidot.com/such-a-shame-it-didn-t-work",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 7,
-          "desc": "\"Kiểm tra điểm đến.\" Anh nhấn nút trên bảng điều khiển, và một màn hình sẫm màu hạ xuống ngang qua cửa sổ buồng. Anh nhìn thẳng vào mặt trời."
-        },
-        {
-          "id": "him-and-the-other-him",
-          "title": "Ông Ta và Ngài Ấy",
-          "url": "https://scp-vn.wikidot.com/him-and-the-other-him",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 5,
-          "desc": "Ngài không phải người toàn trí, và có những lúc Ngài không hiểu hết mọi điều Ngài thấy. Sự thật lại trái ngược hoàn toàn: Cuộc sống của Ngài rất giản dị. Ngài ở đây vì bọn Ô Uế ở mọi nơi khác. Vì sự quái dị của chúng, và sự tàn phá chúng đã gây ra. Cuộc đời củ…"
-        },
-        {
-          "id": "the-siege-of-site-19",
-          "title": "Cuộc Vây Hãm Điểm-19",
-          "url": "https://scp-vn.wikidot.com/the-siege-of-site-19",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "Terry, tôi cần nói với anh về chuyện này. Lấy các tệp tin cho tôi. Một nhóm các đối tượng không phải thường dân đã tiến vào phạm vi 3 km của Điểm Quản Thúc-19 Của Tổ Chức. Trí tuệ nhân tạo đã xác định rằng nhóm này được trang bị vũ khí cá nhân, vũ khí gây nổ,…"
-        },
-        {
-          "id": "give-it",
-          "title": "Đưa Nó Đây!",
-          "url": "https://scp-vn.wikidot.com/give-it",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "“Tập trung nào.” Giọng Bowe trầm và nghiêm nghị. “Khi nào John chịu nghiêm túc đi.” “Làm ơn đi, tôi đâu phải người khơi mào chuyện này.” John đang chơi với bút chì trên bàn."
-        },
-        {
-          "id": "sun-sister-and-moon-champion",
-          "title": "(Người Em) Mặt Trời và (Quán Quân) Mặt Trăng",
-          "url": "https://scp-vn.wikidot.com/sun-sister-and-moon-champion",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 6,
-          "desc": "Từ một góc nhìn, màn đêm phủ lên các vì sao, chỉ có thể được trông thấy trong khoảng không như một lỗ hổng trên bức màn đầy vết kim đâm. Từ một góc nhìn khác, một thực thể mang sắc đen và vàng chói đứng sừng sững dưới ánh mặt trời, với dáng hình phụ nữ cùng nh…"
-        },
-        {
-          "id": "moose-on-the-loose",
-          "title": "Moose Tẩu Thoát",
-          "url": "https://scp-vn.wikidot.com/moose-on-the-loose",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 7,
-          "desc": "Tibon nhìn quanh, như thể hắn vừa bị quấy rầy bởi một điều gì đó. Đại Tướng Bowe để ý hành động này. \"Chuyện gì vậy?\" ông hỏi."
-        },
-        {
-          "id": "the-bowe-decommission-part-one",
-          "title": "Uỷ Ban Loại Bỏ Bowe, Phần Một",
-          "url": "https://scp-vn.wikidot.com/the-bowe-decommission-part-one",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 5,
-          "desc": "Dan trông khác hẳn. Light nhận ra ngay khi ông bước xuống từ trực thăng. Ông đứng thẳng hơn, đầu ngẩng cao hơn, cử động nhanh hơn và chủ động hơn. Ông cũng không mặc đồng phục trại giam; các cánh quạt đang thổi tốc chiếc áo blouse trắng mới tinh của ông."
-        },
-        {
-          "id": "the-b-b-decommission",
-          "title": "Uỷ Ban Loại Bỏ Của B&B",
-          "url": "https://scp-vn.wikidot.com/the-b-b-decommission",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 4,
-          "desc": "Grand Bend: Hạt Lambton, Ontario, Canada Grand Bend ở Ontario là một bãi biển đội lốt thành phố. Lượng dân số cố định hàng năm được thay bởi số khách du lịch gấp 25 lần. Nhưng hôm nay không có mặt trời để ngắm — không có gì dị thường, chỉ thời tiết bình thường…"
-        },
-        {
-          "id": "the-bowe-decommission-part-two",
-          "title": "Uỷ Ban Loại Bỏ Bowe, Phần Hai",
-          "url": "https://scp-vn.wikidot.com/the-bowe-decommission-part-two",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 3,
-          "desc": "Đảo Manhattan đang gấp rút được cách ly, động cơ cứu hỏa có tri giác đang chiến đấu với bộ đồ phi hành gia có tri giác, và Ts. Dan đang nói chuyện qua điện thoại trong không gian với em gái của mặt trời."
-        },
-        {
-          "id": "scenes-from-a-comprehensive-clusterfuck",
-          "title": "Đoạn Trích Từ Mớ Hỗn Độn Toàn Tập",
-          "url": "https://scp-vn.wikidot.com/scenes-from-a-comprehensive-clusterfuck",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 3,
-          "desc": "Ts. Dan phát ra một âm thanh đâu đó giữa tiếng ré và tiếng gầm gừ, mắt ông nheo lại. \"Quán Quân Mặt Trăng đang di chuyển về phía tây,\" Frewer báo cáo. \"Hắn… Còn cưỡi 058.\""
-        },
-        {
-          "id": "the-bowe-decommission-part-three",
-          "title": "Uỷ Ban Loại Bỏ Bowe, Phần Ba",
-          "url": "https://scp-vn.wikidot.com/the-bowe-decommission-part-three",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 4,
-          "desc": "Ts. Dan chạy trở lại vào Phòng Kiểm Soát Nhiệm Vụ, ngạc nhiên rằng mình vẫn có thể chạy được. Nhờ năng lượng của lon Red Bull. \"Cập nhật cho tôi.\""
-        },
-        {
-          "id": "scp-5025",
-          "title": "Câu Chuyện Tử Vì Đạo Của Tôi",
-          "url": "https://scp-vn.wikidot.com/scp-5025",
-          "sourceManifest": "manifest_scp-main",
-          "role": "primaryArticle",
-          "contentKind": "scp",
-          "os": 3,
-          "desc": "Xác của SCP-5025-1 được lưu trữ trong Khoang Sinh học Đông lạnh tại Điểm-17. Nhân sự yêu cầu quyền tiếp cận SCP-5025-1 phải nhận được sự chấp thuận từ người đứng đầu cơ sở và tất cả các hành động liên quan đến SCP-5025-1 phải được giám sát bởi ít nhất hai nhân…"
-        },
-        {
-          "id": "broken-bowe",
-          "title": "Cái Kết Của Bowe",
-          "url": "https://scp-vn.wikidot.com/broken-bowe",
-          "sourceManifest": "manifest_tales",
-          "role": "primaryArticle",
-          "contentKind": "tale",
-          "os": 4,
-          "desc": "Dr. Daniel ███████ nhìn chằm chằm vào văn phòng ít ỏi đồ đạc, nơi mới nhất trong ba không gian mà ông có thể gọi là của riêng mình trong mười năm qua. Ông không chắc mình cảm thấy thế nào về chuyện đó; ông không chắc mình cảm thấy thế nào về bất cứ chuyện gì n…"
-        }
-      ],
-      "supplementLinks": [],
-      "description": "Trong thập kỷ qua, Tổ Chức đã dành nhiều thời gian và tiền bạc đến mức lố bịch để khôi phục lại những mánh khóe cũ của họ. Bạn thật sự nghĩ rằng chỉ có họ làm thế à?",
-      "articleSections": [
-        {
-          "id": "01-mach-truyen-hoan-chinh-ke-tu-14-10-2020",
-          "title": "Mạch truyện hoàn chỉnh kể từ 14/10/2020!",
-          "articleIDs": [
-            "blood-in-the-water",
-            "footage-recovered-from-a-private-server",
-            "such-a-shame-it-didn-t-work",
-            "him-and-the-other-him",
-            "the-siege-of-site-19",
-            "give-it",
-            "sun-sister-and-moon-champion",
-            "moose-on-the-loose",
-            "the-bowe-decommission-part-one",
-            "the-b-b-decommission",
-            "the-bowe-decommission-part-two",
-            "scenes-from-a-comprehensive-clusterfuck",
-            "the-bowe-decommission-part-three",
-            "scp-5025",
-            "broken-bowe"
-          ]
-        }
-      ]
-    },
-    {
       "id": "scp-vn:collection:series:admonition",
       "branchID": "scp-vn",
       "kind": "series",
@@ -11146,6 +10788,247 @@
           "title": "Máy dập tụi SWANN (Mặt Nạ Sứ)",
           "articleIDs": [
             "scp-035"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scp-vn:collection:series:resurrection-old-foes-hub",
+      "branchID": "scp-vn",
+      "kind": "series",
+      "hubID": "resurrection-old-foes-hub",
+      "title": "Tái Sinh: Thù Xưa",
+      "sourceListURL": "https://scp-vn.wikidot.com/resurrection-old-foes-hub",
+      "officialHubURL": "https://scp-vn.wikidot.com/resurrection-old-foes-hub",
+      "hubPresentation": "standard",
+      "canonicalTag": "resurrection-old-foes-hub",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "resurrection-old-foes-hub",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-vn",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "vn_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-vn.wikidot.com"
+        ],
+        "structureHash": "sha256-04702057a5abced982e7ad243e492a3fe7e5af5f9b8570549a506a314e513614"
+      },
+      "primaryArticles": [
+        {
+          "id": "blood-in-the-water",
+          "title": "Bộc Lộ Điểm Yếu",
+          "url": "https://scp-vn.wikidot.com/blood-in-the-water",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Mặt đất mềm nhũn và ẩm ướt. Một làn gió nhẹ chạm vào bàn chải xung quanh đống gạch vụn nhỏ. Khoảng đất ấy có lẽ bị bỏ hoang trong nhiều năm. Mặt trời hắt ra từ những mảnh kim loại nhàu nát khi nó từ từ nhúng mình vào những lá thông xanh. Cây cối rậm rạp quanh…"
+        },
+        {
+          "id": "footage-recovered-from-a-private-server",
+          "title": "Đoạn Ghi Hình Thu Hồi Từ Một Máy Chủ Riêng Tư",
+          "url": "https://scp-vn.wikidot.com/footage-recovered-from-a-private-server",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Đại Tướng George Bowe (sinh năm 1930, được cho là đã chết năm 1983) nổi tiếng nhất với nhiều chiến công trong thời kỳ Chiến Tranh Lạnh. Nhiều nhân sự Tổ Chức biết ông ta là liên lạc viên của Quân Đội Hoa Kỳ. Tuy nhiên, một chi tiết thường bị bỏ qua là ông chịu…"
+        },
+        {
+          "id": "such-a-shame-it-didn-t-work",
+          "title": "Tiếc Là Nó Đã Thất Bại",
+          "url": "https://scp-vn.wikidot.com/such-a-shame-it-didn-t-work",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "\"Kiểm tra điểm đến.\" Anh nhấn nút trên bảng điều khiển, và một màn hình sẫm màu hạ xuống ngang qua cửa sổ buồng. Anh nhìn thẳng vào mặt trời."
+        },
+        {
+          "id": "him-and-the-other-him",
+          "title": "Ông Ta và Ngài Ấy",
+          "url": "https://scp-vn.wikidot.com/him-and-the-other-him",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Ngài không phải người toàn trí, và có những lúc Ngài không hiểu hết mọi điều Ngài thấy. Sự thật lại trái ngược hoàn toàn: Cuộc sống của Ngài rất giản dị. Ngài ở đây vì bọn Ô Uế ở mọi nơi khác. Vì sự quái dị của chúng, và sự tàn phá chúng đã gây ra. Cuộc đời củ…"
+        },
+        {
+          "id": "the-siege-of-site-19",
+          "title": "Cuộc Vây Hãm Điểm-19",
+          "url": "https://scp-vn.wikidot.com/the-siege-of-site-19",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Terry, tôi cần nói với anh về chuyện này. Lấy các tệp tin cho tôi. Một nhóm các đối tượng không phải thường dân đã tiến vào phạm vi 3 km của Điểm Quản Thúc-19 Của Tổ Chức. Trí tuệ nhân tạo đã xác định rằng nhóm này được trang bị vũ khí cá nhân, vũ khí gây nổ,…"
+        },
+        {
+          "id": "give-it",
+          "title": "Đưa Nó Đây!",
+          "url": "https://scp-vn.wikidot.com/give-it",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "“Tập trung nào.” Giọng Bowe trầm và nghiêm nghị. “Khi nào John chịu nghiêm túc đi.” “Làm ơn đi, tôi đâu phải người khơi mào chuyện này.” John đang chơi với bút chì trên bàn."
+        },
+        {
+          "id": "sun-sister-and-moon-champion",
+          "title": "(Người Em) Mặt Trời và (Quán Quân) Mặt Trăng",
+          "url": "https://scp-vn.wikidot.com/sun-sister-and-moon-champion",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 6,
+          "desc": "Từ một góc nhìn, màn đêm phủ lên các vì sao, chỉ có thể được trông thấy trong khoảng không như một lỗ hổng trên bức màn đầy vết kim đâm. Từ một góc nhìn khác, một thực thể mang sắc đen và vàng chói đứng sừng sững dưới ánh mặt trời, với dáng hình phụ nữ cùng nh…"
+        },
+        {
+          "id": "moose-on-the-loose",
+          "title": "Moose Tẩu Thoát",
+          "url": "https://scp-vn.wikidot.com/moose-on-the-loose",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 7,
+          "desc": "Tibon nhìn quanh, như thể hắn vừa bị quấy rầy bởi một điều gì đó. Đại Tướng Bowe để ý hành động này. \"Chuyện gì vậy?\" ông hỏi."
+        },
+        {
+          "id": "the-bowe-decommission-part-one",
+          "title": "Uỷ Ban Loại Bỏ Bowe, Phần Một",
+          "url": "https://scp-vn.wikidot.com/the-bowe-decommission-part-one",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 5,
+          "desc": "Dan trông khác hẳn. Light nhận ra ngay khi ông bước xuống từ trực thăng. Ông đứng thẳng hơn, đầu ngẩng cao hơn, cử động nhanh hơn và chủ động hơn. Ông cũng không mặc đồng phục trại giam; các cánh quạt đang thổi tốc chiếc áo blouse trắng mới tinh của ông."
+        },
+        {
+          "id": "the-b-b-decommission",
+          "title": "Uỷ Ban Loại Bỏ Của B&B",
+          "url": "https://scp-vn.wikidot.com/the-b-b-decommission",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Grand Bend: Hạt Lambton, Ontario, Canada Grand Bend ở Ontario là một bãi biển đội lốt thành phố. Lượng dân số cố định hàng năm được thay bởi số khách du lịch gấp 25 lần. Nhưng hôm nay không có mặt trời để ngắm — không có gì dị thường, chỉ thời tiết bình thường…"
+        },
+        {
+          "id": "the-bowe-decommission-part-two",
+          "title": "Uỷ Ban Loại Bỏ Bowe, Phần Hai",
+          "url": "https://scp-vn.wikidot.com/the-bowe-decommission-part-two",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Đảo Manhattan đang gấp rút được cách ly, động cơ cứu hỏa có tri giác đang chiến đấu với bộ đồ phi hành gia có tri giác, và Ts. Dan đang nói chuyện qua điện thoại trong không gian với em gái của mặt trời."
+        },
+        {
+          "id": "scenes-from-a-comprehensive-clusterfuck",
+          "title": "Đoạn Trích Từ Mớ Hỗn Độn Toàn Tập",
+          "url": "https://scp-vn.wikidot.com/scenes-from-a-comprehensive-clusterfuck",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 3,
+          "desc": "Ts. Dan phát ra một âm thanh đâu đó giữa tiếng ré và tiếng gầm gừ, mắt ông nheo lại. \"Quán Quân Mặt Trăng đang di chuyển về phía tây,\" Frewer báo cáo. \"Hắn… Còn cưỡi 058.\""
+        },
+        {
+          "id": "the-bowe-decommission-part-three",
+          "title": "Uỷ Ban Loại Bỏ Bowe, Phần Ba",
+          "url": "https://scp-vn.wikidot.com/the-bowe-decommission-part-three",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Ts. Dan chạy trở lại vào Phòng Kiểm Soát Nhiệm Vụ, ngạc nhiên rằng mình vẫn có thể chạy được. Nhờ năng lượng của lon Red Bull. \"Cập nhật cho tôi.\""
+        },
+        {
+          "id": "scp-5025",
+          "title": "Câu Chuyện Tử Vì Đạo Của Tôi",
+          "url": "https://scp-vn.wikidot.com/scp-5025",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 3,
+          "desc": "Xác của SCP-5025-1 được lưu trữ trong Khoang Sinh học Đông lạnh tại Điểm-17. Nhân sự yêu cầu quyền tiếp cận SCP-5025-1 phải nhận được sự chấp thuận từ người đứng đầu cơ sở và tất cả các hành động liên quan đến SCP-5025-1 phải được giám sát bởi ít nhất hai nhân…"
+        },
+        {
+          "id": "broken-bowe",
+          "title": "Cái Kết Của Bowe",
+          "url": "https://scp-vn.wikidot.com/broken-bowe",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 4,
+          "desc": "Dr. Daniel ███████ nhìn chằm chằm vào văn phòng ít ỏi đồ đạc, nơi mới nhất trong ba không gian mà ông có thể gọi là của riêng mình trong mười năm qua. Ông không chắc mình cảm thấy thế nào về chuyện đó; ông không chắc mình cảm thấy thế nào về bất cứ chuyện gì n…"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "Trong thập kỷ qua, Tổ Chức đã dành nhiều thời gian và tiền bạc đến mức lố bịch để khôi phục lại những mánh khóe cũ của họ. Bạn thật sự nghĩ rằng chỉ có họ làm thế à?",
+      "articleSections": [
+        {
+          "id": "01-mach-truyen-hoan-chinh-ke-tu-14-10-2020",
+          "title": "Mạch truyện hoàn chỉnh kể từ 14/10/2020!",
+          "articleIDs": [
+            "blood-in-the-water",
+            "footage-recovered-from-a-private-server",
+            "such-a-shame-it-didn-t-work",
+            "him-and-the-other-him",
+            "the-siege-of-site-19",
+            "give-it",
+            "sun-sister-and-moon-champion",
+            "moose-on-the-loose",
+            "the-bowe-decommission-part-one",
+            "the-b-b-decommission",
+            "the-bowe-decommission-part-two",
+            "scenes-from-a-comprehensive-clusterfuck",
+            "the-bowe-decommission-part-three",
+            "scp-5025",
+            "broken-bowe"
           ]
         }
       ]
@@ -12275,6 +12158,123 @@
           "title": "THỂ KHÔNG",
           "articleIDs": [
             "scp-031-vn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scp-vn:collection:series:white-space-hub",
+      "branchID": "scp-vn",
+      "kind": "series",
+      "hubID": "white-space-hub",
+      "title": "khoảng trắng (HUB)",
+      "sourceListURL": "https://scp-vn.wikidot.com/white-space-hub",
+      "officialHubURL": "https://scp-vn.wikidot.com/white-space-hub",
+      "hubPresentation": "standard",
+      "canonicalTag": "white-space-hub",
+      "tagReview": {
+        "status": "reviewed",
+        "accepted": "white-space-hub",
+        "notes": [
+          "auto-derived from curated canonRegions.seriesEn archive row"
+        ]
+      },
+      "quality": {
+        "reviewStatus": "reviewed",
+        "coverageNote": "Official translated Series membership is refreshed from the local branch hub DOM."
+      },
+      "memberManifests": [
+        "manifest_scp-vn",
+        "manifest_tales",
+        "manifest_collection_works",
+        "manifest_scp-main",
+        "manifest_scp-int"
+      ],
+      "memberResolution": {
+        "mode": "officialHubStructure",
+        "tagSource": "vn_tag.json",
+        "allowUntaggedMembers": true,
+        "excludedSections": [
+          "Setting",
+          "Settings",
+          "Setting information",
+          "Worldbuilding",
+          "Credits",
+          "References",
+          "Authors",
+          "Guides",
+          "設定",
+          "設定資料",
+          "クレジット",
+          "参考資料",
+          "설정",
+          "크레딧",
+          "참고 자료",
+          "设定",
+          "設定",
+          "鸣谢",
+          "鳴謝",
+          "参考资料",
+          "參考資料",
+          "Настройки",
+          "Справка"
+        ],
+        "membershipPolicy": "officialHubWorks",
+        "allowedHosts": [
+          "scp-vn.wikidot.com"
+        ],
+        "structureHash": "sha256-4451db577dbe4f2fece07db426f12ce463fb7cb61b46a735f73a0d17b42a5853"
+      },
+      "primaryArticles": [
+        {
+          "id": "slipping-away",
+          "title": "HẬU KIẾP CHUYỂN XÀ /// Tổ Chức Hóa Chúa Thiên",
+          "url": "https://scp-vn.wikidot.com/slipping-away",
+          "sourceManifest": "manifest_tales",
+          "role": "primaryArticle",
+          "contentKind": "tale",
+          "os": 12,
+          "desc": "Chứa chủ đề về tự sát. Tôi lao dốc xuống thẳng đáy đại dương, muối mặn xát chua chát xót vết thương. Khắp thế gian, chỉ có biển cả là không có bóng dáng của ngọn lửa đốt thành diệt lũy mà nhân loài đã dựng xây, còn máu thì ướt đẫm trên đôi bàn tay của Tổ Chức."
+        },
+        {
+          "id": "the-eschaton",
+          "title": "Xà Duyên \\\\\\ NHÂN CHỨNG",
+          "url": "https://scp-vn.wikidot.com/the-eschaton",
+          "sourceManifest": "manifest_gois",
+          "role": "primaryArticle",
+          "contentKind": "goiFormat",
+          "os": 13,
+          "desc": "Khuôn mẫu tài liệu này đã được Thủ Thư Trưởng trưng dụng để ghi chép về Kỳ Mạt Thế. Việc này được thực hiện vì mục đích thuận tiện. Mọi mối liên hệ với thế lực Xà Thủ — nếu như có thể cho rằng họ vẫn còn tồn tại — là không hề có chủ đích."
+        },
+        {
+          "id": "scp-4736",
+          "title": "GÁNH NẶNG ≡ CHỚ PHÁ CUỘC VUI",
+          "url": "https://scp-vn.wikidot.com/scp-4736",
+          "sourceManifest": "manifest_scp-main",
+          "role": "primaryArticle",
+          "contentKind": "scp",
+          "os": 17,
+          "desc": "Việc Quản thúc không còn cần thiết nhờ Chiến dịch Astaroth. Tử thi thuộc quyền sở hữu bởi Ban Lệnh Tối Cao của Tổ Chức giờ sẽ được chôn cất ở một cánh đồng tại Arizona theo di nguyện của người đã mất. Quy trình quản thúc cũ đã được thay thế sau khi Chiến dịch…"
+        },
+        {
+          "id": "nagiros-proposal",
+          "title": "P ¦ H ¦ Ẫ ¦ N",
+          "url": "https://scp-vn.wikidot.com/nagiros-proposal",
+          "role": "primaryArticle",
+          "contentKind": "scp"
+        }
+      ],
+      "supplementLinks": [],
+      "description": "Con người đã không còn là thiết yếu trong các hoạt động của Tổ chức từ rất lâu rồi. Thành thực mà nói, chúng tôi chỉ thuê tuyển một vài con người bằng xương bằng thịt chỉ cho có mà thôi. Trước đây mọi thứ đâu có luôn luôn như thế này — ngày xửa ngày xưa, người ta từng có lý do để mà tồn tại — nhưng thế giới ngày nay giờ là như vậy đấy.",
+      "articleSections": [
+        {
+          "id": "01-phat-trien-chi-e-phat-trien-la-tu-tuong-cua-mot-te-bao-ung-thu",
+          "title": "\"Phát triển chỉ để phát triển là tư tưởng của một tế bào ung thư.\"",
+          "articleIDs": [
+            "slipping-away",
+            "the-eschaton",
+            "scp-4736",
+            "nagiros-proposal"
           ]
         }
       ]
